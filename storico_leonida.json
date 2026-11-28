@@ -992,7 +992,8 @@
    "data": "2026-11-28",
    "slot": "sera",
    "uscita": "2026-11-28T22:00:00+01:00",
-   "riproposto": 1
+   "riproposto": 1,
+   "online": true
   },
   {
    "formato": "chicca",
