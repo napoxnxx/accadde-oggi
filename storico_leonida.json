@@ -1172,6 +1172,19 @@
    "data": "2026-12-02",
    "slot": "sera",
    "uscita": "2026-12-02T19:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Gli animali di Leonida 🎮 GTA 6",
+   "descrizione": "Puoi osservare gli animali e segnarli in un elenco, come in Red Dead Redemption 2.\nE sì: i cani si possono accarezzare.\n\nAccarezzi subito un cane? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- IGN (intervista a Rockstar): https://www.vice.com/en/article/rockstar-reveals-35-new-gta-6-features-ign/\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Leonida_Keys_06.jpg, Grassrivers_02.jpg, Grassrivers_03.jpg, Leonida_Keys_03.jpg, Vice_City_18.jpg, Vice_City_06.jpg, Vice_City_10.jpg, Lucia_Caminos_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4",
+   "tag": "notte-2026-12-02",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notte-2026-12-02/notte-2026-12-02.mp4",
+   "dimensione": 11748726,
+   "preparato": "2026-11-29 00:17",
+   "data": "2026-12-02",
+   "slot": "notte",
+   "uscita": "2026-12-02T21:30:00+01:00"
   }
  ],
  "riserva": [
@@ -1197,13 +1210,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Grassrivers_05.jpg",
-  "media_rockstar/screenshot/Vice_City_06.jpg",
-  "media_rockstar/screenshot/Vice_City_03.jpg",
-  "media_rockstar/screenshot/Vice_City_24.jpg",
-  "media_rockstar/screenshot/Grassrivers_08.jpg",
-  "media_rockstar/artwork/Jason_and_Lucia_02_phone_B.jpg",
-  "media_rockstar/artwork/Real_Dimez_tablet.jpg",
   "media_rockstar/screenshot/Jason_and_Lucia_17.jpg",
   "media_rockstar/screenshot/Grassrivers_02.jpg",
   "media_rockstar/artwork/Raul_Bautista_ultrawide.jpg",
@@ -1256,7 +1262,14 @@
   "media_rockstar/screenshot/Vice_City_27.jpg",
   "media_rockstar/screenshot/Ambrosia_05.jpg",
   "media_rockstar/screenshot/Vice_City_17.jpg",
-  "media_rockstar/screenshot/Ambrosia_04.jpg"
+  "media_rockstar/screenshot/Ambrosia_04.jpg",
+  "media_rockstar/screenshot/Leonida_Keys_06.jpg",
+  "media_rockstar/screenshot/Grassrivers_02.jpg",
+  "media_rockstar/screenshot/Grassrivers_03.jpg",
+  "media_rockstar/screenshot/Leonida_Keys_03.jpg",
+  "media_rockstar/screenshot/Vice_City_18.jpg",
+  "media_rockstar/screenshot/Vice_City_06.jpg",
+  "media_rockstar/screenshot/Vice_City_10.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
@@ -1420,10 +1433,14 @@
   {
    "id": "raul",
    "data": "2026-12-02"
+  },
+  {
+   "id": "g-animali",
+   "data": "2026-12-02"
   }
  ],
  "caricamenti": {
-  "2026-11-01": 94
+  "2026-11-01": 95
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6"
