@@ -1159,6 +1159,19 @@
    "data": "2026-11-29",
    "slot": "notizia",
    "uscita": "2026-11-29T13:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Chi è Raul Bautista? 🕶️ GTA 6",
+   "descrizione": "È un rapinatore di banche con tanta esperienza.\nCerca gente di talento disposta a rischiare grosso.\nLa sua imprudenza alza la posta a ogni colpo.\n\nLo seguiresti in un colpo? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nInformazioni ufficiali di Rockstar Games (rockstargames.com/VI), raccontate con parole nostre.\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Raul_Bautista_03.jpg, Raul_Bautista_04.jpg, Raul_Bautista_ultrawide.jpg, Vice_City_27.jpg, Ambrosia_05.jpg, Vice_City_17.jpg, Ambrosia_04.jpg, Lucia_Caminos_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4",
+   "tag": "sera-2026-12-02",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/sera-2026-12-02/sera-2026-12-02.mp4",
+   "dimensione": 12922056,
+   "preparato": "2026-11-29 00:03",
+   "data": "2026-12-02",
+   "slot": "sera",
+   "uscita": "2026-12-02T19:00:00+01:00"
   }
  ],
  "riserva": [
@@ -1184,13 +1197,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Ambrosia_06.jpg",
-  "media_rockstar/screenshot/Ambrosia_02.jpg",
-  "media_rockstar/screenshot/Leonida_Keys_05.jpg",
-  "media_rockstar/screenshot/Vice_City_18.jpg",
-  "media_rockstar/screenshot/DreQuan_Priest_03.jpg",
-  "media_rockstar/screenshot/DreQuan_Priest_01.jpg",
-  "media_rockstar/artwork/DreQuan_Priest_phone.jpg",
   "media_rockstar/screenshot/Grassrivers_05.jpg",
   "media_rockstar/screenshot/Vice_City_06.jpg",
   "media_rockstar/screenshot/Vice_City_03.jpg",
@@ -1243,7 +1249,14 @@
   "media_rockstar/screenshot/Grassrivers_06.jpg",
   "media_rockstar/screenshot/Vice_City_23.jpg",
   "media_rockstar/screenshot/Leonida_Keys_07.jpg",
-  "media_rockstar/screenshot/Vice_City_21.jpg"
+  "media_rockstar/screenshot/Vice_City_21.jpg",
+  "media_rockstar/screenshot/Raul_Bautista_03.jpg",
+  "media_rockstar/screenshot/Raul_Bautista_04.jpg",
+  "media_rockstar/artwork/Raul_Bautista_ultrawide.jpg",
+  "media_rockstar/screenshot/Vice_City_27.jpg",
+  "media_rockstar/screenshot/Ambrosia_05.jpg",
+  "media_rockstar/screenshot/Vice_City_17.jpg",
+  "media_rockstar/screenshot/Ambrosia_04.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
@@ -1403,10 +1416,14 @@
   {
    "id": "luoghi",
    "data": "2026-11-29"
+  },
+  {
+   "id": "raul",
+   "data": "2026-12-02"
   }
  ],
  "caricamenti": {
-  "2026-11-01": 93
+  "2026-11-01": 94
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6"

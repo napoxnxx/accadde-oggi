@@ -1,24 +1,6 @@
 {
  "scorta": [
   {
-   "data": "2026-11-28",
-   "ora": "13:00",
-   "formato": "notizia",
-   "titolo": "GTA 6: il modello di guida curato con esperti di Gran Turismo"
-  },
-  {
-   "data": "2026-11-28",
-   "ora": "21:30",
-   "formato": "chicca",
-   "titolo": "Non serve per forza uccidere 🎮 GTA 6"
-  },
-  {
-   "data": "2026-11-28",
-   "ora": "19:00",
-   "formato": "chicca",
-   "titolo": "Chi è Boobie Ike? 🕶️ GTA 6"
-  },
-  {
    "data": "2026-11-29",
    "ora": "13:00",
    "formato": "chicca",
@@ -59,10 +41,16 @@
    "ora": "19:00",
    "formato": "chicca",
    "titolo": "Quando Rockstar ha detto sì 🕵️ GTA 6"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "19:00",
+   "formato": "chicca",
+   "titolo": "Chi è Raul Bautista? 🕶️ GTA 6"
   }
  ],
  "riserva": 2,
- "caricamenti_del_mese": "92 su 96",
+ "caricamenti_del_mese": "94 su 96",
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6"
  ],
@@ -97,5 +85,5 @@
    }
   ]
  },
- "aggiornato": "2026-11-28 16:17"
+ "aggiornato": "2026-11-29 00:03"
 }
