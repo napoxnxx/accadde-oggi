@@ -1007,7 +1007,8 @@
    "data": "2026-11-28",
    "slot": "notte",
    "uscita": "2026-11-29T07:00:00+01:00",
-   "riproposto": 1
+   "riproposto": 1,
+   "online": true
   },
   {
    "formato": "notizia",
