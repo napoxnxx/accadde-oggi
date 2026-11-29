@@ -1041,7 +1041,8 @@
    "preparato": "2026-11-26 00:02",
    "data": "2026-11-29",
    "slot": "sera",
-   "uscita": "2026-11-29T19:00:00+01:00"
+   "uscita": "2026-11-29T22:00:00+01:00",
+   "riproposto": 1
   },
   {
    "formato": "chicca",
@@ -1443,10 +1444,11 @@
   }
  ],
  "caricamenti": {
-  "2026-11-01": 96
+  "2026-11-01": 97
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
-  "29/11 05:01 non era uscito, riproposto per le 07:00: Non serve per forza uccidere 🎮 GTA 6"
+  "29/11 05:01 non era uscito, riproposto per le 07:00: Non serve per forza uccidere 🎮 GTA 6",
+  "29/11 20:15 non era uscito, riproposto per le 22:00: Lucia fa la storia 📼 GTA 6"
  ]
 }
