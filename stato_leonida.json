@@ -1,34 +1,10 @@
 {
  "scorta": [
   {
-   "data": "2026-11-29",
+   "data": "2026-12-01",
    "ora": "13:00",
-   "formato": "chicca",
-   "titolo": "I luoghi di Leonida 🌴 GTA 6"
-  },
-  {
-   "data": "2026-11-29",
-   "ora": "21:30",
-   "formato": "chicca",
-   "titolo": "Chi è Dre'Quan Priest? 🕶️ GTA 6"
-  },
-  {
-   "data": "2026-11-29",
-   "ora": "19:00",
-   "formato": "chicca",
-   "titolo": "Lucia fa la storia 📼 GTA 6"
-  },
-  {
-   "data": "2026-11-30",
-   "ora": "21:30",
-   "formato": "chicca",
-   "titolo": "Leonida Keys 🌴 GTA 6"
-  },
-  {
-   "data": "2026-11-30",
-   "ora": "19:00",
-   "formato": "chicca",
-   "titolo": "Il bagagliaio serve davvero 🎮 GTA 6"
+   "formato": "notizia",
+   "titolo": "GTA 6: l'album della colonna sonora è primo nella Billboard 200"
   },
   {
    "data": "2026-12-01",
@@ -53,10 +29,28 @@
    "ora": "19:00",
    "formato": "chicca",
    "titolo": "Chi è Raul Bautista? 🕶️ GTA 6"
+  },
+  {
+   "data": "2026-12-03",
+   "ora": "21:30",
+   "formato": "chicca",
+   "titolo": "Chi è Brian Heder? 🕶️ GTA 6"
+  },
+  {
+   "data": "2026-12-03",
+   "ora": "19:00",
+   "formato": "chicca",
+   "titolo": "San Andreas, anno 1992 📼 GTA 6"
+  },
+  {
+   "data": "2026-12-04",
+   "ora": "19:00",
+   "formato": "chicca",
+   "titolo": "I passanti ti notano 🎮 GTA 6"
   }
  ],
  "riserva": 2,
- "caricamenti_del_mese": "95 su 96",
+ "caricamenti_del_mese": "4 su 96",
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
   "29/11 05:01 non era uscito, riproposto per le 07:00: Non serve per forza uccidere 🎮 GTA 6",
@@ -94,5 +88,5 @@
    }
   ]
  },
- "aggiornato": "2026-11-29 00:17"
+ "aggiornato": "2026-12-01 00:07"
 }
