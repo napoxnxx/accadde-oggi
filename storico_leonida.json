@@ -1253,6 +1253,19 @@
    "data": "2026-12-04",
    "slot": "sera",
    "uscita": "2026-12-04T19:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Da tre protagonisti a due 📼 GTA 6",
+   "descrizione": "In GTA V i protagonisti erano tre: Michael, Franklin e Trevor.\nSi poteva passare da uno all'altro in qualsiasi momento.\nIn GTA 6 sono due: Jason e Lucia.\n\nMeglio due o tre? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- Wikipedia: https://en.wikipedia.org/wiki/Grand_Theft_Auto_V\n- Dazed (intervista a Rockstar): https://www.techradar.com/gaming/new-gta-6-details-reveal-a-bonnie-and-clyde-type-narrative-life-sim-systems-and-the-ability-to-seamlessly-swap-between-jason-and-lucia-during-gameplay\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Lucia_Caminos_12.jpg, Jason_Duval_11.jpg, Jason_and_Lucia_11.jpg, Port_Gellhorn_04.jpg, Grassrivers_08.jpg, Grassrivers_01.jpg, Leonida_Keys_04.jpg, Brian_Heder_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4",
+   "tag": "notte-2026-12-04",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notte-2026-12-04/notte-2026-12-04.mp4",
+   "dimensione": 15291035,
+   "preparato": "2026-12-01 05:03",
+   "data": "2026-12-04",
+   "slot": "notte",
+   "uscita": "2026-12-04T21:30:00+01:00"
   }
  ],
  "riserva": [
@@ -1278,13 +1291,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Vice_City_01.jpg",
-  "media_rockstar/artwork/DreQuan_Priest_phone.jpg",
-  "media_rockstar/screenshot/Jason_Duval_14.jpg",
-  "media_rockstar/screenshot/Leonida_Keys_04.jpg",
-  "media_rockstar/artwork/Jason_and_Lucia_02_portrait.jpg",
-  "media_rockstar/screenshot/Lucia_Caminos_01.jpg",
-  "media_rockstar/screenshot/Jason_Duval_05.jpg",
   "media_rockstar/screenshot/Vice_City_20.jpg",
   "media_rockstar/vintage/VINTAGE_VICE_CITY_WEAPON_PATTERN_01.jpg",
   "media_rockstar/screenshot/Vice_City_03.jpg",
@@ -1337,7 +1343,14 @@
   "media_rockstar/vintage/VINTAGE_VICE_CITY_WEAPON_PATTERN_01.jpg",
   "media_rockstar/screenshot/Vice_City_11.jpg",
   "media_rockstar/screenshot/Port_Gellhorn_07.jpg",
-  "media_rockstar/screenshot/Grassrivers_06.jpg"
+  "media_rockstar/screenshot/Grassrivers_06.jpg",
+  "media_rockstar/screenshot/Lucia_Caminos_12.jpg",
+  "media_rockstar/screenshot/Jason_Duval_11.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_11.jpg",
+  "media_rockstar/screenshot/Port_Gellhorn_04.jpg",
+  "media_rockstar/screenshot/Grassrivers_08.jpg",
+  "media_rockstar/screenshot/Grassrivers_01.jpg",
+  "media_rockstar/screenshot/Leonida_Keys_04.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
@@ -1516,11 +1529,15 @@
   {
    "id": "g-passanti",
    "data": "2026-12-04"
+  },
+  {
+   "id": "s-tre",
+   "data": "2026-12-04"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 4
+  "2026-12-01": 5
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
