@@ -1213,7 +1213,8 @@
    "chiave": "soggetti:billboard 200|gta 6|gta 6: the album",
    "data": "2026-12-01",
    "slot": "notizia",
-   "uscita": "2026-12-01T13:00:00+01:00"
+   "uscita": "2026-12-01T13:00:00+01:00",
+   "online": true
   },
   {
    "formato": "chicca",
