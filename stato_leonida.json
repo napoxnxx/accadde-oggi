@@ -71,7 +71,6 @@
   "clip": 8
  },
  "problemi": [
-  "2026-11-15: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-11-16: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-11-16: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-11-16: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
@@ -82,7 +81,8 @@
   "2026-11-28: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-11-28: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-02: notizia, notizia: Claude: tatus\":429,\"api_error_type\":\"rate_limit_error\",\"api_error_origin\":\"first_party\",\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your weekly limit · resets Dec 3, 5am (UTC)\",\"type\":\"result\",\"duration_ms\":336,\"uuid\":\"d894f8d1-92c1-48dd-b14c-deb517ce7a70\",\"queued_turn_c",
-  "2026-12-02: notizia, notizia: Claude: tatus\":429,\"api_error_type\":\"rate_limit_error\",\"api_error_origin\":\"first_party\",\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your weekly limit · resets Dec 3, 5am (UTC)\",\"type\":\"result\",\"duration_ms\":402,\"uuid\":\"b68bcfc3-63aa-4842-be95-c07ef9323581\",\"queued_turn_c"
+  "2026-12-02: notizia, notizia: Claude: tatus\":429,\"api_error_type\":\"rate_limit_error\",\"api_error_origin\":\"first_party\",\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your weekly limit · resets Dec 3, 5am (UTC)\",\"type\":\"result\",\"duration_ms\":402,\"uuid\":\"b68bcfc3-63aa-4842-be95-c07ef9323581\",\"queued_turn_c",
+  "2026-12-02: notizia, notizia: Claude: error_status\":429,\"api_error_type\":\"rate_limit_error\",\"api_error_origin\":\"first_party\",\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your weekly limit · resets 5am (UTC)\",\"type\":\"result\",\"duration_ms\":434,\"uuid\":\"335078b5-91db-437e-bd20-2348160ae78c\",\"queued_turn_c"
  ],
  "prova": {
   "quando": "2026-11-18 22:10",
@@ -96,5 +96,5 @@
    }
   ]
  },
- "aggiornato": "2026-12-02 00:19"
+ "aggiornato": "2026-12-02 16:02"
 }
