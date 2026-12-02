@@ -1337,6 +1337,19 @@
    "data": "2026-12-06",
    "slot": "sera",
    "uscita": "2026-12-06T19:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Le tue scelte contano 🎮 GTA 6",
+   "descrizione": "Rockstar dice che la storia è pensata per essere rigiocata.\nAlcune piccole scelte possono avere conseguenze più avanti.\nE certe missioni si possono affrontare in modi diversi.\n\nLo rigiocherai? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- IGN (intervista a Rockstar): https://www.vice.com/en/article/rockstar-reveals-35-new-gta-6-features-ign/\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Port_Gellhorn_04.jpg, Jason_and_Lucia_02_tablet.jpg, Grassrivers_08.jpg, Lucia_Caminos_06.jpg, Leonida_Keys_07.jpg, Port_Gellhorn_07.jpg, Grassrivers_06.jpg, Jason_Duval_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4",
+   "tag": "notte-2026-12-06",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notte-2026-12-06/notte-2026-12-06.mp4",
+   "dimensione": 13105780,
+   "preparato": "2026-12-03 00:33",
+   "data": "2026-12-06",
+   "slot": "notte",
+   "uscita": "2026-12-06T21:30:00+01:00"
   }
  ],
  "riserva": [
@@ -1362,13 +1375,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Jason_Duval_06.jpg",
-  "media_rockstar/artwork/Jason_Lucia_Lock_And_Load_phone.jpg",
-  "media_rockstar/screenshot/Leonida_Keys_05.jpg",
-  "media_rockstar/screenshot/Grassrivers_04.jpg",
-  "media_rockstar/artwork/Brian_Heder_tablet.jpg",
-  "media_rockstar/screenshot/Brian_Heder_04.jpg",
-  "media_rockstar/screenshot/Brian_Heder_01.jpg",
   "media_rockstar/screenshot/Vice_City_01.jpg",
   "media_rockstar/screenshot/Vice_City_14.jpg",
   "media_rockstar/screenshot/Vice_City_23.jpg",
@@ -1421,7 +1427,14 @@
   "media_rockstar/screenshot/Jason_Duval_18.jpg",
   "media_rockstar/screenshot/Leonida_Keys_02.jpg",
   "media_rockstar/screenshot/Vice_City_09.jpg",
-  "media_rockstar/screenshot/Ambrosia_05.jpg"
+  "media_rockstar/screenshot/Ambrosia_05.jpg",
+  "media_rockstar/screenshot/Port_Gellhorn_04.jpg",
+  "media_rockstar/artwork/Jason_and_Lucia_02_tablet.jpg",
+  "media_rockstar/screenshot/Grassrivers_08.jpg",
+  "media_rockstar/screenshot/Lucia_Caminos_06.jpg",
+  "media_rockstar/screenshot/Leonida_Keys_07.jpg",
+  "media_rockstar/screenshot/Port_Gellhorn_07.jpg",
+  "media_rockstar/screenshot/Grassrivers_06.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
@@ -1625,11 +1638,15 @@
   {
    "id": "s-gta4",
    "data": "2026-12-06"
+  },
+  {
+   "id": "g-scelte",
+   "data": "2026-12-06"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 10
+  "2026-12-01": 11
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
