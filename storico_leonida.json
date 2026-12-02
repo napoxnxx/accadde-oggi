@@ -1324,6 +1324,19 @@
    "data": "2026-12-03",
    "slot": "notizia",
    "uscita": "2026-12-03T13:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Niko Bellic a Liberty City 📼 GTA 6",
+   "descrizione": "GTA IV è uscito il 29 aprile 2008.\nIl protagonista è Niko Bellic, arrivato a Liberty City dall'Europa dell'Est.\nÈ stato il primo GTA in alta definizione.\n\nTi manca niko? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- Wikipedia: https://en.wikipedia.org/wiki/Grand_Theft_Auto_IV\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Jason_and_Lucia_07.jpg, Ambrosia_06.jpg, Grassrivers_07.jpg, Jason_Duval_18.jpg, Leonida_Keys_02.jpg, Vice_City_09.jpg, Ambrosia_05.jpg, Real_Dimez_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4",
+   "tag": "sera-2026-12-06",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/sera-2026-12-06/sera-2026-12-06.mp4",
+   "dimensione": 14075561,
+   "preparato": "2026-12-03 00:03",
+   "data": "2026-12-06",
+   "slot": "sera",
+   "uscita": "2026-12-06T19:00:00+01:00"
   }
  ],
  "riserva": [
@@ -1349,13 +1362,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Vice_City_15.jpg",
-  "media_rockstar/screenshot/Leonida_Keys_01.jpg",
-  "media_rockstar/screenshot/Port_Gellhorn_05.jpg",
-  "media_rockstar/artwork/Real_Dimez_portrait.jpg",
-  "media_rockstar/screenshot/Mount_Kalaga_National_Park_04.jpg",
-  "media_rockstar/screenshot/Brian_Heder_02.jpg",
-  "media_rockstar/screenshot/Jason_Duval_07.jpg",
   "media_rockstar/screenshot/Jason_Duval_06.jpg",
   "media_rockstar/artwork/Jason_Lucia_Lock_And_Load_phone.jpg",
   "media_rockstar/screenshot/Leonida_Keys_05.jpg",
@@ -1408,7 +1414,14 @@
   "media_rockstar/screenshot/Vice_City_05.jpg",
   "media_rockstar/screenshot/Mount_Kalaga_National_Park_02.jpg",
   "media_rockstar/vintage/VINTAGE_VICE_CITY_WEAPON_PATTERN_01.jpg",
-  "media_rockstar/screenshot/Vice_City_26.jpg"
+  "media_rockstar/screenshot/Vice_City_26.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_07.jpg",
+  "media_rockstar/screenshot/Ambrosia_06.jpg",
+  "media_rockstar/screenshot/Grassrivers_07.jpg",
+  "media_rockstar/screenshot/Jason_Duval_18.jpg",
+  "media_rockstar/screenshot/Leonida_Keys_02.jpg",
+  "media_rockstar/screenshot/Vice_City_09.jpg",
+  "media_rockstar/screenshot/Ambrosia_05.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
@@ -1608,11 +1621,15 @@
   {
    "id": "real-dimez",
    "data": "2026-12-03"
+  },
+  {
+   "id": "s-gta4",
+   "data": "2026-12-06"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 9
+  "2026-12-01": 10
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
