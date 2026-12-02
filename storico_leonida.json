@@ -1309,6 +1309,19 @@
    "data": "2026-12-05",
    "slot": "notte",
    "uscita": "2026-12-05T21:30:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Chi sono i Real Dimez? 🕶️ GTA 6",
+   "descrizione": "Sono un duo nato tra i banchi del liceo.\nHanno conquistato il pubblico con i social e la musica.\nDopo un successo con DWNPLY hanno firmato con la Only Raw Records.\n\nTi piace la loro musica? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nInformazioni ufficiali di Rockstar Games (rockstargames.com/VI), raccontate con parole nostre.\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Real_Dimez_02.jpg, Real_Dimez_tablet.jpg, Real_Dimez_portrait.jpg, Vice_City_05.jpg, Mount_Kalaga_National_Park_02.jpg, VINTAGE_VICE_CITY_WEAPON_PATTERN_01.jpg, Vice_City_26.jpg, Lucia_Caminos_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4",
+   "tag": "notizia-2026-12-03",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notizia-2026-12-03/notizia-2026-12-03.mp4",
+   "dimensione": 12661671,
+   "preparato": "2026-12-02 16:17",
+   "data": "2026-12-03",
+   "slot": "notizia",
+   "uscita": "2026-12-03T13:00:00+01:00"
   }
  ],
  "riserva": [
@@ -1334,13 +1347,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Leonida_Keys_03.jpg",
-  "media_rockstar/screenshot/Vice_City_18.jpg",
-  "media_rockstar/screenshot/Vice_City_06.jpg",
-  "media_rockstar/screenshot/Vice_City_10.jpg",
-  "media_rockstar/screenshot/Cal_Hampton_03.jpg",
-  "media_rockstar/screenshot/Vice_City_13.jpg",
-  "media_rockstar/screenshot/Real_Dimez_01.jpg",
   "media_rockstar/screenshot/Vice_City_15.jpg",
   "media_rockstar/screenshot/Leonida_Keys_01.jpg",
   "media_rockstar/screenshot/Port_Gellhorn_05.jpg",
@@ -1393,13 +1399,20 @@
   "media_rockstar/screenshot/Jason_and_Lucia_18.jpg",
   "media_rockstar/screenshot/Lucia_Caminos_11.jpg",
   "media_rockstar/screenshot/DreQuan_Priest_03.jpg",
-  "media_rockstar/artwork/Brian_Heder_tablet.jpg"
+  "media_rockstar/artwork/Brian_Heder_tablet.jpg",
+  "media_rockstar/screenshot/Real_Dimez_02.jpg",
+  "media_rockstar/artwork/Real_Dimez_tablet.jpg",
+  "media_rockstar/artwork/Real_Dimez_portrait.jpg",
+  "media_rockstar/screenshot/Vice_City_05.jpg",
+  "media_rockstar/screenshot/Mount_Kalaga_National_Park_02.jpg",
+  "media_rockstar/vintage/VINTAGE_VICE_CITY_WEAPON_PATTERN_01.jpg",
+  "media_rockstar/screenshot/Vice_City_26.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
   "notizia": 1,
   "2026-12-02:notizia": 2,
-  "2026-12-03:notizia": 1
+  "2026-12-03:notizia": 2
  },
  "chicche_usate": [
   {
@@ -1589,11 +1602,15 @@
   {
    "id": "s-gta3",
    "data": "2026-12-05"
+  },
+  {
+   "id": "real-dimez",
+   "data": "2026-12-03"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 8
+  "2026-12-01": 9
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
