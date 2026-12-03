@@ -1351,6 +1351,26 @@
    "data": "2026-12-06",
    "slot": "notte",
    "uscita": "2026-12-06T21:30:00+01:00"
+  },
+  {
+   "formato": "notizia",
+   "titolo": "GTA 6 è il gioco fisico più venduto negli USA, anche senza disco",
+   "descrizione": "GTA 6 è il gioco fisico più venduto dell'anno negli Stati Uniti.\nÈ il miglior lancio retail negli USA dai tempi di Zelda: Tears of the Kingdom.\nIl risultato arriva anche se la confezione contiene solo un codice, senza disco.\n\nTu cosa ne pensi? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nNotizia confermata da almeno 3 testate diverse e raccontata con parole nostre. Fonti:\n- Everyeye.it: https://www.everyeye.it/notizie/gta-6-pubblicato-disco-usa-miglior-debutto-retail-tempi-zelda-tears-of-the-kingdom-914923.html\n- Eurogamer: https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda\n- IGN: https://www.ign.com/articles/gta-6-is-the-best-selling-physical-game-of-2026-in-the-united-states-despite-not-having-a-disc\n- GameSpot: https://www.gamespot.com/articles/despite-being-a-code-in-a-box-gta-6-just-outsold-years-of-physical-games/\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Fonti: Everyeye.it, Eurogamer, IGN, GameSpot",
+   "tag": "notizia-2026-12-04",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notizia-2026-12-04/notizia-2026-12-04.mp4",
+   "dimensione": 17546713,
+   "preparato": "2026-12-03 16:04",
+   "link": [
+    "https://www.everyeye.it/notizie/gta-6-pubblicato-disco-usa-miglior-debutto-retail-tempi-zelda-tears-of-the-kingdom-914923.html",
+    "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
+    "https://www.ign.com/articles/gta-6-is-the-best-selling-physical-game-of-2026-in-the-united-states-despite-not-having-a-disc",
+    "https://www.gamespot.com/articles/despite-being-a-code-in-a-box-gta-6-just-outsold-years-of-physical-games/"
+   ],
+   "chiave": "soggetti:gta 6|rockstar",
+   "data": "2026-12-04",
+   "slot": "notizia",
+   "uscita": "2026-12-04T13:00:00+01:00"
   }
  ],
  "riserva": [
@@ -1376,13 +1396,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Vice_City_01.jpg",
-  "media_rockstar/screenshot/Vice_City_14.jpg",
-  "media_rockstar/screenshot/Vice_City_23.jpg",
-  "media_rockstar/screenshot/Ambrosia_02.jpg",
-  "media_rockstar/screenshot/Vice_City_25.jpg",
-  "media_rockstar/screenshot/Vice_City_09.jpg",
-  "media_rockstar/screenshot/Vice_City_21.jpg",
   "media_rockstar/vintage/VINTAGE_VICE_CITY_WEAPON_PATTERN_01.jpg",
   "media_rockstar/screenshot/Vice_City_11.jpg",
   "media_rockstar/screenshot/Port_Gellhorn_07.jpg",
@@ -1435,13 +1448,20 @@
   "media_rockstar/screenshot/Lucia_Caminos_06.jpg",
   "media_rockstar/screenshot/Leonida_Keys_07.jpg",
   "media_rockstar/screenshot/Port_Gellhorn_07.jpg",
-  "media_rockstar/screenshot/Grassrivers_06.jpg"
+  "media_rockstar/screenshot/Grassrivers_06.jpg",
+  "media_rockstar/screenshot/Port_Gellhorn_06.jpg",
+  "media_rockstar/artwork/Jason_and_Lucia_02_portrait.jpg",
+  "media_rockstar/screenshot/Jason_Duval_12.jpg",
+  "media_rockstar/screenshot/Brian_Heder_04.jpg",
+  "media_rockstar/screenshot/Cal_Hampton_02.jpg",
+  "media_rockstar/screenshot/Ambrosia_03.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_14.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
   "notizia": 1,
-  "2026-12-02:notizia": 2,
-  "2026-12-03:notizia": 2
+  "2026-12-03:notizia": 2,
+  "2026-12-04:notizia": 1
  },
  "chicche_usate": [
   {
@@ -1647,7 +1667,7 @@
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 11
+  "2026-12-01": 12
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
