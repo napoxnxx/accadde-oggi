@@ -1323,7 +1323,8 @@
    "preparato": "2026-12-02 16:17",
    "data": "2026-12-03",
    "slot": "notizia",
-   "uscita": "2026-12-03T13:00:00+01:00"
+   "uscita": "2026-12-03T13:00:00+01:00",
+   "online": true
   },
   {
    "formato": "chicca",
