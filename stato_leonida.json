@@ -1,24 +1,6 @@
 {
  "scorta": [
   {
-   "data": "2026-12-04",
-   "ora": "13:00",
-   "formato": "notizia",
-   "titolo": "GTA 6 è il gioco fisico più venduto negli USA, anche senza disco"
-  },
-  {
-   "data": "2026-12-04",
-   "ora": "21:30",
-   "formato": "chicca",
-   "titolo": "Da tre protagonisti a due 📼 GTA 6"
-  },
-  {
-   "data": "2026-12-04",
-   "ora": "19:00",
-   "formato": "chicca",
-   "titolo": "I passanti ti notano 🎮 GTA 6"
-  },
-  {
    "data": "2026-12-05",
    "ora": "13:00",
    "formato": "chicca",
@@ -59,10 +41,22 @@
    "ora": "19:00",
    "formato": "chicca",
    "titolo": "Il panino da 30.000 calorie 🎮 GTA 6"
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "21:30",
+   "formato": "chicca",
+   "titolo": "L'unico GTA in una città vera 📼 GTA 6"
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "19:00",
+   "formato": "chicca",
+   "titolo": "Cosa vuol dire Grand Theft Auto 📼 GTA 6"
   }
  ],
  "riserva": 2,
- "caricamenti_del_mese": "15 su 96",
+ "caricamenti_del_mese": "17 su 96",
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
   "29/11 05:01 non era uscito, riproposto per le 07:00: Non serve per forza uccidere 🎮 GTA 6",
@@ -102,5 +96,5 @@
    }
   ]
  },
- "aggiornato": "2026-12-04 16:17"
+ "aggiornato": "2026-12-05 00:04"
 }

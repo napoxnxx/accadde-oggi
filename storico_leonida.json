@@ -1415,6 +1415,32 @@
    "data": "2026-12-05",
    "slot": "notizia",
    "uscita": "2026-12-05T13:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Cosa vuol dire Grand Theft Auto 📼 GTA 6",
+   "descrizione": "Negli Stati Uniti grand theft auto è il nome di un reato.\nÈ il furto di un'automobile.\nCioè la prima cosa che si fa in ogni GTA.\n\nLo sapevi già? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- Wikipedia: https://en.wikipedia.org/wiki/Grand_Theft_Auto\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Lucia_Caminos_13.jpg, Vice_City_08.jpg, Jason_Lucia_Lock_And_Load_tablet.jpg, Mount_Kalaga_National_Park_01.jpg, DreQuan_Priest_phone.jpg, Lucia_Caminos_06.jpg, Jason_and_Lucia_19.jpg, Real_Dimez_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4",
+   "tag": "sera-2026-12-08",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/sera-2026-12-08/sera-2026-12-08.mp4",
+   "dimensione": 12195826,
+   "preparato": "2026-12-05 00:03",
+   "data": "2026-12-08",
+   "slot": "sera",
+   "uscita": "2026-12-08T19:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "L'unico GTA in una città vera 📼 GTA 6",
+   "descrizione": "Nel 1999 è uscito GTA London 1969.\nÈ l'unico GTA ambientato in una città reale.\nEd è anche l'unico fuori dagli Stati Uniti.\n\nUn GTA in italia lo vorresti? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- Wikipedia: https://en.wikipedia.org/wiki/Grand_Theft_Auto:_London_1969\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Vice_City_19.jpg, Raul_Bautista_01.jpg, Jason_Duval_13.jpg, Grassrivers_03.jpg, Jason_and_Lucia_Beach_phone.jpg, Jason_Duval_01.jpg, Jason_and_Lucia_02_phone_B.jpg, Boobie_Ike_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4",
+   "tag": "notte-2026-12-08",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notte-2026-12-08/notte-2026-12-08.mp4",
+   "dimensione": 14199540,
+   "preparato": "2026-12-05 00:04",
+   "data": "2026-12-08",
+   "slot": "notte",
+   "uscita": "2026-12-08T21:30:00+01:00"
   }
  ],
  "riserva": [
@@ -1440,20 +1466,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/artwork/Brian_Heder_phone.jpg",
-  "media_rockstar/screenshot/Vice_City_27.jpg",
-  "media_rockstar/screenshot/Brian_Heder_03.jpg",
-  "media_rockstar/screenshot/Jason_Duval_13.jpg",
-  "media_rockstar/screenshot/Jason_Duval_14.jpg",
-  "media_rockstar/screenshot/Jason_Duval_04.jpg",
-  "media_rockstar/screenshot/Lucia_Caminos_14.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_18.jpg",
-  "media_rockstar/screenshot/Lucia_Caminos_11.jpg",
-  "media_rockstar/screenshot/DreQuan_Priest_03.jpg",
-  "media_rockstar/artwork/Brian_Heder_tablet.jpg",
-  "media_rockstar/screenshot/Real_Dimez_02.jpg",
-  "media_rockstar/artwork/Real_Dimez_tablet.jpg",
-  "media_rockstar/artwork/Real_Dimez_portrait.jpg",
   "media_rockstar/screenshot/Vice_City_05.jpg",
   "media_rockstar/screenshot/Mount_Kalaga_National_Park_02.jpg",
   "media_rockstar/vintage/VINTAGE_VICE_CITY_WEAPON_PATTERN_01.jpg",
@@ -1499,7 +1511,21 @@
   "media_rockstar/screenshot/Grassrivers_07.jpg",
   "media_rockstar/screenshot/Grassrivers_05.jpg",
   "media_rockstar/screenshot/Vice_City_27.jpg",
-  "media_rockstar/screenshot/Grassrivers_02.jpg"
+  "media_rockstar/screenshot/Grassrivers_02.jpg",
+  "media_rockstar/screenshot/Lucia_Caminos_13.jpg",
+  "media_rockstar/screenshot/Vice_City_08.jpg",
+  "media_rockstar/artwork/Jason_Lucia_Lock_And_Load_tablet.jpg",
+  "media_rockstar/screenshot/Mount_Kalaga_National_Park_01.jpg",
+  "media_rockstar/artwork/DreQuan_Priest_phone.jpg",
+  "media_rockstar/screenshot/Lucia_Caminos_06.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_19.jpg",
+  "media_rockstar/screenshot/Vice_City_19.jpg",
+  "media_rockstar/screenshot/Raul_Bautista_01.jpg",
+  "media_rockstar/screenshot/Jason_Duval_13.jpg",
+  "media_rockstar/screenshot/Grassrivers_03.jpg",
+  "media_rockstar/artwork/Jason_and_Lucia_Beach_phone.jpg",
+  "media_rockstar/screenshot/Jason_Duval_01.jpg",
+  "media_rockstar/artwork/Jason_and_Lucia_02_phone_B.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
@@ -1719,11 +1745,19 @@
   {
    "id": "s-tommy",
    "data": "2026-12-05"
+  },
+  {
+   "id": "s-nome",
+   "data": "2026-12-08"
+  },
+  {
+   "id": "s-londra",
+   "data": "2026-12-08"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 15
+  "2026-12-01": 17
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
