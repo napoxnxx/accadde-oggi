@@ -1442,6 +1442,19 @@
    "data": "2026-12-08",
    "slot": "notte",
    "uscita": "2026-12-08T21:30:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Otto anni senza un gioco nuovo 📼 GTA 6",
+   "descrizione": "L'ultimo grande gioco di Rockstar è Red Dead Redemption 2.\nÈ uscito il 26 ottobre 2018.\nGTA 6 arriva otto anni dopo.\n\nNe è valsa la pena? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- Wikipedia: https://en.wikipedia.org/wiki/Red_Dead_Redemption_2\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Brian_Heder_03.jpg, Jason_and_Lucia_16.jpg, Jason_and_Lucia_Motel_portrait.jpg, Jason_Duval_04.jpg, Brian_Heder_tablet.jpg, Jason_Lucia_Lock_And_Load_phone.jpg, Jason_and_Lucia_09.jpg, Raul_Bautista_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4",
+   "tag": "notizia-2026-12-06",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notizia-2026-12-06/notizia-2026-12-06.mp4",
+   "dimensione": 13619651,
+   "preparato": "2026-12-05 16:17",
+   "data": "2026-12-06",
+   "slot": "notizia",
+   "uscita": "2026-12-06T13:00:00+01:00"
   }
  ],
  "riserva": [
@@ -1467,13 +1480,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Vice_City_05.jpg",
-  "media_rockstar/screenshot/Mount_Kalaga_National_Park_02.jpg",
-  "media_rockstar/vintage/VINTAGE_VICE_CITY_WEAPON_PATTERN_01.jpg",
-  "media_rockstar/screenshot/Vice_City_26.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_07.jpg",
-  "media_rockstar/screenshot/Ambrosia_06.jpg",
-  "media_rockstar/screenshot/Grassrivers_07.jpg",
   "media_rockstar/screenshot/Jason_Duval_18.jpg",
   "media_rockstar/screenshot/Leonida_Keys_02.jpg",
   "media_rockstar/screenshot/Vice_City_09.jpg",
@@ -1526,13 +1532,20 @@
   "media_rockstar/screenshot/Grassrivers_03.jpg",
   "media_rockstar/artwork/Jason_and_Lucia_Beach_phone.jpg",
   "media_rockstar/screenshot/Jason_Duval_01.jpg",
-  "media_rockstar/artwork/Jason_and_Lucia_02_phone_B.jpg"
+  "media_rockstar/artwork/Jason_and_Lucia_02_phone_B.jpg",
+  "media_rockstar/screenshot/Brian_Heder_03.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_16.jpg",
+  "media_rockstar/artwork/Jason_and_Lucia_Motel_portrait.jpg",
+  "media_rockstar/screenshot/Jason_Duval_04.jpg",
+  "media_rockstar/artwork/Brian_Heder_tablet.jpg",
+  "media_rockstar/artwork/Jason_Lucia_Lock_And_Load_phone.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_09.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
   "notizia": 1,
   "2026-12-05:notizia": 2,
-  "2026-12-06:notizia": 1
+  "2026-12-06:notizia": 2
  },
  "chicche_usate": [
   {
@@ -1754,11 +1767,15 @@
   {
    "id": "s-londra",
    "data": "2026-12-08"
+  },
+  {
+   "id": "s-rdr2",
+   "data": "2026-12-06"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 17
+  "2026-12-01": 18
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
