@@ -1499,6 +1499,32 @@
    "data": "2026-12-07",
    "slot": "notizia",
    "uscita": "2026-12-07T13:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Dove è nato tutto 📼 GTA 6",
+   "descrizione": "Il primo Grand Theft Auto è uscito nel 1997, con la visuale dall'alto.\nL'aveva creato DMA Design, uno studio scozzese.\nQuello studio oggi si chiama Rockstar North.\n\nQual è stato il tuo primo GTA? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- Rockstar Games: https://www.rockstargames.com\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Lucia_Caminos_02.jpg, Jason_and_Lucia_01_ultrawide.jpg, Lucia_Caminos_01.jpg, Boobie_Ike_tablet.jpg, Leonida_Keys_04.jpg, Real_Dimez_01.jpg, DreQuan_Priest_02.jpg, Lucia_Caminos_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4",
+   "tag": "sera-2026-12-10",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/sera-2026-12-10/sera-2026-12-10.mp4",
+   "dimensione": 15329079,
+   "preparato": "2026-12-07 00:03",
+   "data": "2026-12-10",
+   "slot": "sera",
+   "uscita": "2026-12-10T19:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Leonida è la Florida? 🌴 GTA 6",
+   "descrizione": "Leonida è lo stato inventato di GTA 6, ispirato alla Florida.\nVice City è la sua versione di Miami.\nE le Leonida Keys ricordano le Florida Keys.\n\nCi andresti in vacanza? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- Rockstar Games: https://www.rockstargames.com/VI\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Vice_City_06.jpg, Vice_City_05.jpg, Vice_City_24.jpg, Mount_Kalaga_National_Park_03.jpg, Vice_City_22.jpg, Leonida_Keys_07.jpg, Ambrosia_05.jpg, Real_Dimez_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4",
+   "tag": "notte-2026-12-10",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notte-2026-12-10/notte-2026-12-10.mp4",
+   "dimensione": 14638130,
+   "preparato": "2026-12-07 00:04",
+   "data": "2026-12-10",
+   "slot": "notte",
+   "uscita": "2026-12-10T21:30:00+01:00"
   }
  ],
  "riserva": [
@@ -1524,20 +1550,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/artwork/Raul_Bautista_portrait.jpg",
-  "media_rockstar/screenshot/Port_Gellhorn_03.jpg",
-  "media_rockstar/screenshot/Lucia_Caminos_12.jpg",
-  "media_rockstar/screenshot/Ambrosia_01.jpg",
-  "media_rockstar/screenshot/Vice_City_24.jpg",
-  "media_rockstar/screenshot/Vice_City_01.jpg",
-  "media_rockstar/screenshot/Vice_City_25.jpg",
-  "media_rockstar/screenshot/Vice_City_23.jpg",
-  "media_rockstar/screenshot/Vice_City_12.jpg",
-  "media_rockstar/screenshot/Mount_Kalaga_National_Park_02.jpg",
-  "media_rockstar/screenshot/Vice_City_14.jpg",
-  "media_rockstar/screenshot/Vice_City_17.jpg",
-  "media_rockstar/screenshot/Vice_City_05.jpg",
-  "media_rockstar/screenshot/Vice_City_06.jpg",
   "media_rockstar/screenshot/Grassrivers_07.jpg",
   "media_rockstar/screenshot/Grassrivers_05.jpg",
   "media_rockstar/screenshot/Vice_City_27.jpg",
@@ -1583,7 +1595,21 @@
   "media_rockstar/screenshot/Leonida_Keys_01.jpg",
   "media_rockstar/screenshot/Grassrivers_06.jpg",
   "media_rockstar/screenshot/Vice_City_15.jpg",
-  "media_rockstar/screenshot/Vice_City_01.jpg"
+  "media_rockstar/screenshot/Vice_City_01.jpg",
+  "media_rockstar/screenshot/Lucia_Caminos_02.jpg",
+  "media_rockstar/artwork/Jason_and_Lucia_01_ultrawide.jpg",
+  "media_rockstar/screenshot/Lucia_Caminos_01.jpg",
+  "media_rockstar/artwork/Boobie_Ike_tablet.jpg",
+  "media_rockstar/screenshot/Leonida_Keys_04.jpg",
+  "media_rockstar/screenshot/Real_Dimez_01.jpg",
+  "media_rockstar/screenshot/DreQuan_Priest_02.jpg",
+  "media_rockstar/screenshot/Vice_City_06.jpg",
+  "media_rockstar/screenshot/Vice_City_05.jpg",
+  "media_rockstar/screenshot/Vice_City_24.jpg",
+  "media_rockstar/screenshot/Mount_Kalaga_National_Park_03.jpg",
+  "media_rockstar/screenshot/Vice_City_22.jpg",
+  "media_rockstar/screenshot/Leonida_Keys_07.jpg",
+  "media_rockstar/screenshot/Ambrosia_05.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
@@ -1827,11 +1853,19 @@
   {
    "id": "g-cavigliera",
    "data": "2026-12-07"
+  },
+  {
+   "id": "s-gta1",
+   "data": "2026-12-10"
+  },
+  {
+   "id": "s-florida",
+   "data": "2026-12-10"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 21
+  "2026-12-01": 23
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
