@@ -1484,6 +1484,19 @@
    "data": "2026-12-09",
    "slot": "notte",
    "uscita": "2026-12-09T21:30:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "La cavigliera di Lucia 👀 GTA 6",
+   "descrizione": "Lucia porta un braccialetto elettronico alla caviglia.\nSecondo Rockstar ha un ruolo importante nella storia.\nAnche in come lei e Jason si mettono insieme.\n\nCome se lo toglierà? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- IGN (intervista a Rockstar): https://www.vice.com/en/article/rockstar-reveals-35-new-gta-6-features-ign/\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Jason_and_Lucia_17.jpg, Jason_and_Lucia_08.jpg, Lucia_Caminos_12.jpg, Leonida_Keys_01.jpg, Grassrivers_06.jpg, Vice_City_15.jpg, Vice_City_01.jpg, Jason_Duval_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4",
+   "tag": "notizia-2026-12-07",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notizia-2026-12-07/notizia-2026-12-07.mp4",
+   "dimensione": 13578975,
+   "preparato": "2026-12-06 16:17",
+   "data": "2026-12-07",
+   "slot": "notizia",
+   "uscita": "2026-12-07T13:00:00+01:00"
   }
  ],
  "riserva": [
@@ -1509,13 +1522,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Brian_Heder_04.jpg",
-  "media_rockstar/screenshot/Cal_Hampton_02.jpg",
-  "media_rockstar/screenshot/Ambrosia_03.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_14.jpg",
-  "media_rockstar/screenshot/DreQuan_Priest_04.jpg",
-  "media_rockstar/screenshot/Vice_City_02.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_08.jpg",
   "media_rockstar/artwork/Raul_Bautista_portrait.jpg",
   "media_rockstar/screenshot/Port_Gellhorn_03.jpg",
   "media_rockstar/screenshot/Lucia_Caminos_12.jpg",
@@ -1568,13 +1574,20 @@
   "media_rockstar/screenshot/Vice_City_26.jpg",
   "media_rockstar/screenshot/Grassrivers_04.jpg",
   "media_rockstar/screenshot/Vice_City_13.jpg",
-  "media_rockstar/screenshot/Vice_City_12.jpg"
+  "media_rockstar/screenshot/Vice_City_12.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_17.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_08.jpg",
+  "media_rockstar/screenshot/Lucia_Caminos_12.jpg",
+  "media_rockstar/screenshot/Leonida_Keys_01.jpg",
+  "media_rockstar/screenshot/Grassrivers_06.jpg",
+  "media_rockstar/screenshot/Vice_City_15.jpg",
+  "media_rockstar/screenshot/Vice_City_01.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
   "notizia": 1,
   "2026-12-06:notizia": 2,
-  "2026-12-07:notizia": 1
+  "2026-12-07:notizia": 2
  },
  "chicche_usate": [
   {
@@ -1808,11 +1821,15 @@
   {
    "id": "g-cambio",
    "data": "2026-12-09"
+  },
+  {
+   "id": "g-cavigliera",
+   "data": "2026-12-07"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 20
+  "2026-12-01": 21
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
