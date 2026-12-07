@@ -1,24 +1,6 @@
 {
  "scorta": [
   {
-   "data": "2026-12-07",
-   "ora": "13:00",
-   "formato": "chicca",
-   "titolo": "La cavigliera di Lucia 👀 GTA 6"
-  },
-  {
-   "data": "2026-12-07",
-   "ora": "21:30",
-   "formato": "chicca",
-   "titolo": "Vice City e gli anni '80 📼 GTA 6"
-  },
-  {
-   "data": "2026-12-07",
-   "ora": "19:00",
-   "formato": "chicca",
-   "titolo": "Il panino da 30.000 calorie 🎮 GTA 6"
-  },
-  {
    "data": "2026-12-08",
    "ora": "13:00",
    "formato": "chicca",
@@ -59,10 +41,22 @@
    "ora": "19:00",
    "formato": "chicca",
    "titolo": "Dove è nato tutto 📼 GTA 6"
+  },
+  {
+   "data": "2026-12-11",
+   "ora": "21:30",
+   "formato": "chicca",
+   "titolo": "Il grande furto del 2022 ⚠️ GTA 6"
+  },
+  {
+   "data": "2026-12-11",
+   "ora": "19:00",
+   "formato": "chicca",
+   "titolo": "Il trailer uscito in anticipo 🕵️ GTA 6"
   }
  ],
  "riserva": 2,
- "caricamenti_del_mese": "24 su 96",
+ "caricamenti_del_mese": "26 su 96",
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
   "29/11 05:01 non era uscito, riproposto per le 07:00: Non serve per forza uccidere 🎮 GTA 6",
@@ -102,5 +96,5 @@
    }
   ]
  },
- "aggiornato": "2026-12-07 16:18"
+ "aggiornato": "2026-12-08 00:03"
 }

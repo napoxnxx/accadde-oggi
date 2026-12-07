@@ -1541,6 +1541,32 @@
    "data": "2026-12-08",
    "slot": "notizia",
    "uscita": "2026-12-08T13:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Il trailer uscito in anticipo 🕵️ GTA 6",
+   "descrizione": "Il primo trailer di GTA 6 è finito online prima del tempo, in bassa qualità.\nRockstar ha deciso di pubblicarlo subito, ore prima del previsto.\n\nTe lo ricordi? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- PC Gamer: https://pcgamer.com/gta-6-trailer\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Grassrivers_05.jpg, Lucia_Caminos_05.jpg, Raul_Bautista_portrait.jpg, Vice_City_18.jpg, Cal_Hampton_04.jpg, Vice_City_04.jpg, Ambrosia_03.jpg, Boobie_Ike_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4",
+   "tag": "sera-2026-12-11",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/sera-2026-12-11/sera-2026-12-11.mp4",
+   "dimensione": 14086112,
+   "preparato": "2026-12-08 00:02",
+   "data": "2026-12-11",
+   "slot": "sera",
+   "uscita": "2026-12-11T19:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Il grande furto del 2022 ⚠️ GTA 6",
+   "descrizione": "A settembre 2022 un hacker è entrato nei sistemi di Rockstar.\nDecine di video di una versione in sviluppo di GTA 6 sono finiti online.\nRockstar ha confermato il furto e ha detto che lo sviluppo andava avanti.\n\nTi ha rovinato la sorpresa? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- VGC: https://videogameschronicle.com/news/gta-6-hacker-sentenced-to-an-indefinite-hospital-order\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Boobie_Ike_01.jpg, Jason_Duval_14.jpg, Port_Gellhorn_06.jpg, Jason_and_Lucia_02_tablet.jpg, Jason_Duval_07.jpg, Vice_City_08.jpg, Jason_Duval_18.jpg, Real_Dimez_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4",
+   "tag": "notte-2026-12-11",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notte-2026-12-11/notte-2026-12-11.mp4",
+   "dimensione": 16593024,
+   "preparato": "2026-12-08 00:03",
+   "data": "2026-12-11",
+   "slot": "notte",
+   "uscita": "2026-12-11T21:30:00+01:00"
   }
  ],
  "riserva": [
@@ -1566,20 +1592,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Mount_Kalaga_National_Park_01.jpg",
-  "media_rockstar/artwork/DreQuan_Priest_phone.jpg",
-  "media_rockstar/screenshot/Lucia_Caminos_06.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_19.jpg",
-  "media_rockstar/screenshot/Vice_City_19.jpg",
-  "media_rockstar/screenshot/Raul_Bautista_01.jpg",
-  "media_rockstar/screenshot/Jason_Duval_13.jpg",
-  "media_rockstar/screenshot/Grassrivers_03.jpg",
-  "media_rockstar/artwork/Jason_and_Lucia_Beach_phone.jpg",
-  "media_rockstar/screenshot/Jason_Duval_01.jpg",
-  "media_rockstar/artwork/Jason_and_Lucia_02_phone_B.jpg",
-  "media_rockstar/screenshot/Brian_Heder_03.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_16.jpg",
-  "media_rockstar/artwork/Jason_and_Lucia_Motel_portrait.jpg",
   "media_rockstar/screenshot/Jason_Duval_04.jpg",
   "media_rockstar/artwork/Brian_Heder_tablet.jpg",
   "media_rockstar/artwork/Jason_Lucia_Lock_And_Load_phone.jpg",
@@ -1625,7 +1637,21 @@
   "media_rockstar/screenshot/Jason_and_Lucia_16.jpg",
   "media_rockstar/screenshot/Jason_and_Lucia_20.jpg",
   "media_rockstar/screenshot/Ambrosia_06.jpg",
-  "media_rockstar/screenshot/Brian_Heder_01.jpg"
+  "media_rockstar/screenshot/Brian_Heder_01.jpg",
+  "media_rockstar/screenshot/Grassrivers_05.jpg",
+  "media_rockstar/screenshot/Lucia_Caminos_05.jpg",
+  "media_rockstar/artwork/Raul_Bautista_portrait.jpg",
+  "media_rockstar/screenshot/Vice_City_18.jpg",
+  "media_rockstar/screenshot/Cal_Hampton_04.jpg",
+  "media_rockstar/screenshot/Vice_City_04.jpg",
+  "media_rockstar/screenshot/Ambrosia_03.jpg",
+  "media_rockstar/screenshot/Boobie_Ike_01.jpg",
+  "media_rockstar/screenshot/Jason_Duval_14.jpg",
+  "media_rockstar/screenshot/Port_Gellhorn_06.jpg",
+  "media_rockstar/artwork/Jason_and_Lucia_02_tablet.jpg",
+  "media_rockstar/screenshot/Jason_Duval_07.jpg",
+  "media_rockstar/screenshot/Vice_City_08.jpg",
+  "media_rockstar/screenshot/Jason_Duval_18.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
@@ -1881,11 +1907,19 @@
   {
    "id": "r-trailer1",
    "data": "2026-12-08"
+  },
+  {
+   "id": "x-anticipo",
+   "data": "2026-12-11"
+  },
+  {
+   "id": "x-furto",
+   "data": "2026-12-11"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 24
+  "2026-12-01": 26
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
