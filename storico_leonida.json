@@ -1526,6 +1526,19 @@
    "data": "2026-12-10",
    "slot": "notte",
    "uscita": "2026-12-10T21:30:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Il trailer dei record 🏆 GTA 6",
+   "descrizione": "Il primo trailer di GTA 6 è uscito il 5 dicembre 2023.\nIn 24 ore ha superato i 90 milioni di visualizzazioni su YouTube.\nNessun video non musicale aveva mai fatto tanto in un giorno.\n\nL'hai visto quel giorno? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- TechCrunch: https://techcrunch.com/2023/12/05/grand-theft-auto-vi-trailer-breaks-mrbeasts-record-for-most-youtube-views-in-24-hours/\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Vice_City_14.jpg, Cal_Hampton_01.jpg, Lucia_Caminos_11.jpg, Jason_and_Lucia_16.jpg, Jason_and_Lucia_20.jpg, Ambrosia_06.jpg, Brian_Heder_01.jpg, Boobie_Ike_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4",
+   "tag": "notizia-2026-12-08",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notizia-2026-12-08/notizia-2026-12-08.mp4",
+   "dimensione": 16199363,
+   "preparato": "2026-12-07 16:18",
+   "data": "2026-12-08",
+   "slot": "notizia",
+   "uscita": "2026-12-08T13:00:00+01:00"
   }
  ],
  "riserva": [
@@ -1551,13 +1564,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Grassrivers_07.jpg",
-  "media_rockstar/screenshot/Grassrivers_05.jpg",
-  "media_rockstar/screenshot/Vice_City_27.jpg",
-  "media_rockstar/screenshot/Grassrivers_02.jpg",
-  "media_rockstar/screenshot/Lucia_Caminos_13.jpg",
-  "media_rockstar/screenshot/Vice_City_08.jpg",
-  "media_rockstar/artwork/Jason_Lucia_Lock_And_Load_tablet.jpg",
   "media_rockstar/screenshot/Mount_Kalaga_National_Park_01.jpg",
   "media_rockstar/artwork/DreQuan_Priest_phone.jpg",
   "media_rockstar/screenshot/Lucia_Caminos_06.jpg",
@@ -1610,13 +1616,20 @@
   "media_rockstar/screenshot/Mount_Kalaga_National_Park_03.jpg",
   "media_rockstar/screenshot/Vice_City_22.jpg",
   "media_rockstar/screenshot/Leonida_Keys_07.jpg",
-  "media_rockstar/screenshot/Ambrosia_05.jpg"
+  "media_rockstar/screenshot/Ambrosia_05.jpg",
+  "media_rockstar/screenshot/Vice_City_14.jpg",
+  "media_rockstar/screenshot/Cal_Hampton_01.jpg",
+  "media_rockstar/screenshot/Lucia_Caminos_11.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_16.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_20.jpg",
+  "media_rockstar/screenshot/Ambrosia_06.jpg",
+  "media_rockstar/screenshot/Brian_Heder_01.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
   "notizia": 1,
   "2026-12-07:notizia": 2,
-  "2026-12-08:notizia": 1
+  "2026-12-08:notizia": 2
  },
  "chicche_usate": [
   {
@@ -1862,11 +1875,15 @@
   {
    "id": "s-florida",
    "data": "2026-12-10"
+  },
+  {
+   "id": "r-trailer1",
+   "data": "2026-12-08"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 23
+  "2026-12-01": 24
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
