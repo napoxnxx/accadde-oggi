@@ -1591,6 +1591,32 @@
    "data": "2026-12-09",
    "slot": "notizia",
    "uscita": "2026-12-09T13:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Quando è nato GTA Online 📼 GTA 6",
+   "descrizione": "GTA Online è partito il 1° ottobre 2013.\nDue settimane dopo l'uscita di GTA V.\nDa allora non ha mai smesso di ricevere aggiornamenti.\n\nCi giochi ancora? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- Wikipedia: https://en.wikipedia.org/wiki/Grand_Theft_Auto_Online\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: DreQuan_Priest_tablet.jpg, Jason_Duval_06.jpg, Jason_and_Lucia_19.jpg, Mount_Kalaga_National_Park_04.jpg, DreQuan_Priest_01.jpg, Lucia_Caminos_01.jpg, Vice_City_16.jpg, Brian_Heder_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4",
+   "tag": "sera-2026-12-12",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/sera-2026-12-12/sera-2026-12-12.mp4",
+   "dimensione": 12343440,
+   "preparato": "2026-12-09 00:03",
+   "data": "2026-12-12",
+   "slot": "sera",
+   "uscita": "2026-12-12T19:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Chi c'è dietro GTA 📼 GTA 6",
+   "descrizione": "Rockstar Games è nata a New York nel dicembre 1998.\nI GTA principali li sviluppa Rockstar North, a Edimburgo, in Scozia.\nLa casa madre è Take-Two Interactive.\n\nLo sapevi? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- Wikipedia: https://en.wikipedia.org/wiki/Rockstar_Games\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Port_Gellhorn_07.jpg, Grassrivers_08.jpg, Vice_City_11.jpg, Vice_City_24.jpg, Jason_and_Lucia_02_phone_A.jpg, Cal_Hampton_portrait.jpg, Jason_and_Lucia_02_phone_B.jpg, Lucia_Caminos_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4",
+   "tag": "notte-2026-12-12",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notte-2026-12-12/notte-2026-12-12.mp4",
+   "dimensione": 13005446,
+   "preparato": "2026-12-09 00:04",
+   "data": "2026-12-12",
+   "slot": "notte",
+   "uscita": "2026-12-12T21:30:00+01:00"
   }
  ],
  "riserva": [
@@ -1616,20 +1642,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Mount_Kalaga_National_Park_06.jpg",
-  "media_rockstar/screenshot/Leonida_Keys_02.jpg",
-  "media_rockstar/screenshot/Vice_City_25.jpg",
-  "media_rockstar/screenshot/Ambrosia_04.jpg",
-  "media_rockstar/screenshot/Jason_Duval_18.jpg",
-  "media_rockstar/screenshot/Jason_Duval_15.jpg",
-  "media_rockstar/screenshot/Jason_Duval_06.jpg",
-  "media_rockstar/screenshot/Vice_City_26.jpg",
-  "media_rockstar/screenshot/Grassrivers_04.jpg",
-  "media_rockstar/screenshot/Vice_City_13.jpg",
-  "media_rockstar/screenshot/Vice_City_12.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_17.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_08.jpg",
-  "media_rockstar/screenshot/Lucia_Caminos_12.jpg",
   "media_rockstar/screenshot/Leonida_Keys_01.jpg",
   "media_rockstar/screenshot/Grassrivers_06.jpg",
   "media_rockstar/screenshot/Vice_City_15.jpg",
@@ -1675,7 +1687,21 @@
   "media_rockstar/screenshot/Vice_City_02.jpg",
   "media_rockstar/screenshot/Jason_and_Lucia_04.jpg",
   "media_rockstar/screenshot/Grassrivers_04.jpg",
-  "media_rockstar/artwork/Boobie_Ike_tablet.jpg"
+  "media_rockstar/artwork/Boobie_Ike_tablet.jpg",
+  "media_rockstar/artwork/DreQuan_Priest_tablet.jpg",
+  "media_rockstar/screenshot/Jason_Duval_06.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_19.jpg",
+  "media_rockstar/screenshot/Mount_Kalaga_National_Park_04.jpg",
+  "media_rockstar/screenshot/DreQuan_Priest_01.jpg",
+  "media_rockstar/screenshot/Lucia_Caminos_01.jpg",
+  "media_rockstar/screenshot/Vice_City_16.jpg",
+  "media_rockstar/screenshot/Port_Gellhorn_07.jpg",
+  "media_rockstar/screenshot/Grassrivers_08.jpg",
+  "media_rockstar/screenshot/Vice_City_11.jpg",
+  "media_rockstar/screenshot/Vice_City_24.jpg",
+  "media_rockstar/artwork/Jason_and_Lucia_02_phone_A.jpg",
+  "media_rockstar/artwork/Cal_Hampton_portrait.jpg",
+  "media_rockstar/artwork/Jason_and_Lucia_02_phone_B.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
@@ -1939,11 +1965,19 @@
   {
    "id": "x-furto",
    "data": "2026-12-11"
+  },
+  {
+   "id": "s-online",
+   "data": "2026-12-12"
+  },
+  {
+   "id": "s-rockstar",
+   "data": "2026-12-12"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 27
+  "2026-12-01": 29
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
