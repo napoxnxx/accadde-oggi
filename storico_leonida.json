@@ -1568,6 +1568,27 @@
    "data": "2026-12-11",
    "slot": "notte",
    "uscita": "2026-12-11T21:30:00+01:00"
+  },
+  {
+   "formato": "notizia",
+   "titolo": "GTA 6, nuova patch: corretti bug delle missioni e degli autosalvataggi",
+   "descrizione": "Rockstar ha rilasciato una nuova patch per GTA 6, già disponibile.\nL'aggiornamento corregge bug delle missioni che bloccavano la progressione.\nMigliorano anche gli autosalvataggi, con altri problemi di salvataggio sistemati.\n\nTu cosa ne pensi? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nNotizia confermata da almeno 3 testate diverse e raccontata con parole nostre. Fonti:\n- Everyeye.it: https://www.everyeye.it/notizie/arriva-aggiornamento-dicembre-gta-6-novita-versione-930-087-001-915752.html\n- GameSpot: https://www.gamespot.com/articles/gta-6-new-update-fixes-several-mission-breaking-bugs-and-other-issues/\n- Multiplayer.it: https://multiplayer.it/notizie/gta-6-si-aggiorna-su-ps5-e-xbox-la-patch-1003001-corregge-bug-problemi-di-salvataggio-e-blocchi-nella-progressione.html\n- Eurogamer: https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes\n- VGC: https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-more-autosave-issues-and-other-mission-bugs/\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Fonti: Everyeye.it, GameSpot, Multiplayer.it, Eurogamer",
+   "tag": "notizia-2026-12-09",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notizia-2026-12-09/notizia-2026-12-09.mp4",
+   "dimensione": 18495208,
+   "preparato": "2026-12-08 16:04",
+   "link": [
+    "https://www.everyeye.it/notizie/arriva-aggiornamento-dicembre-gta-6-novita-versione-930-087-001-915752.html",
+    "https://www.gamespot.com/articles/gta-6-new-update-fixes-several-mission-breaking-bugs-and-other-issues/",
+    "https://multiplayer.it/notizie/gta-6-si-aggiorna-su-ps5-e-xbox-la-patch-1003001-corregge-bug-problemi-di-salvataggio-e-blocchi-nella-progressione.html",
+    "https://www.eurogamer.net/grand-theft-auto-6-8th-december-patch-autosave-mission-fixes",
+    "https://www.videogameschronicle.com/news/gta-6-has-a-new-update-which-fixes-more-autosave-issues-and-other-mission-bugs/"
+   ],
+   "chiave": "soggetti:gta 6|rockstar",
+   "data": "2026-12-09",
+   "slot": "notizia",
+   "uscita": "2026-12-09T13:00:00+01:00"
   }
  ],
  "riserva": [
@@ -1593,13 +1614,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Jason_Duval_04.jpg",
-  "media_rockstar/artwork/Brian_Heder_tablet.jpg",
-  "media_rockstar/artwork/Jason_Lucia_Lock_And_Load_phone.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_09.jpg",
-  "media_rockstar/vintage/VINTAGE_VICE_CITY_WEAPON_PATTERN_01.jpg",
-  "media_rockstar/screenshot/Vice_City_18.jpg",
-  "media_rockstar/screenshot/Vice_City_16.jpg",
   "media_rockstar/screenshot/Mount_Kalaga_National_Park_06.jpg",
   "media_rockstar/screenshot/Leonida_Keys_02.jpg",
   "media_rockstar/screenshot/Vice_City_25.jpg",
@@ -1652,13 +1666,20 @@
   "media_rockstar/artwork/Jason_and_Lucia_02_tablet.jpg",
   "media_rockstar/screenshot/Jason_Duval_07.jpg",
   "media_rockstar/screenshot/Vice_City_08.jpg",
-  "media_rockstar/screenshot/Jason_Duval_18.jpg"
+  "media_rockstar/screenshot/Jason_Duval_18.jpg",
+  "media_rockstar/screenshot/Ambrosia_01.jpg",
+  "media_rockstar/screenshot/Raul_Bautista_04.jpg",
+  "media_rockstar/screenshot/Real_Dimez_03.jpg",
+  "media_rockstar/screenshot/Vice_City_02.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_04.jpg",
+  "media_rockstar/screenshot/Grassrivers_04.jpg",
+  "media_rockstar/artwork/Boobie_Ike_tablet.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
   "notizia": 1,
-  "2026-12-07:notizia": 2,
-  "2026-12-08:notizia": 2
+  "2026-12-08:notizia": 2,
+  "2026-12-09:notizia": 1
  },
  "chicche_usate": [
   {
@@ -1920,7 +1941,7 @@
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 26
+  "2026-12-01": 27
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
