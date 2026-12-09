@@ -1641,6 +1641,32 @@
    "data": "2026-12-10",
    "slot": "notizia",
    "uscita": "2026-12-10T13:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "L'altra Vice City 📼 GTA 6",
+   "descrizione": "Vice City è tornata nel 2006 con GTA Vice City Stories, su PSP.\nEra ambientato nel 1984, due anni prima di GTA Vice City.\nIl protagonista era Victor Vance.\n\nL'hai mai giocato? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- Wikipedia: https://en.wikipedia.org/wiki/Grand_Theft_Auto:_Vice_City_Stories\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Vice_City_14.jpg, Vice_City_19.jpg, Vice_City_26.jpg, Leonida_Keys_02.jpg, Port_Gellhorn_06.jpg, Vice_City_27.jpg, Grassrivers_07.jpg, Lucia_Caminos_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4",
+   "tag": "sera-2026-12-13",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/sera-2026-12-13/sera-2026-12-13.mp4",
+   "dimensione": 15047811,
+   "preparato": "2026-12-10 00:03",
+   "data": "2026-12-13",
+   "slot": "sera",
+   "uscita": "2026-12-13T19:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Un gioco, tre PlayStation 📼 GTA 6",
+   "descrizione": "GTA V è uscito su tre generazioni di PlayStation.\nSu PS3 nel 2013, su PS4 nel 2014 e su PS5 nel 2022.\nGTA 6 esce direttamente su PS5 e Xbox Series.\n\nSu quale l'hai giocato? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- Wikipedia: https://en.wikipedia.org/wiki/Grand_Theft_Auto_V\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Jason_and_Lucia_Beach_phone.jpg, Jason_and_Lucia_Robbery_phone.jpg, Jason_Duval_11.jpg, Jason_Duval_16.jpg, Grassrivers_05.jpg, Jason_and_Lucia_05.jpg, Brian_Heder_tablet.jpg, Cal_Hampton_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4",
+   "tag": "notte-2026-12-13",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notte-2026-12-13/notte-2026-12-13.mp4",
+   "dimensione": 17404773,
+   "preparato": "2026-12-10 00:05",
+   "data": "2026-12-13",
+   "slot": "notte",
+   "uscita": "2026-12-13T21:30:00+01:00"
   }
  ],
  "riserva": [
@@ -1666,20 +1692,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/artwork/Boobie_Ike_tablet.jpg",
-  "media_rockstar/screenshot/Leonida_Keys_04.jpg",
-  "media_rockstar/screenshot/Real_Dimez_01.jpg",
-  "media_rockstar/screenshot/DreQuan_Priest_02.jpg",
-  "media_rockstar/screenshot/Vice_City_06.jpg",
-  "media_rockstar/screenshot/Vice_City_05.jpg",
-  "media_rockstar/screenshot/Vice_City_24.jpg",
-  "media_rockstar/screenshot/Mount_Kalaga_National_Park_03.jpg",
-  "media_rockstar/screenshot/Vice_City_22.jpg",
-  "media_rockstar/screenshot/Leonida_Keys_07.jpg",
-  "media_rockstar/screenshot/Ambrosia_05.jpg",
-  "media_rockstar/screenshot/Vice_City_14.jpg",
-  "media_rockstar/screenshot/Cal_Hampton_01.jpg",
-  "media_rockstar/screenshot/Lucia_Caminos_11.jpg",
   "media_rockstar/screenshot/Jason_and_Lucia_16.jpg",
   "media_rockstar/screenshot/Jason_and_Lucia_20.jpg",
   "media_rockstar/screenshot/Ambrosia_06.jpg",
@@ -1725,7 +1737,21 @@
   "media_rockstar/screenshot/Vice_City_25.jpg",
   "media_rockstar/screenshot/Lucia_Caminos_10.jpg",
   "media_rockstar/artwork/Jason_and_Lucia_Motel_tablet.jpg",
-  "media_rockstar/artwork/Jason_Lucia_Rooftop_phone.jpg"
+  "media_rockstar/artwork/Jason_Lucia_Rooftop_phone.jpg",
+  "media_rockstar/screenshot/Vice_City_14.jpg",
+  "media_rockstar/screenshot/Vice_City_19.jpg",
+  "media_rockstar/screenshot/Vice_City_26.jpg",
+  "media_rockstar/screenshot/Leonida_Keys_02.jpg",
+  "media_rockstar/screenshot/Port_Gellhorn_06.jpg",
+  "media_rockstar/screenshot/Vice_City_27.jpg",
+  "media_rockstar/screenshot/Grassrivers_07.jpg",
+  "media_rockstar/artwork/Jason_and_Lucia_Beach_phone.jpg",
+  "media_rockstar/artwork/Jason_and_Lucia_Robbery_phone.jpg",
+  "media_rockstar/screenshot/Jason_Duval_11.jpg",
+  "media_rockstar/screenshot/Jason_Duval_16.jpg",
+  "media_rockstar/screenshot/Grassrivers_05.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_05.jpg",
+  "media_rockstar/artwork/Brian_Heder_tablet.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
@@ -1997,11 +2023,19 @@
   {
    "id": "s-rockstar",
    "data": "2026-12-12"
+  },
+  {
+   "id": "s-vcs",
+   "data": "2026-12-13"
+  },
+  {
+   "id": "s-generazioni",
+   "data": "2026-12-13"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 30
+  "2026-12-01": 32
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",

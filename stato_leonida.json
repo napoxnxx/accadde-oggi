@@ -1,24 +1,6 @@
 {
  "scorta": [
   {
-   "data": "2026-12-09",
-   "ora": "13:00",
-   "formato": "notizia",
-   "titolo": "GTA 6, nuova patch: corretti bug delle missioni e degli autosalvataggi"
-  },
-  {
-   "data": "2026-12-09",
-   "ora": "21:30",
-   "formato": "chicca",
-   "titolo": "Jason o Lucia? Cambi quando vuoi 🎮 GTA 6"
-  },
-  {
-   "data": "2026-12-09",
-   "ora": "19:00",
-   "formato": "chicca",
-   "titolo": "Le tre città di GTA 📼 GTA 6"
-  },
-  {
    "data": "2026-12-10",
    "ora": "13:00",
    "formato": "notizia",
@@ -59,10 +41,22 @@
    "ora": "19:00",
    "formato": "chicca",
    "titolo": "Quando è nato GTA Online 📼 GTA 6"
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "21:30",
+   "formato": "chicca",
+   "titolo": "Un gioco, tre PlayStation 📼 GTA 6"
+  },
+  {
+   "data": "2026-12-13",
+   "ora": "19:00",
+   "formato": "chicca",
+   "titolo": "L'altra Vice City 📼 GTA 6"
   }
  ],
  "riserva": 2,
- "caricamenti_del_mese": "30 su 96",
+ "caricamenti_del_mese": "32 su 96",
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
   "29/11 05:01 non era uscito, riproposto per le 07:00: Non serve per forza uccidere 🎮 GTA 6",
@@ -102,5 +96,5 @@
    }
   ]
  },
- "aggiornato": "2026-12-09 16:03"
+ "aggiornato": "2026-12-10 00:05"
 }
