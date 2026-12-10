@@ -20,6 +20,12 @@
   },
   {
    "data": "2026-12-11",
+   "ora": "13:00",
+   "formato": "chicca",
+   "titolo": "Chi è Jason Duval? 🕶️ GTA 6"
+  },
+  {
+   "data": "2026-12-11",
    "ora": "21:30",
    "formato": "chicca",
    "titolo": "Il grande furto del 2022 ⚠️ GTA 6"
@@ -56,7 +62,7 @@
   }
  ],
  "riserva": 2,
- "caricamenti_del_mese": "32 su 96",
+ "caricamenti_del_mese": "33 su 96",
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
   "29/11 05:01 non era uscito, riproposto per le 07:00: Non serve per forza uccidere 🎮 GTA 6",
@@ -71,7 +77,6 @@
   "clip": 8
  },
  "problemi": [
-  "2026-12-02: notizia, notizia: Claude: tatus\":429,\"api_error_type\":\"rate_limit_error\",\"api_error_origin\":\"first_party\",\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your weekly limit · resets Dec 3, 5am (UTC)\",\"type\":\"result\",\"duration_ms\":402,\"uuid\":\"b68bcfc3-63aa-4842-be95-c07ef9323581\",\"queued_turn_c",
   "2026-12-02: notizia, notizia: Claude: error_status\":429,\"api_error_type\":\"rate_limit_error\",\"api_error_origin\":\"first_party\",\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your weekly limit · resets 5am (UTC)\",\"type\":\"result\",\"duration_ms\":434,\"uuid\":\"335078b5-91db-437e-bd20-2348160ae78c\",\"queued_turn_c",
   "2026-12-02: notizia, notizia: Claude: error_status\":429,\"api_error_type\":\"rate_limit_error\",\"api_error_origin\":\"first_party\",\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your weekly limit · resets 5am (UTC)\",\"type\":\"result\",\"duration_ms\":449,\"uuid\":\"745747c6-3b92-489e-810f-3396d9b18cbf\",\"queued_turn_c",
   "2026-12-04: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
@@ -82,6 +87,7 @@
   "2026-12-06: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-07: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-07: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
+  "2026-12-10: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-10: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate"
  ],
  "prova": {
@@ -96,5 +102,5 @@
    }
   ]
  },
- "aggiornato": "2026-12-10 16:02"
+ "aggiornato": "2026-12-10 16:17"
 }
