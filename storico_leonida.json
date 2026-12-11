@@ -1710,6 +1710,28 @@
    "data": "2026-12-14",
    "slot": "notte",
    "uscita": "2026-12-14T21:30:00+01:00"
+  },
+  {
+   "formato": "notizia",
+   "titolo": "GTA 6 vince il Gioco dell'Anno ai The Game Awards 2026",
+   "descrizione": "GTA VI è stato eletto Gioco dell'Anno ai The Game Awards 2026.\nIl gioco di Rockstar Games ha vinto anche altri premi durante la serata.\nIl titolo ha dominato questa edizione della cerimonia.\n\nTu cosa ne pensi? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nNotizia confermata da almeno 3 testate diverse e raccontata con parole nostre. Fonti:\n- GameSpot: https://www.gamespot.com/articles/gta-6-is-now-the-biggest-winner-in-tga-history-but-with-a-big-asterisk/\n- IGN Italia: https://it.ign.com/the-game-awards-2026/229740/the-game-awards-2026-tutti-i-vincitori-grand-theft-auto-vi-e-il-gioco-dellanno\n- IGN: https://www.ign.com/articles/people-still-want-great-single-player-experiences-says-rockstars-rob-nelson-as-gta-6-wins-goty-at-the-game-awards-2026\n- Multiplayer.it: https://multiplayer.it/notizie/grand-theft-auto-6-e-il-gioco-dellanno-ai-the-game-awards-2026-ecco-tutti-i-vincitori.html\n- Everyeye.it: https://www.everyeye.it/articoli/speciale-the-game-awards-2026-notte-grandi-ritorni-trionfo-gta-6-67924.html\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Fonti: GameSpot, Everyeye.it, IGN Italia, IGN",
+   "tag": "notizia-2026-12-12",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notizia-2026-12-12/notizia-2026-12-12.mp4",
+   "dimensione": 17990326,
+   "preparato": "2026-12-11 16:03",
+   "link": [
+    "https://www.gamespot.com/articles/gta-6-is-now-the-biggest-winner-in-tga-history-but-with-a-big-asterisk/",
+    "https://www.everyeye.it/articoli/speciale-the-game-awards-2026-notte-grandi-ritorni-trionfo-gta-6-67924.html",
+    "https://it.ign.com/the-game-awards-2026/229740/the-game-awards-2026-tutti-i-vincitori-grand-theft-auto-vi-e-il-gioco-dellanno",
+    "https://www.ign.com/articles/people-still-want-great-single-player-experiences-says-rockstars-rob-nelson-as-gta-6-wins-goty-at-the-game-awards-2026",
+    "https://multiplayer.it/notizie/grand-theft-auto-6-e-il-gioco-dellanno-ai-the-game-awards-2026-ecco-tutti-i-vincitori.html",
+    "https://www.everyeye.it/notizie/the-game-awards-2026-gta-6-gioco-anno-elenco-completo-vincitori-916248.html"
+   ],
+   "chiave": "soggetti:grand theft auto vi|gta 6|rockstar games|the game awards",
+   "data": "2026-12-12",
+   "slot": "notizia",
+   "uscita": "2026-12-12T13:00:00+01:00"
   }
  ],
  "riserva": [
@@ -1735,13 +1757,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Vice_City_02.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_04.jpg",
-  "media_rockstar/screenshot/Grassrivers_04.jpg",
-  "media_rockstar/artwork/Boobie_Ike_tablet.jpg",
-  "media_rockstar/artwork/DreQuan_Priest_tablet.jpg",
-  "media_rockstar/screenshot/Jason_Duval_06.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_19.jpg",
   "media_rockstar/screenshot/Mount_Kalaga_National_Park_04.jpg",
   "media_rockstar/screenshot/DreQuan_Priest_01.jpg",
   "media_rockstar/screenshot/Lucia_Caminos_01.jpg",
@@ -1794,13 +1809,20 @@
   "media_rockstar/artwork/Jason_Lucia_Lock_And_Load_phone.jpg",
   "media_rockstar/screenshot/Jason_and_Lucia_02.jpg",
   "media_rockstar/screenshot/Lucia_Caminos_10.jpg",
-  "media_rockstar/artwork/Jason_and_Lucia_01_ultrawide.jpg"
+  "media_rockstar/artwork/Jason_and_Lucia_01_ultrawide.jpg",
+  "media_rockstar/screenshot/Jason_Duval_18.jpg",
+  "media_rockstar/screenshot/Mount_Kalaga_National_Park_05.jpg",
+  "media_rockstar/screenshot/Vice_City_23.jpg",
+  "media_rockstar/screenshot/Vice_City_08.jpg",
+  "media_rockstar/screenshot/Vice_City_13.jpg",
+  "media_rockstar/artwork/Jason_and_Lucia_02_portrait.jpg",
+  "media_rockstar/screenshot/Boobie_Ike_01.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
   "notizia": 1,
-  "2026-12-10:notizia": 1,
-  "2026-12-11:notizia": 2
+  "2026-12-11:notizia": 2,
+  "2026-12-12:notizia": 1
  },
  "chicche_usate": [
   {
@@ -2090,7 +2112,7 @@
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 35
+  "2026-12-01": 36
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
