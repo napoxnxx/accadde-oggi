@@ -1734,6 +1734,32 @@
    "data": "2026-12-12",
    "slot": "notizia",
    "uscita": "2026-12-12T13:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "475 milioni in un giorno 🏆 GTA 6",
+   "descrizione": "Il Trailer 2 è uscito il 6 maggio 2025.\nSecondo Rockstar ha fatto 475 milioni di visualizzazioni in 24 ore, contando tutte le piattaforme.\nRockstar l'ha definito il lancio video più grande di sempre.\n\nQuante volte l'hai visto? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- TechRadar: https://www.techradar.com/gaming/the-latest-grand-theft-auto-6-trailer-has-set-a-major-record-by-racking-up-475-million-views-in-just-24-hours\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: DreQuan_Priest_02.jpg, Leonida_Keys_07.jpg, Port_Gellhorn_06.jpg, Vice_City_10.jpg, Port_Gellhorn_04.jpg, Boobie_Ike_tablet.jpg, Vice_City_22.jpg, Raul_Bautista_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4",
+   "tag": "sera-2026-12-15",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/sera-2026-12-15/sera-2026-12-15.mp4",
+   "dimensione": 18916622,
+   "preparato": "2026-12-12 00:03",
+   "data": "2026-12-15",
+   "slot": "sera",
+   "uscita": "2026-12-15T19:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Bonnie e Clyde a Vice City 👀 GTA 6",
+   "descrizione": "Rockstar ha descritto la storia come un racconto alla Bonnie e Clyde.\nÈ il primo GTA con una coppia come protagonisti.\nJason è un ex militare, Lucia una lottatrice.\n\nCome finirà tra loro? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- Dazed (intervista a Rockstar): https://www.techradar.com/gaming/new-gta-6-details-reveal-a-bonnie-and-clyde-type-narrative-life-sim-systems-and-the-ability-to-seamlessly-swap-between-jason-and-lucia-during-gameplay\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Jason_Duval_02.jpg, Jason_and_Lucia_05.jpg, Jason_Duval_14.jpg, Vice_City_03.jpg, Vice_City_09.jpg, Leonida_Keys_05.jpg, Ambrosia_03.jpg, Raul_Bautista_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4",
+   "tag": "notte-2026-12-15",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notte-2026-12-15/notte-2026-12-15.mp4",
+   "dimensione": 15410558,
+   "preparato": "2026-12-12 00:04",
+   "data": "2026-12-15",
+   "slot": "notte",
+   "uscita": "2026-12-15T21:30:00+01:00"
   }
  ],
  "riserva": [
@@ -1759,20 +1785,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Mount_Kalaga_National_Park_04.jpg",
-  "media_rockstar/screenshot/DreQuan_Priest_01.jpg",
-  "media_rockstar/screenshot/Lucia_Caminos_01.jpg",
-  "media_rockstar/screenshot/Vice_City_16.jpg",
-  "media_rockstar/screenshot/Port_Gellhorn_07.jpg",
-  "media_rockstar/screenshot/Grassrivers_08.jpg",
-  "media_rockstar/screenshot/Vice_City_11.jpg",
-  "media_rockstar/screenshot/Vice_City_24.jpg",
-  "media_rockstar/artwork/Jason_and_Lucia_02_phone_A.jpg",
-  "media_rockstar/artwork/Cal_Hampton_portrait.jpg",
-  "media_rockstar/artwork/Jason_and_Lucia_02_phone_B.jpg",
-  "media_rockstar/screenshot/Jason_Duval_05.jpg",
-  "media_rockstar/screenshot/Cal_Hampton_04.jpg",
-  "media_rockstar/screenshot/Vice_City_10.jpg",
   "media_rockstar/screenshot/Vice_City_25.jpg",
   "media_rockstar/screenshot/Lucia_Caminos_10.jpg",
   "media_rockstar/artwork/Jason_and_Lucia_Motel_tablet.jpg",
@@ -1818,7 +1830,21 @@
   "media_rockstar/screenshot/Vice_City_08.jpg",
   "media_rockstar/screenshot/Vice_City_13.jpg",
   "media_rockstar/artwork/Jason_and_Lucia_02_portrait.jpg",
-  "media_rockstar/screenshot/Boobie_Ike_01.jpg"
+  "media_rockstar/screenshot/Boobie_Ike_01.jpg",
+  "media_rockstar/screenshot/DreQuan_Priest_02.jpg",
+  "media_rockstar/screenshot/Leonida_Keys_07.jpg",
+  "media_rockstar/screenshot/Port_Gellhorn_06.jpg",
+  "media_rockstar/screenshot/Vice_City_10.jpg",
+  "media_rockstar/screenshot/Port_Gellhorn_04.jpg",
+  "media_rockstar/artwork/Boobie_Ike_tablet.jpg",
+  "media_rockstar/screenshot/Vice_City_22.jpg",
+  "media_rockstar/screenshot/Jason_Duval_02.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_05.jpg",
+  "media_rockstar/screenshot/Jason_Duval_14.jpg",
+  "media_rockstar/screenshot/Vice_City_03.jpg",
+  "media_rockstar/screenshot/Vice_City_09.jpg",
+  "media_rockstar/screenshot/Leonida_Keys_05.jpg",
+  "media_rockstar/screenshot/Ambrosia_03.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
@@ -2110,11 +2136,19 @@
   {
    "id": "g-fisico",
    "data": "2026-12-14"
+  },
+  {
+   "id": "r-trailer2",
+   "data": "2026-12-15"
+  },
+  {
+   "id": "g-bonnie",
+   "data": "2026-12-15"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 36
+  "2026-12-01": 38
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
