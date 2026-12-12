@@ -1733,7 +1733,8 @@
    "chiave": "soggetti:grand theft auto vi|gta 6|rockstar games|the game awards",
    "data": "2026-12-12",
    "slot": "notizia",
-   "uscita": "2026-12-12T13:00:00+01:00"
+   "uscita": "2026-12-12T13:00:00+01:00",
+   "online": true
   },
   {
    "formato": "chicca",
