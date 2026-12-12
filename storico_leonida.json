@@ -1761,6 +1761,19 @@
    "data": "2026-12-15",
    "slot": "notte",
    "uscita": "2026-12-15T21:30:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Chi è Lucia Caminos? 🕶️ GTA 6",
+   "descrizione": "Suo padre le ha insegnato a combattere fin da piccola.\nÈ finita nel carcere di Leonida per aver difeso la sua famiglia.\nUscita grazie alla fortuna, ora vuole una vita migliore pianificando ogni mossa.\n\nTi piace Lucia? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nInformazioni ufficiali di Rockstar Games (rockstargames.com/VI), raccontate con parole nostre.\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Lucia_Caminos_03.jpg, Jason_Lucia_Lock_And_Load_tablet.jpg, Jason_and_Lucia_Robbery_landscape.jpg, Mount_Kalaga_National_Park_06.jpg, Grassrivers_01.jpg, Vice_City_12.jpg, Vice_City_15.jpg, Cal_Hampton_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4",
+   "tag": "notizia-2026-12-13",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notizia-2026-12-13/notizia-2026-12-13.mp4",
+   "dimensione": 14965254,
+   "preparato": "2026-12-12 16:17",
+   "data": "2026-12-13",
+   "slot": "notizia",
+   "uscita": "2026-12-13T13:00:00+01:00"
   }
  ],
  "riserva": [
@@ -1786,13 +1799,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Vice_City_25.jpg",
-  "media_rockstar/screenshot/Lucia_Caminos_10.jpg",
-  "media_rockstar/artwork/Jason_and_Lucia_Motel_tablet.jpg",
-  "media_rockstar/artwork/Jason_Lucia_Rooftop_phone.jpg",
-  "media_rockstar/screenshot/Vice_City_14.jpg",
-  "media_rockstar/screenshot/Vice_City_19.jpg",
-  "media_rockstar/screenshot/Vice_City_26.jpg",
   "media_rockstar/screenshot/Leonida_Keys_02.jpg",
   "media_rockstar/screenshot/Port_Gellhorn_06.jpg",
   "media_rockstar/screenshot/Vice_City_27.jpg",
@@ -1845,13 +1851,20 @@
   "media_rockstar/screenshot/Vice_City_03.jpg",
   "media_rockstar/screenshot/Vice_City_09.jpg",
   "media_rockstar/screenshot/Leonida_Keys_05.jpg",
-  "media_rockstar/screenshot/Ambrosia_03.jpg"
+  "media_rockstar/screenshot/Ambrosia_03.jpg",
+  "media_rockstar/screenshot/Lucia_Caminos_03.jpg",
+  "media_rockstar/artwork/Jason_Lucia_Lock_And_Load_tablet.jpg",
+  "media_rockstar/artwork/Jason_and_Lucia_Robbery_landscape.jpg",
+  "media_rockstar/screenshot/Mount_Kalaga_National_Park_06.jpg",
+  "media_rockstar/screenshot/Grassrivers_01.jpg",
+  "media_rockstar/screenshot/Vice_City_12.jpg",
+  "media_rockstar/screenshot/Vice_City_15.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
   "notizia": 1,
   "2026-12-12:notizia": 1,
-  "2026-12-13:notizia": 1
+  "2026-12-13:notizia": 2
  },
  "chicche_usate": [
   {
@@ -2145,11 +2158,15 @@
   {
    "id": "g-bonnie",
    "data": "2026-12-15"
+  },
+  {
+   "id": "lucia",
+   "data": "2026-12-13"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 38
+  "2026-12-01": 39
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
