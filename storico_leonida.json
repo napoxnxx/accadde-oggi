@@ -1624,7 +1624,8 @@
    "preparato": "2026-12-09 00:04",
    "data": "2026-12-12",
    "slot": "notte",
-   "uscita": "2026-12-12T21:30:00+01:00"
+   "uscita": "2026-12-12T21:30:00+01:00",
+   "online": true
   },
   {
    "formato": "notizia",
