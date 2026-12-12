@@ -1776,6 +1776,32 @@
    "data": "2026-12-13",
    "slot": "notizia",
    "uscita": "2026-12-13T13:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Si torna a Vice City 📼 GTA 6",
+   "descrizione": "Vice City c'era già in GTA Vice City del 2002, ambientato nel 1986.\nIl protagonista era Tommy Vercetti.\nCon GTA 6 si torna lì, 24 anni dopo.\n\nHai giocato l'originale? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- Rockstar Games: https://www.rockstargames.com\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Vice_City_07.jpg, Vice_City_18.jpg, Vice_City_11.jpg, Grassrivers_08.jpg, Ambrosia_01.jpg, Vice_City_21.jpg, Grassrivers_02.jpg, Real_Dimez_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4",
+   "tag": "sera-2026-12-16",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/sera-2026-12-16/sera-2026-12-16.mp4",
+   "dimensione": 16576627,
+   "preparato": "2026-12-13 00:03",
+   "data": "2026-12-16",
+   "slot": "sera",
+   "uscita": "2026-12-16T19:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "La polizia deve vederti 🎮 GTA 6",
+   "descrizione": "Diventi ricercato solo se qualcuno ti vede, ti denuncia o ti riprende una telecamera.\nSe la polizia non sa che faccia hai, le stelle restano vuote.\nCambiare taglio di capelli può confondere le descrizioni.\n\nQuante stelle prendi subito? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- IGN (intervista a Rockstar): https://www.vice.com/en/article/rockstar-reveals-35-new-gta-6-features-ign/\n- Anteprime della stampa: https://www.gtabase.com/articles/gta-6/gta-6-previews-recap-all-new-gameplay-features-revealed\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Raul_Bautista_01.jpg, Jason_and_Lucia_16.jpg, Vice_City_08.jpg, Grassrivers_03.jpg, Ambrosia_06.jpg, Cal_Hampton_01.jpg, Jason_and_Lucia_14.jpg, Cal_Hampton_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4",
+   "tag": "notte-2026-12-16",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notte-2026-12-16/notte-2026-12-16.mp4",
+   "dimensione": 16397306,
+   "preparato": "2026-12-13 00:04",
+   "data": "2026-12-16",
+   "slot": "notte",
+   "uscita": "2026-12-16T21:30:00+01:00"
   }
  ],
  "riserva": [
@@ -1801,20 +1827,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Leonida_Keys_02.jpg",
-  "media_rockstar/screenshot/Port_Gellhorn_06.jpg",
-  "media_rockstar/screenshot/Vice_City_27.jpg",
-  "media_rockstar/screenshot/Grassrivers_07.jpg",
-  "media_rockstar/artwork/Jason_and_Lucia_Beach_phone.jpg",
-  "media_rockstar/artwork/Jason_and_Lucia_Robbery_phone.jpg",
-  "media_rockstar/screenshot/Jason_Duval_11.jpg",
-  "media_rockstar/screenshot/Jason_Duval_16.jpg",
-  "media_rockstar/screenshot/Grassrivers_05.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_05.jpg",
-  "media_rockstar/artwork/Brian_Heder_tablet.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_20.jpg",
-  "media_rockstar/screenshot/Jason_Duval_17.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_16.jpg",
   "media_rockstar/screenshot/Grassrivers_04.jpg",
   "media_rockstar/screenshot/Vice_City_03.jpg",
   "media_rockstar/screenshot/Grassrivers_02.jpg",
@@ -1860,7 +1872,21 @@
   "media_rockstar/screenshot/Mount_Kalaga_National_Park_06.jpg",
   "media_rockstar/screenshot/Grassrivers_01.jpg",
   "media_rockstar/screenshot/Vice_City_12.jpg",
-  "media_rockstar/screenshot/Vice_City_15.jpg"
+  "media_rockstar/screenshot/Vice_City_15.jpg",
+  "media_rockstar/screenshot/Vice_City_07.jpg",
+  "media_rockstar/screenshot/Vice_City_18.jpg",
+  "media_rockstar/screenshot/Vice_City_11.jpg",
+  "media_rockstar/screenshot/Grassrivers_08.jpg",
+  "media_rockstar/screenshot/Ambrosia_01.jpg",
+  "media_rockstar/screenshot/Vice_City_21.jpg",
+  "media_rockstar/screenshot/Grassrivers_02.jpg",
+  "media_rockstar/screenshot/Raul_Bautista_01.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_16.jpg",
+  "media_rockstar/screenshot/Vice_City_08.jpg",
+  "media_rockstar/screenshot/Grassrivers_03.jpg",
+  "media_rockstar/screenshot/Ambrosia_06.jpg",
+  "media_rockstar/screenshot/Cal_Hampton_01.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_14.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
@@ -2164,11 +2190,19 @@
   {
    "id": "lucia",
    "data": "2026-12-13"
+  },
+  {
+   "id": "s-vicecity",
+   "data": "2026-12-16"
+  },
+  {
+   "id": "g-polizia",
+   "data": "2026-12-16"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 39
+  "2026-12-01": 41
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
