@@ -1803,6 +1803,19 @@
    "data": "2026-12-16",
    "slot": "notte",
    "uscita": "2026-12-16T21:30:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "La colonna sonora è dei Justice 🎵 GTA 6",
+   "descrizione": "La colonna sonora originale di GTA VI porta la firma dei Justice.\nRockstar l'ha annunciato il 29 ottobre 2026.\n\nTi piacciono i Justice? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nInformazioni ufficiali di Rockstar Games (rockstargames.com/VI), raccontate con parole nostre.\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Mount_Kalaga_National_Park_03.jpg, DreQuan_Priest_phone.jpg, Grassrivers_06.jpg, Vice_City_27.jpg, Jason_and_Lucia_03.jpg, Brian_Heder_03.jpg, Jason_Lucia_Rooftop_phone.jpg, Cal_Hampton_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4",
+   "tag": "notizia-2026-12-14",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notizia-2026-12-14/notizia-2026-12-14.mp4",
+   "dimensione": 12414164,
+   "preparato": "2026-12-13 16:18",
+   "data": "2026-12-14",
+   "slot": "notizia",
+   "uscita": "2026-12-14T13:00:00+01:00"
   }
  ],
  "riserva": [
@@ -1828,13 +1841,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Grassrivers_04.jpg",
-  "media_rockstar/screenshot/Vice_City_03.jpg",
-  "media_rockstar/screenshot/Grassrivers_02.jpg",
-  "media_rockstar/screenshot/Grassrivers_01.jpg",
-  "media_rockstar/screenshot/Jason_Duval_10.jpg",
-  "media_rockstar/screenshot/Lucia_Caminos_12.jpg",
-  "media_rockstar/screenshot/Vice_City_18.jpg",
   "media_rockstar/screenshot/Ambrosia_02.jpg",
   "media_rockstar/screenshot/Brian_Heder_01.jpg",
   "media_rockstar/screenshot/Raul_Bautista_01.jpg",
@@ -1887,13 +1893,20 @@
   "media_rockstar/screenshot/Grassrivers_03.jpg",
   "media_rockstar/screenshot/Ambrosia_06.jpg",
   "media_rockstar/screenshot/Cal_Hampton_01.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_14.jpg"
+  "media_rockstar/screenshot/Jason_and_Lucia_14.jpg",
+  "media_rockstar/screenshot/Mount_Kalaga_National_Park_03.jpg",
+  "media_rockstar/artwork/DreQuan_Priest_phone.jpg",
+  "media_rockstar/screenshot/Grassrivers_06.jpg",
+  "media_rockstar/screenshot/Vice_City_27.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_03.jpg",
+  "media_rockstar/screenshot/Brian_Heder_03.jpg",
+  "media_rockstar/artwork/Jason_Lucia_Rooftop_phone.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
   "notizia": 1,
   "2026-12-13:notizia": 2,
-  "2026-12-14:notizia": 1
+  "2026-12-14:notizia": 2
  },
  "chicche_usate": [
   {
@@ -2199,11 +2212,15 @@
   {
    "id": "g-polizia",
    "data": "2026-12-16"
+  },
+  {
+   "id": "justice",
+   "data": "2026-12-14"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 41
+  "2026-12-01": 42
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
