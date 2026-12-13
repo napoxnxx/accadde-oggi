@@ -1818,6 +1818,32 @@
    "data": "2026-12-14",
    "slot": "notizia",
    "uscita": "2026-12-14T13:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Il caso dei licenziamenti ⚠️ GTA 6",
+   "descrizione": "A fine ottobre 2025 Rockstar ha licenziato 34 dipendenti, 31 nel Regno Unito.\nRockstar dice che avevano diffuso informazioni riservate.\nIl sindacato IWGB dice che c'entra l'attività sindacale: il caso è finito in tribunale.\n\nTu che ne pensi? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- Digital Citizen: https://www.digitalcitizen.life/rockstar-union-busting-case-will-go-to-trial-in-september-2026/\n- PC Gamer: https://www.pcgamer.com/gaming-industry/rockstar-faces-legal-setback-as-uk-tribunal-allows-its-fired-workers-to-bring-every-one-of-their-union-busting-allegations-to-trial/\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Jason_Duval_12.jpg, Jason_and_Lucia_05.jpg, Jason_and_Lucia_01_ultrawide.jpg, Jason_Duval_18.jpg, Brian_Heder_02.jpg, Port_Gellhorn_06.jpg, Vice_City_04.jpg, Raul_Bautista_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4",
+   "tag": "sera-2026-12-17",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/sera-2026-12-17/sera-2026-12-17.mp4",
+   "dimensione": 18526536,
+   "preparato": "2026-12-14 00:03",
+   "data": "2026-12-17",
+   "slot": "sera",
+   "uscita": "2026-12-17T19:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Rinviato due volte 👀 GTA 6",
+   "descrizione": "GTA VI doveva uscire nell'autunno 2025.\nPoi è slittato al 26 maggio 2026 e infine al 19 novembre 2026.\n\nValeva la pena aspettare? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nInformazioni ufficiali di Rockstar Games (rockstargames.com/VI), raccontate con parole nostre.\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Raul_Bautista_04.jpg, Grassrivers_01.jpg, Jason_and_Lucia_19.jpg, Lucia_Caminos_06.jpg, Jason_Duval_05.jpg, Jason_and_Lucia_Beach_ultrawide.jpg, Boobie_Ike_03.jpg, Real_Dimez_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4",
+   "tag": "notte-2026-12-17",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notte-2026-12-17/notte-2026-12-17.mp4",
+   "dimensione": 14022185,
+   "preparato": "2026-12-14 00:04",
+   "data": "2026-12-17",
+   "slot": "notte",
+   "uscita": "2026-12-17T21:30:00+01:00"
   }
  ],
  "riserva": [
@@ -1843,20 +1869,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Ambrosia_02.jpg",
-  "media_rockstar/screenshot/Brian_Heder_01.jpg",
-  "media_rockstar/screenshot/Raul_Bautista_01.jpg",
-  "media_rockstar/screenshot/Ambrosia_04.jpg",
-  "media_rockstar/screenshot/Grassrivers_03.jpg",
-  "media_rockstar/screenshot/Mount_Kalaga_National_Park_02.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_13.jpg",
-  "media_rockstar/artwork/Jason_Lucia_Lock_And_Load_phone.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_02.jpg",
-  "media_rockstar/screenshot/Lucia_Caminos_10.jpg",
-  "media_rockstar/artwork/Jason_and_Lucia_01_ultrawide.jpg",
-  "media_rockstar/screenshot/Jason_Duval_18.jpg",
-  "media_rockstar/screenshot/Mount_Kalaga_National_Park_05.jpg",
-  "media_rockstar/screenshot/Vice_City_23.jpg",
   "media_rockstar/screenshot/Vice_City_08.jpg",
   "media_rockstar/screenshot/Vice_City_13.jpg",
   "media_rockstar/artwork/Jason_and_Lucia_02_portrait.jpg",
@@ -1902,7 +1914,21 @@
   "media_rockstar/screenshot/Vice_City_27.jpg",
   "media_rockstar/screenshot/Jason_and_Lucia_03.jpg",
   "media_rockstar/screenshot/Brian_Heder_03.jpg",
-  "media_rockstar/artwork/Jason_Lucia_Rooftop_phone.jpg"
+  "media_rockstar/artwork/Jason_Lucia_Rooftop_phone.jpg",
+  "media_rockstar/screenshot/Jason_Duval_12.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_05.jpg",
+  "media_rockstar/artwork/Jason_and_Lucia_01_ultrawide.jpg",
+  "media_rockstar/screenshot/Jason_Duval_18.jpg",
+  "media_rockstar/screenshot/Brian_Heder_02.jpg",
+  "media_rockstar/screenshot/Port_Gellhorn_06.jpg",
+  "media_rockstar/screenshot/Vice_City_04.jpg",
+  "media_rockstar/screenshot/Raul_Bautista_04.jpg",
+  "media_rockstar/screenshot/Grassrivers_01.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_19.jpg",
+  "media_rockstar/screenshot/Lucia_Caminos_06.jpg",
+  "media_rockstar/screenshot/Jason_Duval_05.jpg",
+  "media_rockstar/artwork/Jason_and_Lucia_Beach_ultrawide.jpg",
+  "media_rockstar/screenshot/Boobie_Ike_03.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
@@ -2218,11 +2244,19 @@
   {
    "id": "justice",
    "data": "2026-12-14"
+  },
+  {
+   "id": "x-licenziamenti",
+   "data": "2026-12-17"
+  },
+  {
+   "id": "rinvii",
+   "data": "2026-12-17"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 42
+  "2026-12-01": 44
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
