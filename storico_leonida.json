@@ -1845,6 +1845,25 @@
    "data": "2026-12-17",
    "slot": "notte",
    "uscita": "2026-12-17T21:30:00+01:00"
+  },
+  {
+   "formato": "notizia",
+   "titolo": "GTA 6, Xbox sospende per errore chi sblocca un obiettivo con parolacce",
+   "descrizione": "Xbox ha sospeso per errore alcuni giocatori che hanno sbloccato un obiettivo di GTA 6.\nIl titolo dell'obiettivo contiene parolacce e l'obiettivo è stato segnalato.\nMicrosoft ha riconosciuto che le sospensioni erano sbagliate.\n\nTu cosa ne pensi? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nNotizia confermata da almeno 3 testate diverse e raccontata con parole nostre. Fonti:\n- Multiplayer.it: https://multiplayer.it/notizie/gta-6-xbox-sta-rimuovendo-i-ban-scattati-automaticamente-per-lo-sblocco-di-un-obiettivo-scurrile.html\n- VGC: https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/\n- IGN: https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Fonti: Multiplayer.it, VGC, IGN",
+   "tag": "notizia-2026-12-15",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notizia-2026-12-15/notizia-2026-12-15.mp4",
+   "dimensione": 18665733,
+   "preparato": "2026-12-14 16:03",
+   "link": [
+    "https://multiplayer.it/notizie/gta-6-xbox-sta-rimuovendo-i-ban-scattati-automaticamente-per-lo-sblocco-di-un-obiettivo-scurrile.html",
+    "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/",
+    "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement"
+   ],
+   "chiave": "soggetti:gta 6|microsoft|xbox",
+   "data": "2026-12-15",
+   "slot": "notizia",
+   "uscita": "2026-12-15T13:00:00+01:00"
   }
  ],
  "riserva": [
@@ -1870,13 +1889,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Vice_City_08.jpg",
-  "media_rockstar/screenshot/Vice_City_13.jpg",
-  "media_rockstar/artwork/Jason_and_Lucia_02_portrait.jpg",
-  "media_rockstar/screenshot/Boobie_Ike_01.jpg",
-  "media_rockstar/screenshot/DreQuan_Priest_02.jpg",
-  "media_rockstar/screenshot/Leonida_Keys_07.jpg",
-  "media_rockstar/screenshot/Port_Gellhorn_06.jpg",
   "media_rockstar/screenshot/Vice_City_10.jpg",
   "media_rockstar/screenshot/Port_Gellhorn_04.jpg",
   "media_rockstar/artwork/Boobie_Ike_tablet.jpg",
@@ -1929,13 +1941,20 @@
   "media_rockstar/screenshot/Lucia_Caminos_06.jpg",
   "media_rockstar/screenshot/Jason_Duval_05.jpg",
   "media_rockstar/artwork/Jason_and_Lucia_Beach_ultrawide.jpg",
-  "media_rockstar/screenshot/Boobie_Ike_03.jpg"
+  "media_rockstar/screenshot/Boobie_Ike_03.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_06.jpg",
+  "media_rockstar/screenshot/Vice_City_11.jpg",
+  "media_rockstar/screenshot/Jason_Duval_14.jpg",
+  "media_rockstar/screenshot/Lucia_Caminos_10.jpg",
+  "media_rockstar/screenshot/Leonida_Keys_02.jpg",
+  "media_rockstar/screenshot/Vice_City_16.jpg",
+  "media_rockstar/screenshot/DreQuan_Priest_04.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
   "notizia": 1,
-  "2026-12-13:notizia": 2,
-  "2026-12-14:notizia": 2
+  "2026-12-14:notizia": 2,
+  "2026-12-15:notizia": 1
  },
  "chicche_usate": [
   {
@@ -2257,7 +2276,7 @@
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 44
+  "2026-12-01": 45
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
