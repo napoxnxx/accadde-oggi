@@ -1908,6 +1908,32 @@
    "data": "2026-12-16",
    "slot": "notizia",
    "uscita": "2026-12-16T13:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Come si apre una cassaforte 🎮 GTA 6",
+   "descrizione": "Nei colpi puoi far saltare la cassaforte: fai prima, ma rovini parte del bottino.\nSe trovi la combinazione porti via di più.\nAlcuni edifici hanno uscite alternative per scappare.\n\nEsplosivo o combinazione? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- IGN (intervista a Rockstar): https://www.vice.com/en/article/rockstar-reveals-35-new-gta-6-features-ign/\n- Anteprime della stampa: https://www.gtabase.com/articles/gta-6/gta-6-previews-recap-all-new-gameplay-features-revealed\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Jason_and_Lucia_Robbery_phone.jpg, Grassrivers_01.jpg, Mount_Kalaga_National_Park_02.jpg, Vice_City_19.jpg, Vice_City_09.jpg, Port_Gellhorn_01.jpg, Ambrosia_03.jpg, Boobie_Ike_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4",
+   "tag": "sera-2026-12-19",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/sera-2026-12-19/sera-2026-12-19.mp4",
+   "dimensione": 15849554,
+   "preparato": "2026-12-16 00:03",
+   "data": "2026-12-19",
+   "slot": "sera",
+   "uscita": "2026-12-19T19:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "13 anni di attesa 📼 GTA 6",
+   "descrizione": "Tra GTA V e GTA 6 passano più di 13 anni.\nÈ la pausa più lunga di sempre tra due capitoli principali.\nNel frattempo Red Dead Redemption 2 ha superato gli 87 milioni di copie.\n\nQuanti anni avevi nel 2013? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- Take-Two: https://www.gamedeveloper.com/business/gta-v-surpasses-230-million-sales-months-before-gta-vi-touches-down\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Brian_Heder_phone.jpg, Vice_City_01.jpg, Grassrivers_04.jpg, Cal_Hampton_tablet.jpg, Jason_and_Lucia_16.jpg, Jason_and_Lucia_03.jpg, Jason_Duval_04.jpg, Boobie_Ike_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4",
+   "tag": "notte-2026-12-19",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notte-2026-12-19/notte-2026-12-19.mp4",
+   "dimensione": 17372402,
+   "preparato": "2026-12-16 00:04",
+   "data": "2026-12-19",
+   "slot": "notte",
+   "uscita": "2026-12-19T21:30:00+01:00"
   }
  ],
  "riserva": [
@@ -1933,20 +1959,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Grassrivers_08.jpg",
-  "media_rockstar/screenshot/Ambrosia_01.jpg",
-  "media_rockstar/screenshot/Vice_City_21.jpg",
-  "media_rockstar/screenshot/Grassrivers_02.jpg",
-  "media_rockstar/screenshot/Raul_Bautista_01.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_16.jpg",
-  "media_rockstar/screenshot/Vice_City_08.jpg",
-  "media_rockstar/screenshot/Grassrivers_03.jpg",
-  "media_rockstar/screenshot/Ambrosia_06.jpg",
-  "media_rockstar/screenshot/Cal_Hampton_01.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_14.jpg",
-  "media_rockstar/screenshot/Mount_Kalaga_National_Park_03.jpg",
-  "media_rockstar/artwork/DreQuan_Priest_phone.jpg",
-  "media_rockstar/screenshot/Grassrivers_06.jpg",
   "media_rockstar/screenshot/Vice_City_27.jpg",
   "media_rockstar/screenshot/Jason_and_Lucia_03.jpg",
   "media_rockstar/screenshot/Brian_Heder_03.jpg",
@@ -1992,7 +2004,21 @@
   "media_rockstar/screenshot/Mount_Kalaga_National_Park_05.jpg",
   "media_rockstar/artwork/Jason_Lucia_Rooftop_phone.jpg",
   "media_rockstar/screenshot/Lucia_Caminos_02.jpg",
-  "media_rockstar/screenshot/Vice_City_22.jpg"
+  "media_rockstar/screenshot/Vice_City_22.jpg",
+  "media_rockstar/artwork/Jason_and_Lucia_Robbery_phone.jpg",
+  "media_rockstar/screenshot/Grassrivers_01.jpg",
+  "media_rockstar/screenshot/Mount_Kalaga_National_Park_02.jpg",
+  "media_rockstar/screenshot/Vice_City_19.jpg",
+  "media_rockstar/screenshot/Vice_City_09.jpg",
+  "media_rockstar/screenshot/Port_Gellhorn_01.jpg",
+  "media_rockstar/screenshot/Ambrosia_03.jpg",
+  "media_rockstar/artwork/Brian_Heder_phone.jpg",
+  "media_rockstar/screenshot/Vice_City_01.jpg",
+  "media_rockstar/screenshot/Grassrivers_04.jpg",
+  "media_rockstar/artwork/Cal_Hampton_tablet.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_16.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_03.jpg",
+  "media_rockstar/screenshot/Jason_Duval_04.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
@@ -2328,11 +2354,19 @@
   {
    "id": "x-hotcoffee",
    "data": "2026-12-16"
+  },
+  {
+   "id": "g-cassaforte",
+   "data": "2026-12-19"
+  },
+  {
+   "id": "s-attesa",
+   "data": "2026-12-19"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 48
+  "2026-12-01": 50
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
