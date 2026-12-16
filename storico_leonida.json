@@ -1950,6 +1950,32 @@
    "data": "2026-12-17",
    "slot": "notizia",
    "uscita": "2026-12-17T13:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Cosa c'è nell'Ultimate Edition 💎 GTA 6",
+   "descrizione": "Rockstar la presenta come una raccolta esclusiva legata alla storia di Jason e Lucia.\nTra i contenuti mostrati ci sono una Grotti Cheetah del '95 e i revolver Hawk & Little Morgan.\n\nPrendi l'ultimate? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nInformazioni ufficiali di Rockstar Games (rockstargames.com/VI), raccontate con parole nostre.\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: ULTIMATE_EDITION_02.jpg, ULTIMATE_EDITION_VICE_CITY_STYLE_01.jpg, ULTIMATE_EDITION_SQUALO_03.jpg, Vice_City_04.jpg, Ambrosia_04.jpg, Vice_City_06.jpg, Mount_Kalaga_National_Park_03.jpg, Boobie_Ike_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4",
+   "tag": "sera-2026-12-20",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/sera-2026-12-20/sera-2026-12-20.mp4",
+   "dimensione": 13826188,
+   "preparato": "2026-12-17 00:03",
+   "data": "2026-12-20",
+   "slot": "sera",
+   "uscita": "2026-12-20T19:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Il pacchetto Vintage Vice City 🎁 GTA 6",
+   "descrizione": "È il bonus per chi preordina GTA VI.\nNelle immagini ufficiali ci sono una Vapid Stanier del '55 e outfit e acconciature vintage.\n\nL'hai già preordinato? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nInformazioni ufficiali di Rockstar Games (rockstargames.com/VI), raccontate con parole nostre.\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: VINTAGE_VICE_CITY_WEAPON_PATTERN_01.jpg, Vice_City_12.jpg, Leonida_Keys_05.jpg, Vice_City_18.jpg, Vice_City_16.jpg, Vice_City_17.jpg, Vice_City_27.jpg, Real_Dimez_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4",
+   "tag": "notte-2026-12-20",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notte-2026-12-20/notte-2026-12-20.mp4",
+   "dimensione": 12180923,
+   "preparato": "2026-12-17 00:03",
+   "data": "2026-12-20",
+   "slot": "notte",
+   "uscita": "2026-12-20T21:30:00+01:00"
   }
  ],
  "riserva": [
@@ -1975,20 +2001,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Jason_Duval_18.jpg",
-  "media_rockstar/screenshot/Brian_Heder_02.jpg",
-  "media_rockstar/screenshot/Port_Gellhorn_06.jpg",
-  "media_rockstar/screenshot/Vice_City_04.jpg",
-  "media_rockstar/screenshot/Raul_Bautista_04.jpg",
-  "media_rockstar/screenshot/Grassrivers_01.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_19.jpg",
-  "media_rockstar/screenshot/Lucia_Caminos_06.jpg",
-  "media_rockstar/screenshot/Jason_Duval_05.jpg",
-  "media_rockstar/artwork/Jason_and_Lucia_Beach_ultrawide.jpg",
-  "media_rockstar/screenshot/Boobie_Ike_03.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_06.jpg",
-  "media_rockstar/screenshot/Vice_City_11.jpg",
-  "media_rockstar/screenshot/Jason_Duval_14.jpg",
   "media_rockstar/screenshot/Lucia_Caminos_10.jpg",
   "media_rockstar/screenshot/Leonida_Keys_02.jpg",
   "media_rockstar/screenshot/Vice_City_16.jpg",
@@ -2034,7 +2046,21 @@
   "media_rockstar/artwork/Boobie_Ike_portrait.jpg",
   "media_rockstar/screenshot/Ambrosia_05.jpg",
   "media_rockstar/artwork/Real_Dimez_portrait.jpg",
-  "media_rockstar/screenshot/Lucia_Caminos_08.jpg"
+  "media_rockstar/screenshot/Lucia_Caminos_08.jpg",
+  "media_rockstar/edizioni/ULTIMATE_EDITION_02.jpg",
+  "media_rockstar/edizioni/ULTIMATE_EDITION_VICE_CITY_STYLE_01.jpg",
+  "media_rockstar/edizioni/ULTIMATE_EDITION_SQUALO_03.jpg",
+  "media_rockstar/screenshot/Vice_City_04.jpg",
+  "media_rockstar/screenshot/Ambrosia_04.jpg",
+  "media_rockstar/screenshot/Vice_City_06.jpg",
+  "media_rockstar/screenshot/Mount_Kalaga_National_Park_03.jpg",
+  "media_rockstar/vintage/VINTAGE_VICE_CITY_WEAPON_PATTERN_01.jpg",
+  "media_rockstar/screenshot/Vice_City_12.jpg",
+  "media_rockstar/screenshot/Leonida_Keys_05.jpg",
+  "media_rockstar/screenshot/Vice_City_18.jpg",
+  "media_rockstar/screenshot/Vice_City_16.jpg",
+  "media_rockstar/screenshot/Vice_City_17.jpg",
+  "media_rockstar/screenshot/Vice_City_27.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
@@ -2382,11 +2408,19 @@
   {
    "id": "s-30anni",
    "data": "2026-12-17"
+  },
+  {
+   "id": "ultimate",
+   "data": "2026-12-20"
+  },
+  {
+   "id": "vintage",
+   "data": "2026-12-20"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 51
+  "2026-12-01": 53
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
