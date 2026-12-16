@@ -20,6 +20,12 @@
   },
   {
    "data": "2026-12-17",
+   "ora": "13:00",
+   "formato": "chicca",
+   "titolo": "Quasi 30 anni di GTA 📼 GTA 6"
+  },
+  {
+   "data": "2026-12-17",
    "ora": "21:30",
    "formato": "chicca",
    "titolo": "Rinviato due volte 👀 GTA 6"
@@ -56,7 +62,7 @@
   }
  ],
  "riserva": 2,
- "caricamenti_del_mese": "50 su 96",
+ "caricamenti_del_mese": "51 su 96",
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
   "29/11 05:01 non era uscito, riproposto per le 07:00: Non serve per forza uccidere 🎮 GTA 6",
@@ -71,7 +77,6 @@
   "clip": 8
  },
  "problemi": [
-  "2026-12-06: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-07: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-07: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-10: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
@@ -82,7 +87,8 @@
   "2026-12-13: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-15: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-15: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
-  "2026-12-16: notizia, notizia: Claude: error_status\":429,\"api_error_type\":\"rate_limit_error\",\"api_error_origin\":\"first_party\",\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your weekly limit · resets 5am (UTC)\",\"type\":\"result\",\"duration_ms\":315,\"uuid\":\"e77215d2-c65a-4890-be32-75c39061d263\",\"queued_turn_c"
+  "2026-12-16: notizia, notizia: Claude: error_status\":429,\"api_error_type\":\"rate_limit_error\",\"api_error_origin\":\"first_party\",\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your weekly limit · resets 5am (UTC)\",\"type\":\"result\",\"duration_ms\":315,\"uuid\":\"e77215d2-c65a-4890-be32-75c39061d263\",\"queued_turn_c",
+  "2026-12-16: notizia, notizia: Claude: error_status\":429,\"api_error_type\":\"rate_limit_error\",\"api_error_origin\":\"first_party\",\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your weekly limit · resets 5am (UTC)\",\"type\":\"result\",\"duration_ms\":234,\"uuid\":\"b42d66a0-5c2f-45e7-bc1a-d8c9236405d0\",\"queued_turn_c"
  ],
  "prova": {
   "quando": "2026-11-18 22:10",
@@ -96,5 +102,5 @@
    }
   ]
  },
- "aggiornato": "2026-12-16 16:02"
+ "aggiornato": "2026-12-16 16:16"
 }
