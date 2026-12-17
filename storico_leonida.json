@@ -1977,6 +1977,25 @@
    "data": "2026-12-20",
    "slot": "notte",
    "uscita": "2026-12-20T21:30:00+01:00"
+  },
+  {
+   "formato": "notizia",
+   "titolo": "GTA 6 è già il gioco più venduto negli USA: record per il mercato | GTA 6",
+   "descrizione": "GTA 6 è stato il gioco più venduto negli Stati Uniti a novembre.\nÈ anche il titolo più venduto dell'anno nel mercato americano.\nLe sue vendite hanno battuto dei record e trainato l'intero settore dei videogiochi.\n\nTu cosa ne pensi? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nNotizia confermata da almeno 3 testate diverse e raccontata con parole nostre. Fonti:\n- VGC: https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/\n- GameSpot: https://www.gamespot.com/articles/gta-6-and-zelda-basically-carried-the-us-gaming-industry-through-november/\n- Eurogamer: https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Fonti: VGC, GameSpot, Eurogamer",
+   "tag": "notizia-2026-12-18",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notizia-2026-12-18/notizia-2026-12-18.mp4",
+   "dimensione": 16586486,
+   "preparato": "2026-12-17 16:18",
+   "link": [
+    "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/",
+    "https://www.gamespot.com/articles/gta-6-and-zelda-basically-carried-the-us-gaming-industry-through-november/",
+    "https://www.eurogamer.net/grand-theft-auto-6-biggest-launch-in-us-history-circana-november-report"
+   ],
+   "chiave": "soggetti:gta 6",
+   "data": "2026-12-18",
+   "slot": "notizia",
+   "uscita": "2026-12-18T13:00:00+01:00"
   }
  ],
  "riserva": [
@@ -2002,13 +2021,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Lucia_Caminos_10.jpg",
-  "media_rockstar/screenshot/Leonida_Keys_02.jpg",
-  "media_rockstar/screenshot/Vice_City_16.jpg",
-  "media_rockstar/screenshot/DreQuan_Priest_04.jpg",
-  "media_rockstar/screenshot/Lucia_Caminos_13.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_04.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_01.jpg",
   "media_rockstar/screenshot/Port_Gellhorn_05.jpg",
   "media_rockstar/screenshot/Ambrosia_02.jpg",
   "media_rockstar/screenshot/Ambrosia_01.jpg",
@@ -2061,13 +2073,20 @@
   "media_rockstar/screenshot/Vice_City_18.jpg",
   "media_rockstar/screenshot/Vice_City_16.jpg",
   "media_rockstar/screenshot/Vice_City_17.jpg",
-  "media_rockstar/screenshot/Vice_City_27.jpg"
+  "media_rockstar/screenshot/Vice_City_27.jpg",
+  "media_rockstar/screenshot/Lucia_Caminos_01.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_15.jpg",
+  "media_rockstar/artwork/Cal_Hampton_portrait.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_08.jpg",
+  "media_rockstar/screenshot/Leonida_Keys_04.jpg",
+  "media_rockstar/screenshot/Vice_City_19.jpg",
+  "media_rockstar/artwork/Jason_and_Lucia_Motel_tablet.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
   "notizia": 1,
   "2026-12-17:notizia": 2,
-  "2026-12-18:notizia": 1
+  "2026-12-18:notizia": 2
  },
  "chicche_usate": [
   {
@@ -2421,7 +2440,7 @@
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 53
+  "2026-12-01": 54
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
