@@ -2025,6 +2025,25 @@
    "data": "2026-12-21",
    "slot": "notte",
    "uscita": "2026-12-21T21:30:00+01:00"
+  },
+  {
+   "formato": "notizia",
+   "titolo": "GTA 6 vietato in streaming in Cina: stop su Bilibili e Douyin",
+   "descrizione": "Bilibili e Douyin hanno vietato le dirette streaming di GTA 6 in Cina.\nIl divieto generale è scattato il 12 dicembre.\nAlla base c'è la polemica sulla bandiera di Taiwan presente nel gioco.\n\nTu cosa ne pensi? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nNotizia confermata da almeno 3 testate diverse e raccontata con parole nostre. Fonti:\n- Multiplayer.it: https://multiplayer.it/notizie/la-cina-vieta-le-dirette-streaming-di-gta-6-dopo-le-polemiche-sulla-bandiera-di-taiwan.html\n- GameSpot: https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/\n- IGN: https://www.ign.com/articles/china-bans-gta-6-livestreaming\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Fonti: Multiplayer.it, GameSpot, IGN",
+   "tag": "notizia-2026-12-19",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notizia-2026-12-19/notizia-2026-12-19.mp4",
+   "dimensione": 16644734,
+   "preparato": "2026-12-18 16:03",
+   "link": [
+    "https://multiplayer.it/notizie/la-cina-vieta-le-dirette-streaming-di-gta-6-dopo-le-polemiche-sulla-bandiera-di-taiwan.html",
+    "https://www.gamespot.com/articles/china-gta-6-ban-expands-after-taiwan-flag-controversy/",
+    "https://www.ign.com/articles/china-bans-gta-6-livestreaming"
+   ],
+   "chiave": "soggetti:bilibili|cina|douyin|gta 6",
+   "data": "2026-12-19",
+   "slot": "notizia",
+   "uscita": "2026-12-19T13:00:00+01:00"
   }
  ],
  "riserva": [
@@ -2050,13 +2069,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Mount_Kalaga_National_Park_05.jpg",
-  "media_rockstar/artwork/Jason_Lucia_Rooftop_phone.jpg",
-  "media_rockstar/screenshot/Lucia_Caminos_02.jpg",
-  "media_rockstar/screenshot/Vice_City_22.jpg",
-  "media_rockstar/artwork/Jason_and_Lucia_Robbery_phone.jpg",
-  "media_rockstar/screenshot/Grassrivers_01.jpg",
-  "media_rockstar/screenshot/Mount_Kalaga_National_Park_02.jpg",
   "media_rockstar/screenshot/Vice_City_19.jpg",
   "media_rockstar/screenshot/Vice_City_09.jpg",
   "media_rockstar/screenshot/Port_Gellhorn_01.jpg",
@@ -2109,13 +2121,20 @@
   "media_rockstar/screenshot/Ambrosia_06.jpg",
   "media_rockstar/screenshot/Vice_City_14.jpg",
   "media_rockstar/screenshot/Leonida_Keys_06.jpg",
-  "media_rockstar/screenshot/Port_Gellhorn_06.jpg"
+  "media_rockstar/screenshot/Port_Gellhorn_06.jpg",
+  "media_rockstar/screenshot/Boobie_Ike_03.jpg",
+  "media_rockstar/screenshot/Lucia_Caminos_06.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_06.jpg",
+  "media_rockstar/screenshot/Mount_Kalaga_National_Park_02.jpg",
+  "media_rockstar/screenshot/Jason_Duval_05.jpg",
+  "media_rockstar/artwork/Jason_and_Lucia_01_portrait.jpg",
+  "media_rockstar/screenshot/Port_Gellhorn_03.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
   "notizia": 1,
-  "2026-12-17:notizia": 2,
-  "2026-12-18:notizia": 2
+  "2026-12-18:notizia": 2,
+  "2026-12-19:notizia": 1
  },
  "chicche_usate": [
   {
@@ -2477,7 +2496,7 @@
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 56
+  "2026-12-01": 57
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
