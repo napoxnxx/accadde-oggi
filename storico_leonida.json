@@ -2115,6 +2115,19 @@
    "data": "2026-12-23",
    "slot": "notte",
    "uscita": "2026-12-23T21:30:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Chi è Dre'Quan Priest? 🕶️ GTA 6",
+   "descrizione": "È sempre stato più un affarista che un gangster.\nSognava di sfondare nella musica anche mentre spacciava.\nHa messo sotto contratto i Real Dimez e punta alla scena di Vice City.\n\nTi fideresti di lui? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nInformazioni ufficiali di Rockstar Games (rockstargames.com/VI), raccontate con parole nostre.\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: DreQuan_Priest_tablet.jpg, DreQuan_Priest_04.jpg, DreQuan_Priest_phone.jpg, Ambrosia_01.jpg, Vice_City_06.jpg, Vice_City_07.jpg, Vice_City_20.jpg, Brian_Heder_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4",
+   "tag": "notizia-2026-12-21",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notizia-2026-12-21/notizia-2026-12-21.mp4",
+   "dimensione": 13622201,
+   "preparato": "2026-12-20 16:17",
+   "data": "2026-12-21",
+   "slot": "notizia",
+   "uscita": "2026-12-21T13:00:00+01:00"
   }
  ],
  "riserva": [
@@ -2140,13 +2153,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Jason_and_Lucia_08.jpg",
-  "media_rockstar/screenshot/Leonida_Keys_04.jpg",
-  "media_rockstar/screenshot/Vice_City_19.jpg",
-  "media_rockstar/artwork/Jason_and_Lucia_Motel_tablet.jpg",
-  "media_rockstar/artwork/Jason_Lucia_Rooftop_phone.jpg",
-  "media_rockstar/screenshot/Jason_Duval_11.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_10.jpg",
   "media_rockstar/screenshot/Jason_and_Lucia_04.jpg",
   "media_rockstar/screenshot/Jason_Duval_02.jpg",
   "media_rockstar/screenshot/Raul_Bautista_04.jpg",
@@ -2199,13 +2205,20 @@
   "media_rockstar/screenshot/Ambrosia_05.jpg",
   "media_rockstar/screenshot/Mount_Kalaga_National_Park_02.jpg",
   "media_rockstar/screenshot/Vice_City_10.jpg",
-  "media_rockstar/screenshot/Port_Gellhorn_06.jpg"
+  "media_rockstar/screenshot/Port_Gellhorn_06.jpg",
+  "media_rockstar/artwork/DreQuan_Priest_tablet.jpg",
+  "media_rockstar/screenshot/DreQuan_Priest_04.jpg",
+  "media_rockstar/artwork/DreQuan_Priest_phone.jpg",
+  "media_rockstar/screenshot/Ambrosia_01.jpg",
+  "media_rockstar/screenshot/Vice_City_06.jpg",
+  "media_rockstar/screenshot/Vice_City_07.jpg",
+  "media_rockstar/screenshot/Vice_City_20.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
   "notizia": 1,
   "2026-12-20:notizia": 2,
-  "2026-12-21:notizia": 1
+  "2026-12-21:notizia": 2
  },
  "chicche_usate": [
   {
@@ -2583,11 +2596,15 @@
   {
    "id": "g-telefono",
    "data": "2026-12-23"
+  },
+  {
+   "id": "drequan",
+   "data": "2026-12-21"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 62
+  "2026-12-01": 63
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
