@@ -2172,6 +2172,32 @@
    "data": "2026-12-22",
    "slot": "notizia",
    "uscita": "2026-12-22T13:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Chi è Brian Heder? 🕶️ GTA 6",
+   "descrizione": "È un trafficante delle Keys che è in giro da molto tempo.\nMuove ancora la merce attraverso il suo cantiere navale.\nFa vivere Jason senza affitto in cambio di aiuto con le estorsioni della zona.\n\nTi fidi di brian? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nInformazioni ufficiali di Rockstar Games (rockstargames.com/VI), raccontate con parole nostre.\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Brian_Heder_tablet.jpg, Brian_Heder_03.jpg, Brian_Heder_phone.jpg, Grassrivers_06.jpg, Ambrosia_05.jpg, Vice_City_24.jpg, Vice_City_03.jpg, Lucia_Caminos_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4",
+   "tag": "sera-2026-12-25",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/sera-2026-12-25/sera-2026-12-25.mp4",
+   "dimensione": 14047430,
+   "preparato": "2026-12-22 00:03",
+   "data": "2026-12-25",
+   "slot": "sera",
+   "uscita": "2026-12-25T19:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "I passanti ti notano 🎮 GTA 6",
+   "descrizione": "Se origli o segui qualcuno troppo a lungo, può affrontarti o scappare.\nAlcuni passanti armati possono iniziare una sparatoria da soli.\nE certe chiacchiere ascoltate per strada fanno partire nuove attività.\n\nLi spieresti? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- IGN (intervista a Rockstar): https://www.vice.com/en/article/rockstar-reveals-35-new-gta-6-features-ign/\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Vice_City_11.jpg, Vice_City_05.jpg, Vice_City_06.jpg, Port_Gellhorn_04.jpg, Mount_Kalaga_National_Park_05.jpg, Grassrivers_02.jpg, Vice_City_19.jpg, Cal_Hampton_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4",
+   "tag": "notte-2026-12-25",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notte-2026-12-25/notte-2026-12-25.mp4",
+   "dimensione": 14688987,
+   "preparato": "2026-12-22 00:04",
+   "data": "2026-12-25",
+   "slot": "notte",
+   "uscita": "2026-12-25T21:30:00+01:00"
   }
  ],
  "riserva": [
@@ -2197,20 +2223,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Jason_Duval_08.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_19.jpg",
-  "media_rockstar/screenshot/Grassrivers_03.jpg",
-  "media_rockstar/artwork/Jason_and_Lucia_Robbery_phone.jpg",
-  "media_rockstar/screenshot/DreQuan_Priest_01.jpg",
-  "media_rockstar/artwork/Real_Dimez_portrait.jpg",
-  "media_rockstar/screenshot/Port_Gellhorn_07.jpg",
-  "media_rockstar/screenshot/Grassrivers_01.jpg",
-  "media_rockstar/screenshot/Boobie_Ike_01.jpg",
-  "media_rockstar/screenshot/Leonida_Keys_03.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_15.jpg",
-  "media_rockstar/screenshot/Cal_Hampton_03.jpg",
-  "media_rockstar/artwork/Cal_Hampton_portrait.jpg",
-  "media_rockstar/screenshot/Cal_Hampton_01.jpg",
   "media_rockstar/screenshot/Vice_City_03.jpg",
   "media_rockstar/screenshot/Grassrivers_05.jpg",
   "media_rockstar/screenshot/Vice_City_15.jpg",
@@ -2256,7 +2268,21 @@
   "media_rockstar/screenshot/Jason_Duval_11.jpg",
   "media_rockstar/screenshot/Jason_and_Lucia_10.jpg",
   "media_rockstar/artwork/Boobie_Ike_portrait.jpg",
-  "media_rockstar/screenshot/Port_Gellhorn_02.jpg"
+  "media_rockstar/screenshot/Port_Gellhorn_02.jpg",
+  "media_rockstar/artwork/Brian_Heder_tablet.jpg",
+  "media_rockstar/screenshot/Brian_Heder_03.jpg",
+  "media_rockstar/artwork/Brian_Heder_phone.jpg",
+  "media_rockstar/screenshot/Grassrivers_06.jpg",
+  "media_rockstar/screenshot/Ambrosia_05.jpg",
+  "media_rockstar/screenshot/Vice_City_24.jpg",
+  "media_rockstar/screenshot/Vice_City_03.jpg",
+  "media_rockstar/screenshot/Vice_City_11.jpg",
+  "media_rockstar/screenshot/Vice_City_05.jpg",
+  "media_rockstar/screenshot/Vice_City_06.jpg",
+  "media_rockstar/screenshot/Port_Gellhorn_04.jpg",
+  "media_rockstar/screenshot/Mount_Kalaga_National_Park_05.jpg",
+  "media_rockstar/screenshot/Grassrivers_02.jpg",
+  "media_rockstar/screenshot/Vice_City_19.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
@@ -2656,11 +2682,19 @@
   {
    "id": "s-conferma",
    "data": "2026-12-22"
+  },
+  {
+   "id": "brian",
+   "data": "2026-12-25"
+  },
+  {
+   "id": "g-passanti",
+   "data": "2026-12-25"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 66
+  "2026-12-01": 68
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
