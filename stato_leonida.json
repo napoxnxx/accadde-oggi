@@ -71,7 +71,6 @@
   "clip": 8
  },
  "problemi": [
-  "2026-12-12: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-13: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-13: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-15: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
@@ -82,7 +81,8 @@
   "2026-12-19: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-19: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-20: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
-  "2026-12-20: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate"
+  "2026-12-20: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
+  "2026-12-21: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate"
  ],
  "prova": {
   "quando": "2026-11-18 22:10",
@@ -96,5 +96,5 @@
    }
   ]
  },
- "aggiornato": "2026-12-21 00:04"
+ "aggiornato": "2026-12-21 16:01"
 }
