@@ -2199,6 +2199,19 @@
    "data": "2026-12-25",
    "slot": "notte",
    "uscita": "2026-12-25T21:30:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Da tre protagonisti a due 📼 GTA 6",
+   "descrizione": "In GTA V i protagonisti erano tre: Michael, Franklin e Trevor.\nSi poteva passare da uno all'altro in qualsiasi momento.\nIn GTA 6 sono due: Jason e Lucia.\n\nMeglio due o tre? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- Wikipedia: https://en.wikipedia.org/wiki/Grand_Theft_Auto_V\n- Dazed (intervista a Rockstar): https://www.techradar.com/gaming/new-gta-6-details-reveal-a-bonnie-and-clyde-type-narrative-life-sim-systems-and-the-ability-to-seamlessly-swap-between-jason-and-lucia-during-gameplay\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Jason_Duval_04.jpg, Jason_and_Lucia_06.jpg, Jason_and_Lucia_16.jpg, Vice_City_26.jpg, Grassrivers_03.jpg, Grassrivers_04.jpg, Vice_City_07.jpg, Brian_Heder_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4",
+   "tag": "notizia-2026-12-23",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notizia-2026-12-23/notizia-2026-12-23.mp4",
+   "dimensione": 13979230,
+   "preparato": "2026-12-22 16:18",
+   "data": "2026-12-23",
+   "slot": "notizia",
+   "uscita": "2026-12-23T13:00:00+01:00"
   }
  ],
  "riserva": [
@@ -2224,13 +2237,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Vice_City_03.jpg",
-  "media_rockstar/screenshot/Grassrivers_05.jpg",
-  "media_rockstar/screenshot/Vice_City_15.jpg",
-  "media_rockstar/screenshot/Port_Gellhorn_04.jpg",
-  "media_rockstar/artwork/Boobie_Ike_tablet.jpg",
-  "media_rockstar/screenshot/Boobie_Ike_02.jpg",
-  "media_rockstar/screenshot/Boobie_Ike_04.jpg",
   "media_rockstar/screenshot/Vice_City_01.jpg",
   "media_rockstar/screenshot/Leonida_Keys_04.jpg",
   "media_rockstar/screenshot/Grassrivers_07.jpg",
@@ -2283,19 +2289,22 @@
   "media_rockstar/screenshot/Port_Gellhorn_04.jpg",
   "media_rockstar/screenshot/Mount_Kalaga_National_Park_05.jpg",
   "media_rockstar/screenshot/Grassrivers_02.jpg",
-  "media_rockstar/screenshot/Vice_City_19.jpg"
+  "media_rockstar/screenshot/Vice_City_19.jpg",
+  "media_rockstar/screenshot/Jason_Duval_04.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_06.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_16.jpg",
+  "media_rockstar/screenshot/Vice_City_26.jpg",
+  "media_rockstar/screenshot/Grassrivers_03.jpg",
+  "media_rockstar/screenshot/Grassrivers_04.jpg",
+  "media_rockstar/screenshot/Vice_City_07.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
   "notizia": 1,
   "2026-12-22:notizia": 2,
-  "2026-12-23:notizia": 1
+  "2026-12-23:notizia": 2
  },
  "chicche_usate": [
-  {
-   "id": "g-cambio",
-   "data": "2026-11-17"
-  },
   {
    "id": "g-cavigliera",
    "data": "2026-11-15"
@@ -2691,11 +2700,15 @@
   {
    "id": "g-passanti",
    "data": "2026-12-25"
+  },
+  {
+   "id": "s-tre",
+   "data": "2026-12-23"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 68
+  "2026-12-01": 69
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
