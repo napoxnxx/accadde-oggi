@@ -2214,6 +2214,32 @@
    "data": "2026-12-23",
    "slot": "notizia",
    "uscita": "2026-12-23T13:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "San Andreas, anno 1992 📼 GTA 6",
+   "descrizione": "GTA San Andreas è uscito nel 2004 ed è ambientato nel 1992.\nIl protagonista è Carl Johnson, per tutti CJ.\nAveva tre città: Los Santos, San Fierro e Las Venturas.\n\nIl migliore di sempre? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- Wikipedia: https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Lucia_Caminos_03.jpg, Jason_and_Lucia_11.jpg, DreQuan_Priest_phone.jpg, Brian_Heder_04.jpg, Grassrivers_08.jpg, Leonida_Keys_03.jpg, Lucia_Caminos_01.jpg, Raul_Bautista_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4",
+   "tag": "sera-2026-12-26",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/sera-2026-12-26/sera-2026-12-26.mp4",
+   "dimensione": 17567231,
+   "preparato": "2026-12-23 00:03",
+   "data": "2026-12-26",
+   "slot": "sera",
+   "uscita": "2026-12-26T19:00:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Leonida Keys 🌴 GTA 6",
+   "descrizione": "È la zona di Jason.\nDopo l'esercito è tornato lì a lavorare per i trafficanti locali.\n\nTi piacciono le isole? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nInformazioni ufficiali di Rockstar Games (rockstargames.com/VI), raccontate con parole nostre.\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Leonida_Keys_05.jpg, Leonida_Keys_01.jpg, Leonida_Keys_04.jpg, Vice_City_18.jpg, Ambrosia_03.jpg, Vice_City_22.jpg, Mount_Kalaga_National_Park_04.jpg, Cal_Hampton_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4",
+   "tag": "notte-2026-12-26",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notte-2026-12-26/notte-2026-12-26.mp4",
+   "dimensione": 11542818,
+   "preparato": "2026-12-23 00:04",
+   "data": "2026-12-26",
+   "slot": "notte",
+   "uscita": "2026-12-26T21:30:00+01:00"
   }
  ],
  "riserva": [
@@ -2239,20 +2265,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Vice_City_01.jpg",
-  "media_rockstar/screenshot/Leonida_Keys_04.jpg",
-  "media_rockstar/screenshot/Grassrivers_07.jpg",
-  "media_rockstar/screenshot/Vice_City_13.jpg",
-  "media_rockstar/screenshot/Lucia_Caminos_05.jpg",
-  "media_rockstar/screenshot/Jason_Duval_18.jpg",
-  "media_rockstar/artwork/Jason_and_Lucia_02_portrait.jpg",
-  "media_rockstar/screenshot/Ambrosia_05.jpg",
-  "media_rockstar/screenshot/Mount_Kalaga_National_Park_02.jpg",
-  "media_rockstar/screenshot/Vice_City_10.jpg",
-  "media_rockstar/screenshot/Port_Gellhorn_06.jpg",
-  "media_rockstar/artwork/DreQuan_Priest_tablet.jpg",
-  "media_rockstar/screenshot/DreQuan_Priest_04.jpg",
-  "media_rockstar/artwork/DreQuan_Priest_phone.jpg",
   "media_rockstar/screenshot/Ambrosia_01.jpg",
   "media_rockstar/screenshot/Vice_City_06.jpg",
   "media_rockstar/screenshot/Vice_City_07.jpg",
@@ -2298,7 +2310,21 @@
   "media_rockstar/screenshot/Vice_City_26.jpg",
   "media_rockstar/screenshot/Grassrivers_03.jpg",
   "media_rockstar/screenshot/Grassrivers_04.jpg",
-  "media_rockstar/screenshot/Vice_City_07.jpg"
+  "media_rockstar/screenshot/Vice_City_07.jpg",
+  "media_rockstar/screenshot/Lucia_Caminos_03.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_11.jpg",
+  "media_rockstar/artwork/DreQuan_Priest_phone.jpg",
+  "media_rockstar/screenshot/Brian_Heder_04.jpg",
+  "media_rockstar/screenshot/Grassrivers_08.jpg",
+  "media_rockstar/screenshot/Leonida_Keys_03.jpg",
+  "media_rockstar/screenshot/Lucia_Caminos_01.jpg",
+  "media_rockstar/screenshot/Leonida_Keys_05.jpg",
+  "media_rockstar/screenshot/Leonida_Keys_01.jpg",
+  "media_rockstar/screenshot/Leonida_Keys_04.jpg",
+  "media_rockstar/screenshot/Vice_City_18.jpg",
+  "media_rockstar/screenshot/Ambrosia_03.jpg",
+  "media_rockstar/screenshot/Vice_City_22.jpg",
+  "media_rockstar/screenshot/Mount_Kalaga_National_Park_04.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
@@ -2307,14 +2333,6 @@
   "2026-12-23:notizia": 2
  },
  "chicche_usate": [
-  {
-   "id": "g-cavigliera",
-   "data": "2026-11-15"
-  },
-  {
-   "id": "s-gta1",
-   "data": "2026-11-18"
-  },
   {
    "id": "s-florida",
    "data": "2026-11-16"
@@ -2706,11 +2724,19 @@
   {
    "id": "s-tre",
    "data": "2026-12-23"
+  },
+  {
+   "id": "s-sanandreas",
+   "data": "2026-12-26"
+  },
+  {
+   "id": "keys",
+   "data": "2026-12-26"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 69
+  "2026-12-01": 71
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
