@@ -71,7 +71,6 @@
   "clip": 8
  },
  "problemi": [
-  "2026-12-13: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-15: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-15: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-16: notizia, notizia: Claude: error_status\":429,\"api_error_type\":\"rate_limit_error\",\"api_error_origin\":\"first_party\",\"api_error\":\"usage_limit_reached\",\"result\":\"You've hit your weekly limit · resets 5am (UTC)\",\"type\":\"result\",\"duration_ms\":315,\"uuid\":\"e77215d2-c65a-4890-be32-75c39061d263\",\"queued_turn_c",
@@ -82,7 +81,8 @@
   "2026-12-20: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-20: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-21: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
-  "2026-12-21: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate"
+  "2026-12-21: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
+  "2026-12-22: notizia, notizia non pubblicata: I dati sui trofei mostrano che, a oltre un mese dall'uscita,: non supera i controlli: [\"«Solo l'11% ha completato la trama principale» (e il «quasi il 90%» nel titolo, nella prima frase e nel titolo YouTube), riferito a tutti i giocatori di GTA VI: GameSpot precisa c"
  ],
  "prova": {
   "quando": "2026-11-18 22:10",
@@ -96,5 +96,5 @@
    }
   ]
  },
- "aggiornato": "2026-12-22 00:04"
+ "aggiornato": "2026-12-22 16:02"
 }
