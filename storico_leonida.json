@@ -2121,7 +2121,8 @@
    "preparato": "2026-12-20 00:04",
    "data": "2026-12-23",
    "slot": "notte",
-   "uscita": "2026-12-23T21:30:00+01:00"
+   "uscita": "2026-12-23T21:30:00+01:00",
+   "online": true
   },
   {
    "formato": "chicca",
