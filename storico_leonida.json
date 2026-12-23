@@ -2241,6 +2241,19 @@
    "data": "2026-12-26",
    "slot": "notte",
    "uscita": "2026-12-26T21:30:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Il GTA che ha cambiato tutto 📼 GTA 6",
+   "descrizione": "GTA III è uscito nell'ottobre 2001 su PlayStation 2.\nÈ stato il primo GTA in tre dimensioni.\nEra ambientato a Liberty City, la New York della serie.\n\nCi hai giocato? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- Wikipedia: https://en.wikipedia.org/wiki/Grand_Theft_Auto_III\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Jason_and_Lucia_10.jpg, Jason_and_Lucia_01_portrait.jpg, Vice_City_25.jpg, Jason_and_Lucia_13.jpg, Jason_Lucia_Rooftop_landscape.jpg, Jason_and_Lucia_18.jpg, Brian_Heder_phone.jpg, Real_Dimez_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4",
+   "tag": "notizia-2026-12-24",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notizia-2026-12-24/notizia-2026-12-24.mp4",
+   "dimensione": 14343211,
+   "preparato": "2026-12-23 16:18",
+   "data": "2026-12-24",
+   "slot": "notizia",
+   "uscita": "2026-12-24T13:00:00+01:00"
   }
  ],
  "riserva": [
@@ -2266,13 +2279,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Ambrosia_01.jpg",
-  "media_rockstar/screenshot/Vice_City_06.jpg",
-  "media_rockstar/screenshot/Vice_City_07.jpg",
-  "media_rockstar/screenshot/Vice_City_20.jpg",
-  "media_rockstar/artwork/Raul_Bautista_ultrawide.jpg",
-  "media_rockstar/screenshot/Raul_Bautista_02.jpg",
-  "media_rockstar/screenshot/Raul_Bautista_03.jpg",
   "media_rockstar/screenshot/Vice_City_14.jpg",
   "media_rockstar/screenshot/Vice_City_16.jpg",
   "media_rockstar/screenshot/Vice_City_17.jpg",
@@ -2325,19 +2331,22 @@
   "media_rockstar/screenshot/Vice_City_18.jpg",
   "media_rockstar/screenshot/Ambrosia_03.jpg",
   "media_rockstar/screenshot/Vice_City_22.jpg",
-  "media_rockstar/screenshot/Mount_Kalaga_National_Park_04.jpg"
+  "media_rockstar/screenshot/Mount_Kalaga_National_Park_04.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_10.jpg",
+  "media_rockstar/artwork/Jason_and_Lucia_01_portrait.jpg",
+  "media_rockstar/screenshot/Vice_City_25.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_13.jpg",
+  "media_rockstar/artwork/Jason_Lucia_Rooftop_landscape.jpg",
+  "media_rockstar/screenshot/Jason_and_Lucia_18.jpg",
+  "media_rockstar/artwork/Brian_Heder_phone.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
   "notizia": 1,
   "2026-12-23:notizia": 2,
-  "2026-12-24:notizia": 1
+  "2026-12-24:notizia": 2
  },
  "chicche_usate": [
-  {
-   "id": "s-florida",
-   "data": "2026-11-16"
-  },
   {
    "id": "r-trailer1",
    "data": "2026-11-16"
@@ -2733,11 +2742,15 @@
   {
    "id": "keys",
    "data": "2026-12-26"
+  },
+  {
+   "id": "s-gta3",
+   "data": "2026-12-24"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 71
+  "2026-12-01": 72
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
