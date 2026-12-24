@@ -2283,6 +2283,19 @@
    "data": "2026-12-27",
    "slot": "notte",
    "uscita": "2026-12-27T21:30:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Le tue scelte contano 🎮 GTA 6",
+   "descrizione": "Rockstar dice che la storia è pensata per essere rigiocata.\nAlcune piccole scelte possono avere conseguenze più avanti.\nE certe missioni si possono affrontare in modi diversi.\n\nLo rigiocherai? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nRaccontato con parole nostre. Fonti:\n- IGN (intervista a Rockstar): https://www.vice.com/en/article/rockstar-reveals-35-new-gta-6-features-ign/\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Boobie_Ike_01.jpg, Raul_Bautista_portrait.jpg, Real_Dimez_portrait.jpg, Real_Dimez_tablet.jpg, Lucia_Caminos_04.jpg, Boobie_Ike_tablet.jpg, Jason_Duval_07.jpg, Real_Dimez_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Jason_Duval_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4",
+   "tag": "notizia-2026-12-25",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notizia-2026-12-25/notizia-2026-12-25.mp4",
+   "dimensione": 15246336,
+   "preparato": "2026-12-24 16:18",
+   "data": "2026-12-25",
+   "slot": "notizia",
+   "uscita": "2026-12-25T13:00:00+01:00"
   }
  ],
  "riserva": [
@@ -2308,13 +2321,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Jason_Duval_11.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_10.jpg",
-  "media_rockstar/artwork/Boobie_Ike_portrait.jpg",
-  "media_rockstar/screenshot/Port_Gellhorn_02.jpg",
-  "media_rockstar/artwork/Brian_Heder_tablet.jpg",
-  "media_rockstar/screenshot/Brian_Heder_03.jpg",
-  "media_rockstar/artwork/Brian_Heder_phone.jpg",
   "media_rockstar/screenshot/Grassrivers_06.jpg",
   "media_rockstar/screenshot/Ambrosia_05.jpg",
   "media_rockstar/screenshot/Vice_City_24.jpg",
@@ -2367,19 +2373,22 @@
   "media_rockstar/screenshot/Port_Gellhorn_07.jpg",
   "media_rockstar/screenshot/Mount_Kalaga_National_Park_01.jpg",
   "media_rockstar/screenshot/Grassrivers_06.jpg",
-  "media_rockstar/screenshot/Vice_City_14.jpg"
+  "media_rockstar/screenshot/Vice_City_14.jpg",
+  "media_rockstar/screenshot/Boobie_Ike_01.jpg",
+  "media_rockstar/artwork/Raul_Bautista_portrait.jpg",
+  "media_rockstar/artwork/Real_Dimez_portrait.jpg",
+  "media_rockstar/artwork/Real_Dimez_tablet.jpg",
+  "media_rockstar/screenshot/Lucia_Caminos_04.jpg",
+  "media_rockstar/artwork/Boobie_Ike_tablet.jpg",
+  "media_rockstar/screenshot/Jason_Duval_07.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
   "notizia": 1,
   "2026-12-24:notizia": 2,
-  "2026-12-25:notizia": 1
+  "2026-12-25:notizia": 2
  },
  "chicche_usate": [
-  {
-   "id": "x-furto",
-   "data": "2026-11-17"
-  },
   {
    "id": "m-trailer",
    "data": "2026-11-19"
@@ -2775,11 +2784,15 @@
   {
    "id": "collezione",
    "data": "2026-12-27"
+  },
+  {
+   "id": "g-scelte",
+   "data": "2026-12-25"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 74
+  "2026-12-01": 75
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
