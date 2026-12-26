@@ -72,7 +72,6 @@
  },
  "problemi": [
   "2026-12-20: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
-  "2026-12-20: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-21: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-21: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-22: notizia, notizia non pubblicata: I dati sui trofei mostrano che, a oltre un mese dall'uscita,: non supera i controlli: [\"«Solo l'11% ha completato la trama principale» (e il «quasi il 90%» nel titolo, nella prima frase e nel titolo YouTube), riferito a tutti i giocatori di GTA VI: GameSpot precisa c",
@@ -82,7 +81,8 @@
   "2026-12-24: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-24: notizia, notizia non pubblicata: Manni L. Perez torna a interpretare Lucia Caminos di GTA VI : argomento escluso (morti, violenza, inchieste, scommesse…)",
   "2026-12-25: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
-  "2026-12-25: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate"
+  "2026-12-25: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
+  "2026-12-26: notizia, notizia non pubblicata: troppe poche notizie lette (9 da 2 testate): {'Multiplayer.it': 17, 'Spaziogames': 20, 'Everyeye.it': 46, 'Eurogamer.it': 'non raggiungibile (ParseError)', 'IGN Italia': 2, 'IGN': 0, 'GameSpot': 0, 'VGC': 2, 'Eurogamer': 2}"
  ],
  "prova": {
   "quando": "2026-11-18 22:10",
@@ -96,5 +96,5 @@
    }
   ]
  },
- "aggiornato": "2026-12-26 00:05"
+ "aggiornato": "2026-12-26 16:01"
 }
