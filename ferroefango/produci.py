@@ -38,7 +38,8 @@ def main(nome, voce):
     sim = [json.loads(p.read_text())["sim"] for p in sorted(Path(voce).glob("*.json"))]
     print("voce: battute", len(sim), "somiglianza media", round(sum(sim) / len(sim), 3), "minima", min(sim), "sotto 0,85:", [i for i, x in enumerate(sim) if x < .85])
     if sum(x < .72 for x in sim) > 3: raise SystemExit("la voce non è venuta bene: ci riprovo al prossimo giro")
-    video, foto = USCITA / f"ferro-e-fango-{nome}.mp4", USCITA / f"{nome}.jpg"
+    video = USCITA / f"ferro-e-fango-{nome}.mp4"
+    foto = USCITA / (video.name + ".jpg")   # Zapier: miniatura = indirizzo del video + .jpg
     s = montaggio.monta(ep, voce, video, RADICE / "lavoro" / "riprese")
     montaggio.copertina(ep, foto)
     montaggio.provino(s, ep, USCITA / f"controllo-{nome}.jpg")
