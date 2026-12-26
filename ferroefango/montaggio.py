@@ -142,11 +142,13 @@ def scaletta(ep, cartella_voce):
         climi.append((inizio_cap, cap.get("clima", "mistero")))
         if nc: t += APERTURA
         for ns, sc in enumerate(cap["scene"]):
-            for nb, testo in enumerate(sc["voce"]):
-                info = json.loads((voce / f"{i:03}.json").read_text())
-                d = sf.info(str(voce / f"{i:03}.wav")).duration
+            vive = [(n, v) for n, v in enumerate(sc["voce"], i) if not v.startswith("~")]   # "~" davanti = battuta tagliata
+            i += len(sc["voce"])
+            for nb, (iv, testo) in enumerate(vive):
+                info = json.loads((voce / f"{iv:03}.json").read_text())
+                d = sf.info(str(voce / f"{iv:03}.wav")).duration
                 da = (inizio_cap if ns == 0 else riprese[-1]["fine"]) if nb == 0 and (ns or nc) else (0.0 if not riprese else riprese[-1]["fine"])
-                fine = t + d + (PAUSA if nb < len(sc["voce"]) - 1 else PAUSA_SCENA)
+                fine = t + d + (PAUSA if nb < len(vive) - 1 else PAUSA_SCENA)
                 r = {"sc": sc, "da": da, "fine": fine, "nuova": nb == 0, "nb": nb, "cap": nc if nc and ns == 0 and nb == 0 else 0}
                 if sc["tipo"] == "foto":
                     usi[sc["foto"]] = usi.get(sc["foto"], 0) + 1
@@ -154,7 +156,7 @@ def scaletta(ep, cartella_voce):
                     r["verso"] = 1 if len(riprese) % 2 == 0 else -1
                 if sc["tipo"] != "foto" and nb: riprese[-1]["fine"] = fine      # mappe e cartelli restano in scena
                 else: riprese.append(r)
-                audio.append((t, i))
+                audio.append((t, iv))
                 parti, p = pezzi_sottotitolo(testo), info["parole"]
                 lett, fatte = sum(map(len, parti)), 0
                 peso = [len(re.sub(r"\W", "", x[0])) + .5 for x in p] or [1]
@@ -164,7 +166,7 @@ def scaletta(ep, cartella_voce):
                     k = min(len(p) - 1, int(np.searchsorted(acc, fatte / lett + 1e-6, "right") - 1)) if p else 0
                     tempi.append(max(0, p[k][1]) if p and fatte else 0.0); fatte += len(q)
                 for q, a, b in zip(parti, tempi, tempi[1:] + [d + .18]): sotto.append((int((t + a) * FPS), int((t + b) * FPS), q))
-                t = fine; i += 1
+                t = fine
     riprese.append({"sc": {"tipo": "sigla"}, "da": t, "fine": t + CODA, "nuova": True, "nb": 0, "cap": 0})
     riprese = _spezza(riprese, sotto)
     for r in riprese: r["f0"], r["n"] = int(round(r["da"] * FPS)), int(round(r["fine"] * FPS)) - int(round(r["da"] * FPS))

@@ -418,7 +418,7 @@
       0.45
      ],
      "voce": [
-      "Baracca nasce a Lugo, in Romagna, nel 1888. Il padre possiede terre, la madre è una contessa.",
+      "~Baracca nasce a Lugo, in Romagna, nel 1888. Il padre possiede terre, la madre è una contessa.",
       "A 19 anni entra all'Accademia militare di Modena, e sceglie la cavalleria."
      ]
     },
@@ -444,7 +444,7 @@
      ],
      "voce": [
       "Poi, nel 1912, assiste a un'esercitazione aerea a Centocelle. E chiede di cambiare mestiere.",
-      "Lo mandano in Francia. In meno di tre mesi ha il brevetto di pilota."
+      "~Lo mandano in Francia. In meno di tre mesi ha il brevetto di pilota."
      ]
     },
     {
@@ -464,7 +464,7 @@
      "grande": "10 mesi",
      "piccolo": "senza una vittoria",
      "voce": [
-      "L'Italia entra in guerra nel maggio del 1915. E per dieci mesi i suoi piloti non riescono ad abbattere nessuno: gli aerei sono lenti, le mitragliatrici si inceppano."
+      "~L'Italia entra in guerra nel maggio del 1915. E per dieci mesi i suoi piloti non riescono ad abbattere nessuno: gli aerei sono lenti, le mitragliatrici si inceppano."
      ]
     },
     {
@@ -508,7 +508,7 @@
       0.55
      ],
      "voce": [
-      "In meno di otto mesi arriva a cinque vittorie, e diventa un asso.",
+      "~In meno di otto mesi arriva a cinque vittorie, e diventa un asso.",
       "Nel maggio del 1917 nasce la 91ª squadriglia, la squadriglia degli assi. I piloti migliori d'Italia, tutti insieme."
      ]
     },
@@ -544,8 +544,8 @@
       "dettaglio"
      ],
      "voce": [
-      "Il primo maggio Baracca incrocia un austriaco che non molla. Si chiama Frank Linke-Crawford.",
-      "Cominciano a 4.000 metri, e scendono girandosi intorno fin quasi a terra."
+      "~Il primo maggio Baracca incrocia un austriaco che non molla. Si chiama Frank Linke-Crawford.",
+      "~Cominciano a 4.000 metri, e scendono girandosi intorno fin quasi a terra."
      ]
     },
     {
@@ -553,7 +553,7 @@
      "grande": "68 buchi",
      "piccolo": "ma vola ancora",
      "voce": [
-      "Baracca torna convinto di averlo abbattuto. Invece Linke-Crawford rientra alla base, con 68 buchi nell'aereo."
+      "~Baracca torna convinto di averlo abbattuto. Invece Linke-Crawford rientra alla base, con 68 buchi nell'aereo."
      ]
     },
     {
@@ -581,7 +581,7 @@
       0.55
      ],
      "voce": [
-      "C'è chi racconta un'altra storia: il cavallo verrebbe da Stoccarda, copiato da un aereo tedesco abbattuto. Ma nel museo di Baracca non c'è nessun documento che lo provi."
+      "~C'è chi racconta un'altra storia: il cavallo verrebbe da Stoccarda, copiato da un aereo tedesco abbattuto. Ma nel museo di Baracca non c'è nessun documento che lo provi."
      ]
     },
     {
