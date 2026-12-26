@@ -57,6 +57,7 @@ jobs:
         run: |
           set -e
           test -n "$CHIUSURA"
+          mkdir -p ferroefango/voce
           umask 077
           openssl genpkey -algorithm RSA -pkeyopt rsa_keygen_bits:3072 -out "$RUNNER_TEMP/privata.pem"
           openssl pkey -in "$RUNNER_TEMP/privata.pem" -pubout -out ferroefango/voce/pubblica.pem
