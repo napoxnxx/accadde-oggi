@@ -1,0 +1,692 @@
+{
+ "titolo": "Su Vienna senza bombe: D'Annunzio in volo, seduto sopra il serbatoio",
+ "descrizione": "9 agosto 1918: gli aerei italiani arrivano su Vienna e dal cielo scende carta. A bordo c'è Gabriele D'Annunzio, che non sa pilotare. Una storia di uomini, motori e volantini.",
+ "tag": [
+  "D'Annunzio",
+  "volo su Vienna",
+  "Prima guerra mondiale",
+  "Ansaldo SVA",
+  "Natale Palli"
+ ],
+ "pronunce": {
+  "Reichenfels": "ràichenfels",
+  "Kapfenberg": "kàpfenberg",
+  "Neuberg": "nòiberg",
+  "Wiener Neustadt": "vìner nòistat",
+  "Graben": "gràben",
+  "Frankfurter Zeitung": "frànkfurter zàitung",
+  "Mont Pourri": "mon purrì"
+ },
+ "copertina": {
+  "foto": "F3",
+  "testo": [
+   "Su Vienna",
+   "senza bombe"
+  ],
+  "lato": "sinistra"
+ },
+ "capitoli": [
+  {
+   "titolo": "Sopra Vienna",
+   "clima": "tensione",
+   "scene": [
+    {
+     "tipo": "foto",
+     "foto": "F9",
+     "etichetta": "Volantini sul centro di Vienna, 9 agosto 1918",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Vienna, 9 agosto 1918. Sopra la capitale di un impero in guerra compaiono aerei italiani. E dal cielo scende carta.",
+      "Niente bombe. Volantini, a migliaia. Su uno di quegli aerei siede un poeta che non ha il brevetto di pilota."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F3",
+     "etichetta": "D'Annunzio, davanti, e il capitano Natale Palli",
+     "fuoco": [
+      0.5,
+      0.45
+     ],
+     "voce": [
+      "Si chiama Gabriele D'Annunzio. Per portarlo fin lassù hanno dovuto dare a un serbatoio di carburante la forma di un sedile.",
+      "Come ci è arrivato, un poeta, fin sopra Vienna? E soprattutto, come si torna indietro da lì?"
+     ]
+    },
+    {
+     "tipo": "cartello",
+     "grande": "9:20",
+     "piccolo": "la squadriglia su Vienna",
+     "voce": [
+      "Sono le nove e venti del mattino. Gli aerei arrivano in formazione compatta, dopo ore sopra il territorio nemico."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F24",
+     "etichetta": "Il Graben di Vienna in un dipinto del 1918",
+     "fuoco": [
+      0.5,
+      0.6
+     ],
+     "voce": [
+      "Sotto, nelle strade e nelle piazze, si raduna una grande folla. La gente ha paura.",
+      "Un aereo nemico sopra la testa, di solito, vuol dire una cosa sola. Si teme un bombardamento."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F4",
+     "etichetta": "Lancio di volantini su Vienna, foto di Antonio Locatelli",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Il cielo è limpido. I piloti ne approfittano e scendono sotto gli ottocento metri.",
+      "Da quella quota la città è vicina. E i fogli cominciano a cadere sui tetti e sulle vie."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F21",
+     "etichetta": "Una strada di Vienna, Sievering, dipinto del 1918",
+     "fuoco": [
+      0.5,
+      0.6
+     ],
+     "voce": [
+      "Sono manifestini con i tre colori italiani. Portano un messaggio a una città che non si aspetta di riceverlo così."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F2",
+     "etichetta": "D'Annunzio e Palli sullo SVA, 9 agosto 1918",
+     "fuoco": [
+      0.5,
+      0.45
+     ],
+     "voce": [
+      "Con quel volo c'è D'Annunzio. Ai comandi del suo aereo c'è il capitano Natale Palli. Il poeta partecipa come osservatore.",
+      "Per capire come ci sono arrivati, bisogna tornare indietro. A un'idea che per molto tempo resta sulla carta."
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Il sedile impossibile",
+   "clima": "speranza",
+   "scene": [
+    {
+     "tipo": "foto",
+     "foto": "F43",
+     "etichetta": "Aviatori italiani, ottobre 1917",
+     "fuoco": [
+      0.5,
+      0.45
+     ],
+     "voce": [
+      "Il volo su Vienna non nasce in un giorno. Il Comando supremo italiano lo studia da tempo.",
+      "A suggerirlo è Ugo Ojetti, giornalista e scrittore. In guerra dirige la sezione propaganda del Comando."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F8",
+     "etichetta": "D'Annunzio e il capitano Palli",
+     "fuoco": [
+      0.5,
+      0.4
+     ],
+     "voce": [
+      "Anche D'Annunzio, in passato, ha proposto un'impresa simile. Le sue idee però non sono state approvate.",
+      "Quando viene a sapere del progetto, vuole esserci. Non può pilotare, quindi chiede di salire come osservatore."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F0",
+     "etichetta": "Uno SVA5 che partecipò al volo, foto moderna",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "La macchina scelta è l'Ansaldo SVA. La squadriglia è l'87ª, detta «La Serenissima», con base a San Pelagio, vicino a Padova.",
+      "Un problema è il carburante. Vienna è lontana, e bisogna anche tornare."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F5",
+     "etichetta": "L'aereo del volo di D'Annunzio, foto del 2010",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Per il poeta serve un biposto. Ma lo SVA a due posti da addestramento va perduto, e la sua partecipazione è in forse."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F7",
+     "etichetta": "La «seggiola incendiaria»",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "La soluzione la trova Giuseppe Brezzi. Modifica il serbatoio del carburante e gli dà la forma di un sedile.",
+      "Il nome che gli resta dice tutto: la «seggiola incendiaria». Il poeta volerà seduto lì sopra."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F2",
+     "etichetta": "Natale Palli, il pilota, con D'Annunzio",
+     "fuoco": [
+      0.6,
+      0.45
+     ],
+     "voce": [
+      "Ai comandi va Natale Palli, nato a Casale Monferrato nel 1895. Ha studiato ingegneria al Politecnico di Milano.",
+      "Vola in guerra dal 1915. Pochi mesi prima di Vienna ha compiuto una ricognizione su Innsbruck."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F43",
+     "etichetta": "Aviatori italiani in una foto del 1917",
+     "fuoco": [
+      0.5,
+      0.55
+     ],
+     "voce": [
+      "Il 2 agosto si parte. Sono tredici aerei. Sulle Alpi e in Pianura Padana trovano la nebbia e devono rinunciare.",
+      "Sette riescono a rientrare alla base. Gli altri atterrano in campi diversi, e tre risultano inutilizzabili."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F0",
+     "etichetta": "Uno SVA5 della spedizione su Vienna",
+     "fuoco": [
+      0.35,
+      0.5
+     ],
+     "voce": [
+      "L'8 agosto si riprova. Stavolta è il vento contrario a mandare tutto a monte. Siamo a due tentativi falliti."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F8",
+     "etichetta": "Poco prima del decollo, 9 agosto 1918",
+     "fuoco": [
+      0.5,
+      0.45
+     ],
+     "voce": [
+      "Il progetto rischia di essere rimandato chissà a quando. C'è anche un'altra difficoltà: la sorpresa è in parte compromessa.",
+      "In un tentativo il tenente Censi ha dovuto alleggerire l'aereo, gettando molti volantini sul territorio austriaco.",
+      "D'Annunzio insiste e la spunta. Si va il giorno dopo."
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Due volantini",
+   "clima": "mistero",
+   "scene": [
+    {
+     "tipo": "foto",
+     "foto": "F6",
+     "etichetta": "Testo italiano di un volantino del volo",
+     "fuoco": [
+      0.5,
+      0.4
+     ],
+     "voce": [
+      "E qui c'è la sorpresa. Molti ricordano il volantino di D'Annunzio su Vienna. Ma quello principale non è il suo.",
+      "Il testo del poeta è solo in italiano. A Vienna, molti di quelli che lo raccolgono parlano un'altra lingua."
+     ]
+    },
+    {
+     "tipo": "cartello",
+     "grande": "50.000",
+     "piccolo": "copie del testo di D'Annunzio",
+     "voce": [
+      "Il suo messaggio parla di un mattino d'agosto, di un destino che cambia e dell'ala italiana con tre colori.",
+      "Viene giudicato troppo solenne e difficile da rendere in tedesco. Ne stampano cinquantamila copie."
+     ]
+    },
+    {
+     "tipo": "cartello",
+     "grande": "350.000",
+     "piccolo": "copie del testo di Ojetti",
+     "voce": [
+      "L'altro volantino lo scrive Ugo Ojetti. È tradotto in tedesco, perché i viennesi possano capirlo. Ne lanciano trecentocinquantamila."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F23",
+     "etichetta": "Manifesto di una mostra a Vienna, 1918",
+     "fuoco": [
+      0.5,
+      0.4
+     ],
+     "voce": [
+      "Di D'Annunzio qualcuno diceva che scrivesse senza agire. Ferdinando Martini rovescia la battuta: ora agisce, ma non scrive.",
+      "Una frecciata, nata attorno a quel testo che non si riesce a rendere in tedesco."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F3",
+     "etichetta": "D'Annunzio e Palli pronti a partire",
+     "fuoco": [
+      0.45,
+      0.45
+     ],
+     "voce": [
+      "Alle cinque e mezza del 9 agosto, da San Pelagio, partono undici aerei. Dieci sono monoposto.",
+      "L'undicesimo è lo SVA modificato, con Palli ai comandi e D'Annunzio a bordo."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F0",
+     "etichetta": "Uno SVA5 che prese parte all'impresa",
+     "fuoco": [
+      0.65,
+      0.5
+     ],
+     "voce": [
+      "Passano pochi minuti e il capitano Masprone ha un'avaria. Tenta un atterraggio di fortuna, l'aereo si danneggia e lui si rompe la mandibola.",
+      "Anche Contratti e Ferrarin tornano indietro. I loro motori non funzionano come dovrebbero."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F5",
+     "etichetta": "Lo SVA di D'Annunzio, foto del 2010",
+     "fuoco": [
+      0.4,
+      0.5
+     ],
+     "voce": [
+      "Più avanti si ferma il motore del tenente Sarti. Atterra a Wiener Neustadt, dà fuoco all'aereo e viene fatto prigioniero."
+     ]
+    },
+    {
+     "tipo": "cartello",
+     "grande": "7 su 11",
+     "piccolo": "gli aerei che proseguono",
+     "voce": [
+      "Restano in sette. Palli, Censi, Finzi, Granzarolo, Locatelli, Massoni e Allegri, detto «Fra' Ginepro» per la folta barba."
+     ]
+    },
+    {
+     "tipo": "mappa",
+     "etichetta": "Verso Vienna, 9 agosto 1918",
+     "vista": [
+      46.8,
+      14.0,
+      750
+     ],
+     "arrivo": [
+      47.2,
+      14.6,
+      500
+     ],
+     "punti": [
+      {
+       "nome": "San Pelagio",
+       "lat": 45.29,
+       "lon": 11.82,
+       "lato": "sotto",
+       "evento": false,
+       "t": 0.3
+      },
+      {
+       "nome": "Reichenfels",
+       "lat": 47.01,
+       "lon": 14.75,
+       "lato": "sinistra",
+       "evento": false,
+       "t": 1.5
+      },
+      {
+       "nome": "Kapfenberg",
+       "lat": 47.44,
+       "lon": 15.29,
+       "lato": "sinistra",
+       "evento": false,
+       "t": 2
+      },
+      {
+       "nome": "Neuberg",
+       "lat": 47.66,
+       "lon": 15.58,
+       "lato": "sinistra",
+       "evento": false,
+       "t": 2.5
+      },
+      {
+       "nome": "Vienna",
+       "lat": 48.21,
+       "lon": 16.37,
+       "lato": "sopra",
+       "evento": true,
+       "t": 3.2
+      }
+     ],
+     "linee": [
+      {
+       "punti": [
+        [
+         45.29,
+         11.82
+        ],
+        [
+         46.65,
+         13.5
+        ],
+        [
+         47.01,
+         14.75
+        ],
+        [
+         47.44,
+         15.29
+        ],
+        [
+         47.66,
+         15.58
+        ],
+        [
+         48.21,
+         16.37
+        ]
+       ],
+       "curva": 0.1,
+       "t": 0.5,
+       "durata": 3,
+       "testa": true
+      }
+     ],
+     "voce": [
+      "La formazione è a cuneo. Passa la valle della Drava, i monti della Carinzia, poi Reichenfels, Kapfenberg e Neuberg.",
+      "Due caccia austriaci la avvistano e atterrano in fretta per dare l'allarme. Non vengono creduti."
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "La via di casa",
+   "clima": "epica",
+   "scene": [
+    {
+     "tipo": "foto",
+     "foto": "F4",
+     "etichetta": "Volantini su Vienna, foto di Antonio Locatelli",
+     "fuoco": [
+      0.45,
+      0.55
+     ],
+     "voce": [
+      "Superati i temporali lungo la rotta, i sette sono sopra la capitale. I fogli scendono, gli aerei restano in formazione.",
+      "La missione è compiuta a metà. Adesso bisogna riportare a casa uomini e macchine."
+     ]
+    },
+    {
+     "tipo": "mappa",
+     "etichetta": "Il ritorno, 9 agosto 1918",
+     "vista": [
+      46.8,
+      14.3,
+      750
+     ],
+     "arrivo": [
+      46.2,
+      13.6,
+      550
+     ],
+     "punti": [
+      {
+       "nome": "Vienna",
+       "lat": 48.21,
+       "lon": 16.37,
+       "lato": "sinistra",
+       "evento": false,
+       "t": 0.3
+      },
+      {
+       "nome": "Lubiana",
+       "lat": 46.05,
+       "lon": 14.51,
+       "lato": "destra",
+       "evento": false,
+       "t": 1.3
+      },
+      {
+       "nome": "Trieste",
+       "lat": 45.65,
+       "lon": 13.78,
+       "lato": "sotto",
+       "evento": false,
+       "t": 1.9
+      },
+      {
+       "nome": "Venezia",
+       "lat": 45.44,
+       "lon": 12.33,
+       "lato": "sotto",
+       "evento": true,
+       "t": 2.6
+      },
+      {
+       "nome": "San Pelagio",
+       "lat": 45.29,
+       "lon": 11.82,
+       "lato": "sopra",
+       "evento": false,
+       "t": 3.2
+      }
+     ],
+     "linee": [
+      {
+       "punti": [
+        [
+         48.21,
+         16.37
+        ],
+        [
+         46.05,
+         14.51
+        ],
+        [
+         45.65,
+         13.78
+        ],
+        [
+         45.44,
+         12.33
+        ],
+        [
+         45.29,
+         11.82
+        ]
+       ],
+       "curva": 0.1,
+       "t": 0.5,
+       "durata": 3,
+       "testa": true
+      }
+     ],
+     "voce": [
+      "Per evitare caccia e contraerea, scelgono una strada diversa. Valicano le Alpi e passano su Lubiana, Trieste e Venezia.",
+      "Su Venezia D'Annunzio lascia cadere un messaggio per l'ammiraglio e il sindaco: l'impresa è riuscita."
+     ]
+    },
+    {
+     "tipo": "cartello",
+     "grande": "7 ore",
+     "piccolo": "e dieci minuti di volo",
+     "voce": [
+      "Alle dodici e quaranta atterrano a San Pelagio. Hanno percorso circa mille chilometri, e secondo un'altra fonte anche di più."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F9",
+     "etichetta": "I volantini sopra il centro di Vienna",
+     "fuoco": [
+      0.4,
+      0.5
+     ],
+     "voce": [
+      "Sul piano militare quel volo non fa danni. Ma se ne parla in Italia, all'estero e dentro l'impero austriaco.",
+      "La stampa austriaca lo accoglie con favore e lo chiama «incursione inerme»."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F20",
+     "etichetta": "Una strada di Vienna, Sievering, dipinto del 1918",
+     "fuoco": [
+      0.5,
+      0.6
+     ],
+     "voce": [
+      "In Germania il Frankfurter Zeitung se la prende con le autorità austriache. Nessuno ha avvisato la popolazione, nessuno ha dato l'allarme.",
+      "E aggiunge il punto più scomodo: al posto dei proclami potevano esserci bombe."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F6",
+     "etichetta": "Un volantino del volo, testo italiano",
+     "fuoco": [
+      0.5,
+      0.65
+     ],
+     "voce": [
+      "Restano quei fogli. Il poeta ci ha messo la voce e il nome. Ojetti, le parole che i viennesi potevano leggere."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F8",
+     "etichetta": "Palli e D'Annunzio il giorno del volo",
+     "fuoco": [
+      0.55,
+      0.4
+     ],
+     "voce": [
+      "Per Palli arriva la croce di Cavaliere dell'Ordine militare di Savoia. Con D'Annunzio passerà anche un periodo sul fronte francese.",
+      "Nel marzo 1919 tenta con Ferrarin il raid Padova, Parigi, Roma. Un guasto lo costringe a scendere sul Mont Pourri, dove muore assiderato."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F10",
+     "etichetta": "Lo stadio Natale Palli a Casale Monferrato",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Ha ventitré anni. A Casale Monferrato lo salutano una folla immensa, D'Annunzio e i piloti della Serenissima."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F9",
+     "etichetta": "Vienna, 9 agosto 1918",
+     "fuoco": [
+      0.6,
+      0.5
+     ],
+     "voce": [
+      "Torniamo a quella mattina. Una folla guarda in su e aspetta le bombe. Arrivano fogli di carta.",
+      "Li portano sette aerei, i loro piloti e un poeta seduto sopra un serbatoio.",
+      "Se le storie di uomini e macchine vi piacciono, iscrivetevi a Ferro e Fango."
+     ]
+    }
+   ]
+  }
+ ],
+ "id": "vienna",
+ "fonti": [
+  [
+   "Wikipedia, Volo su Vienna",
+   "https://it.wikipedia.org/wiki/Volo_su_Vienna"
+  ],
+  [
+   "Wikipedia, Flight over Vienna (en)",
+   "https://en.wikipedia.org/wiki/Flight_over_Vienna"
+  ],
+  [
+   "Wikipedia, Natale Palli",
+   "https://it.wikipedia.org/wiki/Natale_Palli"
+  ]
+ ],
+ "foto": {
+  "F7": {
+   "titolo": "La \"Seggiola incendiaria\" di Gabriele D'Annunzio.jpg",
+   "moderna": true
+  },
+  "F20": {
+   "titolo": "Straßenszene in Sievering II, Wien · 1918..jpg"
+  },
+  "F43": {
+   "titolo": "Eja! Eja! Alala!.JPG"
+  },
+  "F10": {
+   "titolo": "Stadio Natale Palli.JPG",
+   "moderna": true
+  },
+  "F2": {
+   "titolo": "Gabriele D'Annunzio az első ülésen.jpg"
+  },
+  "F24": {
+   "titolo": "Adolf Blamauer Am Graben in Wien 1918.jpg"
+  },
+  "F3": {
+   "titolo": "Gabriele D'Annunzio in an Ansaldo SVA-9 2-seater.jpg"
+  },
+  "F9": {
+   "titolo": "Flugblätter Gabriele d'Annunzio über Wien Stadtzentrum 1918.jpg"
+  },
+  "F8": {
+   "titolo": "D'Annunzio e Palli (9-8-1918).jpg"
+  },
+  "F5": {
+   "titolo": "Vittoriale biplano-Ansaldo-SVA.jpg",
+   "moderna": true
+  },
+  "F6": {
+   "titolo": "Volantinodann.jpg"
+  },
+  "F0": {
+   "titolo": "Ansaldo SVA5 11721 (6401327535).jpg",
+   "moderna": true
+  },
+  "F21": {
+   "titolo": "Straßenszene in Sievering I, Wien, 1918.jpg"
+  },
+  "F23": {
+   "titolo": "Ersatzmittel-Ausstellung. Wien 1918. affiche, Alfred Offner.jpg"
+  },
+  "F4": {
+   "titolo": "Manifesti su Vienna.jpg"
+  }
+ }
+}
