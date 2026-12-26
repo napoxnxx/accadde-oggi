@@ -72,13 +72,13 @@ def _scheda(p):
             "url": i.get("url", ""), "anteprima": i.get("thumburl", ""), "pagina": i.get("descriptionurl", "")}
 
 
-def _query(parametri, larghezza):
+def _query(parametri, larghezza, giri=12):
     """Una domanda a Commons. Quando è occupato risponde 200 con dentro "error": si aspetta e si riprova."""
     richiesta = {"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "extmetadata|size|url|mime",
                  "iiextmetadatafilter": "LicenseShortName|Artist|DateTimeOriginal|ImageDescription",
                  "iiurlwidth": larghezza, **parametri}
     pagine, seguito = {}, {}
-    for giro in range(12):
+    for giro in range(giri):
         j = _chiedi("https://commons.wikimedia.org/w/api.php", {**richiesta, **seguito}).json()
         if "error" in j:
             print("commons occupato:", j["error"].get("code"), flush=True)
@@ -100,7 +100,7 @@ def usabile(f, minimo=700):
 
 def cerca(parole, quante=30):
     return [f for f in _query({"generator": "search", "gsrnamespace": 6, "gsrlimit": quante,
-                               "gsrsearch": f"{parole} filetype:bitmap"}, 640) if usabile(f)]
+                               "gsrsearch": f"{parole} filetype:bitmap"}, 640, 6) if usabile(f)]
 
 
 def categoria(nome, quante=60):
