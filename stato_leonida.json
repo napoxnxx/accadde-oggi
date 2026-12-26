@@ -20,6 +20,12 @@
   },
   {
    "data": "2026-12-27",
+   "ora": "13:00",
+   "formato": "chicca",
+   "titolo": "Chi sono i Real Dimez? 🕶️ GTA 6"
+  },
+  {
+   "data": "2026-12-27",
    "ora": "21:30",
    "formato": "chicca",
    "titolo": "The Vice City Collection 👀 GTA 6"
@@ -56,7 +62,7 @@
   }
  ],
  "riserva": 2,
- "caricamenti_del_mese": "80 su 96",
+ "caricamenti_del_mese": "81 su 96",
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
   "29/11 05:01 non era uscito, riproposto per le 07:00: Non serve per forza uccidere 🎮 GTA 6",
@@ -71,7 +77,6 @@
   "clip": 8
  },
  "problemi": [
-  "2026-12-20: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-21: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-21: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-22: notizia, notizia non pubblicata: I dati sui trofei mostrano che, a oltre un mese dall'uscita,: non supera i controlli: [\"«Solo l'11% ha completato la trama principale» (e il «quasi il 90%» nel titolo, nella prima frase e nel titolo YouTube), riferito a tutti i giocatori di GTA VI: GameSpot precisa c",
@@ -82,6 +87,7 @@
   "2026-12-24: notizia, notizia non pubblicata: Manni L. Perez torna a interpretare Lucia Caminos di GTA VI : argomento escluso (morti, violenza, inchieste, scommesse…)",
   "2026-12-25: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
   "2026-12-25: notizia, notizia non pubblicata: nessuna notizia confermata da almeno 3 testate",
+  "2026-12-26: notizia, notizia non pubblicata: troppe poche notizie lette (9 da 2 testate): {'Multiplayer.it': 17, 'Spaziogames': 20, 'Everyeye.it': 46, 'Eurogamer.it': 'non raggiungibile (ParseError)', 'IGN Italia': 2, 'IGN': 0, 'GameSpot': 0, 'VGC': 2, 'Eurogamer': 2}",
   "2026-12-26: notizia, notizia non pubblicata: troppe poche notizie lette (9 da 2 testate): {'Multiplayer.it': 17, 'Spaziogames': 20, 'Everyeye.it': 46, 'Eurogamer.it': 'non raggiungibile (ParseError)', 'IGN Italia': 2, 'IGN': 0, 'GameSpot': 0, 'VGC': 2, 'Eurogamer': 2}"
  ],
  "prova": {
@@ -96,5 +102,5 @@
    }
   ]
  },
- "aggiornato": "2026-12-26 16:01"
+ "aggiornato": "2026-12-26 16:17"
 }

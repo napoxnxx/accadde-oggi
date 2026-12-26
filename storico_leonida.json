@@ -2367,6 +2367,19 @@
    "data": "2026-12-29",
    "slot": "notte",
    "uscita": "2026-12-29T21:30:00+01:00"
+  },
+  {
+   "formato": "chicca",
+   "titolo": "Chi sono i Real Dimez? 🕶️ GTA 6",
+   "descrizione": "Sono un duo nato tra i banchi del liceo.\nHanno conquistato il pubblico con i social e la musica.\nDopo un successo con DWNPLY hanno firmato con la Only Raw Records.\n\nTi piace la loro musica? Scrivilo nei commenti 👇\n\nOgni giorno notizie e immagini ufficiali di GTA 6: iscriviti per non perderti niente.\n\nInformazioni ufficiali di Rockstar Games (rockstargames.com/VI), raccontate con parole nostre.\n\nImmagini e clip ufficiali: Rockstar Games (rockstargames.com/VI/media). Musica originale. Canale di fan non affiliato a Rockstar Games né a Take-Two.\n\n#gta6 #gtavi #gta #rockstargames #shorts",
+   "dettagli": "Immagini: Real_Dimez_tablet.jpg, Real_Dimez_04.jpg, Real_Dimez_01.jpg, Port_Gellhorn_02.jpg, Mount_Kalaga_National_Park_02.jpg, Port_Gellhorn_03.jpg, Vice_City_07.jpg, Jason_Duval_Video_Clip.mp4, Cal_Hampton_Video_Clip.mp4, Raul_Bautista_Video_Clip.mp4, Brian_Heder_Video_Clip.mp4, Boobie_Ike_Video_Clip.mp4, Real_Dimez_Video_Clip.mp4, Lucia_Caminos_Video_Clip.mp4",
+   "tag": "notizia-2026-12-27",
+   "url": "https://github.com/napoxnxx/accadde-oggi/releases/download/notizia-2026-12-27/notizia-2026-12-27.mp4",
+   "dimensione": 14058838,
+   "preparato": "2026-12-26 16:17",
+   "data": "2026-12-27",
+   "slot": "notizia",
+   "uscita": "2026-12-27T13:00:00+01:00"
   }
  ],
  "riserva": [
@@ -2392,13 +2405,6 @@
   }
  ],
  "media_usati": [
-  "media_rockstar/screenshot/Jason_and_Lucia_13.jpg",
-  "media_rockstar/artwork/Jason_Lucia_Rooftop_landscape.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_18.jpg",
-  "media_rockstar/artwork/Brian_Heder_phone.jpg",
-  "media_rockstar/screenshot/Ambrosia_01.jpg",
-  "media_rockstar/screenshot/Port_Gellhorn_05.jpg",
-  "media_rockstar/screenshot/Port_Gellhorn_06.jpg",
   "media_rockstar/screenshot/Vice_City_10.jpg",
   "media_rockstar/screenshot/Vice_City_02.jpg",
   "media_rockstar/screenshot/Port_Gellhorn_02.jpg",
@@ -2451,19 +2457,22 @@
   "media_rockstar/screenshot/Brian_Heder_01.jpg",
   "media_rockstar/screenshot/Jason_Duval_18.jpg",
   "media_rockstar/screenshot/Ambrosia_03.jpg",
-  "media_rockstar/screenshot/Jason_and_Lucia_13.jpg"
+  "media_rockstar/screenshot/Jason_and_Lucia_13.jpg",
+  "media_rockstar/artwork/Real_Dimez_tablet.jpg",
+  "media_rockstar/screenshot/Real_Dimez_04.jpg",
+  "media_rockstar/screenshot/Real_Dimez_01.jpg",
+  "media_rockstar/screenshot/Port_Gellhorn_02.jpg",
+  "media_rockstar/screenshot/Mount_Kalaga_National_Park_02.jpg",
+  "media_rockstar/screenshot/Port_Gellhorn_03.jpg",
+  "media_rockstar/screenshot/Vice_City_07.jpg"
  ],
  "tentativi_notizia": {
   "data": "2026-11-15",
   "notizia": 1,
   "2026-12-26:notizia": 2,
-  "2026-12-27:notizia": 1
+  "2026-12-27:notizia": 2
  },
  "chicche_usate": [
-  {
-   "id": "rinvii",
-   "data": "2026-11-21"
-  },
   {
    "id": "g-fisico",
    "data": "2026-11-21"
@@ -2859,11 +2868,15 @@
   {
    "id": "s-londra",
    "data": "2026-12-29"
+  },
+  {
+   "id": "real-dimez",
+   "data": "2026-12-27"
   }
  ],
  "caricamenti": {
   "2026-11-01": 98,
-  "2026-12-01": 80
+  "2026-12-01": 81
  },
  "avvisi": [
   "28/11 20:15 non era uscito, riproposto per le 22:00: Chi è Boobie Ike? 🕶️ GTA 6",
