@@ -73,12 +73,24 @@ def _scheda(p):
 
 
 def _query(parametri, larghezza):
-    j = _chiedi("https://commons.wikimedia.org/w/api.php",
-                {"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "extmetadata|size|url|mime",
+    """Una domanda a Commons. Quando è occupato risponde 200 con dentro "error": si aspetta e si riprova."""
+    richiesta = {"action": "query", "format": "json", "prop": "imageinfo", "iiprop": "extmetadata|size|url|mime",
                  "iiextmetadatafilter": "LicenseShortName|Artist|DateTimeOriginal|ImageDescription",
-                 "iiurlwidth": larghezza, **parametri}).json()
-    pagine = list((j.get("query") or {}).get("pages", {}).values())
-    return [_scheda(p) for p in sorted(pagine, key=lambda p: p.get("index", 0)) if p.get("imageinfo")]
+                 "iiurlwidth": larghezza, **parametri}
+    pagine, seguito = {}, {}
+    for giro in range(12):
+        j = _chiedi("https://commons.wikimedia.org/w/api.php", {**richiesta, **seguito}).json()
+        if "error" in j:
+            print("commons occupato:", j["error"].get("code"), flush=True)
+            time.sleep(min(60, 6 * 2 ** min(giro, 4)))
+            continue
+        for k, p in ((j.get("query") or {}).get("pages") or {}).items():
+            pagine.setdefault(k, {}).update(p)
+        seguito = j.get("continue") or {}
+        # si prosegue solo per completare le schede delle foto già trovate
+        if not seguito or all(p.get("imageinfo") for p in pagine.values()):
+            break
+    return [_scheda(p) for p in sorted(pagine.values(), key=lambda p: p.get("index", 0)) if p.get("imageinfo")]
 
 
 def usabile(f, minimo=700):
@@ -94,6 +106,41 @@ def cerca(parole, quante=30):
 def categoria(nome, quante=60):
     return [f for f in _query({"generator": "categorymembers", "gcmtitle": f"Category:{nome}", "gcmtype": "file",
                                "gcmlimit": quante}, 640) if usabile(f)]
+
+
+def dalle_voci(voci, massimo=70):
+    """Le foto usate nelle voci di Wikipedia e quelle della categoria di Commons collegata (con le sottocategorie)."""
+    titoli, categorie, foto = [], [], []
+    for lingua, voce in voci:
+        try:
+            j = _chiedi(f"https://{lingua}.wikipedia.org/w/api.php",
+                        {"action": "query", "format": "json", "prop": "images|pageprops", "ppprop": "wikibase_item",
+                         "imlimit": "max", "redirects": 1, "titles": voce}).json()
+            p = next(iter(j["query"]["pages"].values()))
+            titoli += [i["title"].split(":", 1)[1] for i in p.get("images", [])]
+            q = (p.get("pageprops") or {}).get("wikibase_item")
+            if q:
+                e = _chiedi("https://www.wikidata.org/w/api.php",
+                            {"action": "wbgetclaims", "format": "json", "entity": q, "property": "P373"}).json()
+                categorie += [c["mainsnak"]["datavalue"]["value"] for c in (e.get("claims") or {}).get("P373", [])]
+        except Exception as errore:  # noqa: BLE001
+            print("voce saltata:", voce, repr(errore)[:120])
+    titoli = [t for t in dict.fromkeys(titoli) if t.lower().rsplit(".", 1)[-1] in ("jpg", "jpeg", "png", "tif", "tiff", "webp")]
+    if titoli:
+        foto += [f for f in schede(titoli, 640).values() if usabile(f)]
+    for nome in dict.fromkeys(categorie):
+        try:
+            foto += categoria(nome)
+            j = _chiedi("https://commons.wikimedia.org/w/api.php",
+                        {"action": "query", "format": "json", "list": "categorymembers", "cmtitle": f"Category:{nome}",
+                         "cmtype": "subcat", "cmlimit": 6}).json()
+            for sotto in (j.get("query") or {}).get("categorymembers", []):
+                foto += categoria(sotto["title"].split(":", 1)[1], 15)
+        except Exception as errore:  # noqa: BLE001
+            print("categoria saltata:", nome, repr(errore)[:120])
+    foto = list({f["titolo"]: f for f in foto}.values())
+    print(f"dalle voci: {len(foto)} foto ({len(titoli)} nelle voci, categorie {list(dict.fromkeys(categorie))})", flush=True)
+    return foto[:massimo]
 
 
 def schede(titoli, larghezza=2560):

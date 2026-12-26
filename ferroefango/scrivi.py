@@ -46,7 +46,8 @@ def main(nome):
             fatti += f"\n### {pagina} ({lingua})\n{t[:15000]}"; elenco.append([f"Wikipedia, {pagina}" + (" (en)" if lingua == "en" else ""), fonti.indirizzo(lingua, pagina)])
     fatti = fatti[:34000]
     if len(fatti) < 3500: raise SystemExit("fonti troppo povere")
-    foto = [f for f in fonti.raccogli(x["ricerche"], 90) if min(f["w"], f["h"]) >= 420 and .45 < f["w"] / f["h"] < 2.6]
+    tutte_foto = {f["titolo"]: f for f in fonti.dalle_voci(x["pagine"]) + fonti.raccogli(x["ricerche"], 90)}.values()
+    foto = [f for f in tutte_foto if min(f["w"], f["h"]) >= 420 and .45 < f["w"] / f["h"] < 2.6][:100]
     if len(foto) < 16: raise SystemExit(f"poche foto libere: {len(foto)}")
     lista = "\n".join(f"F{i}: {f['titolo'][:90]} | {f['descrizione'][:110]} | {f['data'][:14]} | {f['w']}x{f['h']}" for i, f in enumerate(foto))
     ep = claude(REGOLE.format(tema=x["tema"], foto=lista, fatti=fatti))
