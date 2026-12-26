@@ -18,7 +18,7 @@ FORMATO: solo JSON valido, così:
 - {{"tipo": "foto", "foto": "F12", "etichetta": "facoltativa: chi, cosa o dove", "fuoco": [0.5, 0.4], "voce": [...]}} (fuoco = punto importante, da 0 a 1)
 - {{"tipo": "cartello", "grande": "un numero o 1-3 parole", "piccolo": "2-5 parole", "voce": [...]}} (3-5 in tutto)
 - {{"tipo": "mappa", "etichetta": "luogo e data", "vista": [lat, lon, larghezza_km], "arrivo": [lat, lon, larghezza_km], "punti": [{{"nome": "Pola", "lat": 44.87, "lon": 13.85, "lato": "destra|sinistra|sopra|sotto", "evento": false, "t": 0.5}}], "linee": [{{"punti": [[lat, lon], [lat, lon]], "curva": 0.1, "t": 1, "durata": 2.5, "testa": true}}], "voce": [...]}} (2-4 in tutto, coordinate giuste; larghezza finale almeno un terzo di quella iniziale)
-FOTO: usa solo quelle dell'elenco, almeno 14 diverse, ognuna al massimo 3 volte, dove c'entra davvero: soggetto ed epoca devono corrispondere a quello che dici. Se una foto è di un altro momento o di un altro mezzo dello stesso tipo, dillo nell'etichetta. La foto di copertina: il soggetto principale, grande e chiaro.
+FOTO: usa solo quelle dell'elenco, il più possibile diverse (almeno 14; se l'elenco ne ha abbastanza adatte, 24 o più), ognuna al massimo 2 volte (3 solo se sono poche), dove c'entra davvero: soggetto ed epoca devono corrispondere a quello che dici. Se una foto è di un altro momento o di un altro mezzo dello stesso tipo, dillo nell'etichetta. La foto di copertina: il soggetto principale, grande e chiaro.
 FOTO DISPONIBILI:
 {foto}
 FONTI:
