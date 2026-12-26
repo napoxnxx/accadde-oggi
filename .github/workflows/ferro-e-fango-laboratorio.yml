@@ -1,0 +1,72 @@
+name: Ferro e Fango - laboratorio
+
+# Lavori singoli, lanciati a mano: provini delle foto, chiave della voce, prove.
+on:
+  workflow_dispatch:
+    inputs:
+      compito:
+        description: "Cosa fare"
+        type: choice
+        options: [provini, chiave-voce]
+        default: provini
+      nome:
+        description: "Nome (per esempio l'episodio)"
+        type: string
+        default: prova
+      testo:
+        description: "Ricerche separate da punto e virgola"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  provini:
+    if: inputs.compito == 'provini'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests Pillow
+      - name: Cerca le foto e fa i provini
+        env:
+          NOME: ${{ inputs.nome }}
+          TESTO: ${{ inputs.testo }}
+        run: python -m ferroefango.fonti "$NOME" "$TESTO"
+      - name: Li mette in una Release di servizio
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NOME: ${{ inputs.nome }}
+        run: |
+          gh release view ff-laboratorio >/dev/null 2>&1 || gh release create ff-laboratorio --prerelease --title "Ferro e Fango: laboratorio" --notes "Provini e prove. Si può cancellare."
+          gh release upload ff-laboratorio output/* --clobber
+
+  chiave:
+    if: inputs.compito == 'chiave-voce'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Crea la serratura della voce (la chiave privata resta cifrata)
+        env:
+          CHIUSURA: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          set -e
+          test -n "$CHIUSURA"
+          umask 077
+          openssl genpkey -algorithm RSA -pkeyopt rsa_keygen_bits:3072 -out "$RUNNER_TEMP/privata.pem"
+          openssl pkey -in "$RUNNER_TEMP/privata.pem" -pubout -out ferroefango/voce/pubblica.pem
+          openssl enc -aes-256-cbc -pbkdf2 -iter 600000 -salt -in "$RUNNER_TEMP/privata.pem" -out ferroefango/voce/privata.enc -pass env:CHIUSURA
+          shred -u "$RUNNER_TEMP/privata.pem"
+          chmod 644 ferroefango/voce/pubblica.pem ferroefango/voce/privata.enc
+      - name: Salva
+        run: |
+          git config user.name "ferro-e-fango-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ferroefango/voce
+          git commit -m "Ferro e Fango: serratura della voce"
+          for i in 1 2 3 4 5; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
