@@ -160,17 +160,23 @@
    "scene": [
     {
      "tipo": "foto",
+     "foto": "scudo",
+     "voce": [
+      "Questo cavallino lo conosci. È sulle Ferrari di tutto il mondo."
+     ],
+     "fuoco": [
+      0.27,
+      0.62
+     ]
+    },
+    {
+     "tipo": "foto",
      "foto": "cavallino",
      "fuoco": [
       0.76,
       0.62
      ],
-     "modi": [
-      "intera",
-      "dettaglio"
-     ],
      "voce": [
-      "Questo cavallino lo conosci. È sulle Ferrari di tutto il mondo.",
       "Ma prima di stare su una macchina stava qui, sulla fiancata di un aereo da guerra."
      ]
     },

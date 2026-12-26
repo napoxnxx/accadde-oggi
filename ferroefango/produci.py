@@ -23,9 +23,9 @@ def feed(ep, testo, video, foto, peso, uscita):
     vecchi = [v for v in vecchi if f">ff-{ep['id']}<" not in v][:9]
     ora = dt.datetime.now(dt.timezone.utc).strftime("%a, %d %b %Y %H:%M:%S +0000")
     nuovo = (f"<item>\n  <title>{escape(ep['titolo'])}</title>\n  <link>{escape(video)}</link>\n  <description><![CDATA[{testo.replace(']]>', ']] >')}]]></description>\n"
-             f"  <enclosure url=\"{escape(foto)}\" length=\"{peso}\" type=\"image/jpeg\"/>\n  <guid isPermaLink=\"false\">ff-{ep['id']}</guid>\n  <pubDate>{ora}</pubDate>\n  <category>{uscita.isoformat()}</category>\n</item>")
+             f"  <enclosure url=\"{escape(foto)}\" length=\"{peso}\" type=\"image/jpeg\"/>\n  <guid isPermaLink=\"false\">ff-{ep['id']}-{dt.datetime.now():%Y%m%d%H%M}</guid>\n  <pubDate>{ora}</pubDate>\n  <category>{uscita.isoformat()}</category>\n</item>")
     file.write_text("<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<rss version=\"2.0\">\n<channel>\n<title>Ferro e Fango: nuovi episodi</title>\n<link>https://www.youtube.com/@ferroefango</link>\n<description>Episodi pronti da caricare su YouTube</description>\n"
-                    + f"<lastBuildDate>{ora}</lastBuildDate>\n" + "\n".join([nuovo] + vecchi) + "\n</channel>\n</rss>\n", encoding="utf-8")
+                    + f"<lastBuildDate>{ora}</lastBuildDate>\n" + "\n".join([nuovo] + [x for x in vecchi if f">ff-{ep['id']}" not in x]) + "\n</channel>\n</rss>\n", encoding="utf-8")
 def main(nome, voce):
     ep = json.loads((QUI / "episodi" / f"{nome}.json").read_text(encoding="utf-8"))
     USCITA.mkdir(exist_ok=True)
@@ -42,7 +42,7 @@ def main(nome, voce):
     foto = USCITA / (video.name + ".jpg")   # Zapier: miniatura = indirizzo del video + .jpg
     s = montaggio.monta(ep, voce, video, RADICE / "lavoro" / "riprese")
     montaggio.copertina(ep, foto)
-    montaggio.provino(s, ep, USCITA / f"controllo-{nome}.jpg")
+    montaggio.provino(s, ep, USCITA / f"controllo-{nome}.jpg", 40)
     testo = descrizione(ep, s, crediti)
     (USCITA / f"testo-{nome}.txt").write_text(ep["titolo"] + "\n\n" + testo, encoding="utf-8")
     print(f"durata {orario(s['durata'])}, peso {video.stat().st_size / 1e6:.0f} MB, riprese {len(s['riprese'])}")
@@ -55,7 +55,10 @@ def main(nome, voce):
     if os.environ.get("PUBBLICA") != "1": return
     subprocess.run(["git", "pull", "-q", "--rebase", "--autostash", "origin", "main"], cwd=RADICE)
     stato = piano.leggi()
-    uscita = piano.prossima_uscita(stato, dt.datetime.now(ROMA))
+    prima = next((e for e in stato["episodi"] if e["id"] == nome), None)
+    if prima and dt.datetime.fromisoformat(prima["uscita"]) > dt.datetime.now(ROMA) + dt.timedelta(hours=1):
+        uscita = dt.datetime.fromisoformat(prima["uscita"]); stato["episodi"].remove(prima)   # versione nuova, stessa ora
+    else: uscita = piano.prossima_uscita(stato, dt.datetime.now(ROMA))
     base = f"https://github.com/{repo}/releases/download/{tag}/"
     feed(ep, testo, base + video.name, base + foto.name, foto.stat().st_size, uscita)
     stato["episodi"].append({"id": nome, "titolo": ep["titolo"], "uscita": uscita.isoformat(), "durata": orario(s["durata"]), "voce_minima": min(sim)})

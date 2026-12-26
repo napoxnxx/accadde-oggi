@@ -8,7 +8,7 @@ from . import disegno as g, musica
 from .mappa import Mappa
 from .testo import battute
 FPS, L, A, SR = g.FPS, g.L, g.A, 48000
-PAUSA, PAUSA_SCENA, APERTURA, CODA = .30, .42, 2.3, 7.0
+PAUSA, PAUSA_SCENA, APERTURA, CODA = .24, .34, 1.7, 6.0
 
 class Foto:
     """Una foto con la camera che si muove piano. modo: intera (in cornice) | piena | dettaglio."""
@@ -30,11 +30,11 @@ class Foto:
             s.fondo = g.con_vignetta(cv2.multiply(s.fondo, cv2.merge([cv2.bitwise_not(ombra)] * 3), scale=1 / 255))
             im = g.ingrandisci(rgb, fw * 1.06, fh * 1.06)
             s.im = cv2.copyMakeBorder(im, 11, 11, 11, 11, cv2.BORDER_CONSTANT, value=tuple(int(v * 255) for v in g.CARTA))
-            s.c, s.z = (cx, cy), ((.955, 1.0) if verso > 0 else (1.0, .955))
+            s.c, s.z = (cx, cy), ((.91, 1.0) if verso > 0 else (1.0, .91))
         else:
             cw = min(w, h * L / A)
-            z = (1.0, 1.09) if modo == "piena" else (1.75, 1.95)
-            if modo == "dettaglio" and cw / 1.95 < 430: z = tuple(q * max(.62, cw / 1.95 / 430) for q in z)
+            z = {"piena": (1.0, 1.13), "medio": (1.26, 1.44)}.get(modo, (1.66, 1.95))
+            if modo != "piena" and cw / z[1] < 430: z = tuple(max(1.0, q * max(.62, cw / z[1] / 430)) for q in z)
             if verso < 0: z = z[::-1]
             def riq(zz, sp):
                 a, b = cw / zz, cw / zz * A / L
@@ -96,6 +96,42 @@ def pezzi_sottotitolo(testo, massimo=74):
         else: fuori.append(riga)
     return fuori
 
+def _spezza(riprese, sotto):
+    """Ritmo: una foto resta al massimo 5-6 secondi (meno nei primi 40), poi si stacca sull'inizio di una frase
+    passando dall'intero al particolare. Cartelli e mappe lunghi lasciano il posto alla foto più vicina."""
+    inizi, fuori = [a / FPS for a, _, _ in sotto], []
+    foto = [(j, r) for j, r in enumerate(riprese) if r["sc"]["tipo"] == "foto"]
+    for j, r in enumerate(riprese):
+        tipo, durata = r["sc"]["tipo"], r["fine"] - r["da"]
+        pezzi = [r]
+        if tipo in ("cartello", "mappa") and foto:
+            tieni = 5.2 if tipo == "cartello" else 9.0
+            if durata > tieni + 2.6:
+                vicina = min(foto, key=lambda x: (abs(x[0] - j), x[0] > j))[1]
+                taglio = min([x for x in inizi if r["da"] + tieni - 1.4 <= x <= r["fine"] - 2.4] or [r["da"] + tieni], key=lambda x: abs(x - r["da"] - tieni))
+                pezzi = [{**r, "fine": taglio}, {**vicina, "da": taglio, "fine": r["fine"], "nuova": False, "nb": 1, "cap": 0, "modo": "dettaglio" if vicina["modo"] != "dettaglio" else "medio"}]
+        for q in pezzi:
+            d = q["fine"] - q["da"]
+            massimo, ideale = (4.3, 3.5) if q["da"] < 40 else (5.7, 4.6)
+            if q["sc"]["tipo"] != "foto" or d <= massimo:
+                fuori.append(q); continue
+            n = max(2, int(np.ceil(d / ideale - .25)))
+            tagli = [q["da"]]
+            for i in range(1, n):
+                voluto = q["da"] + d * i / n
+                buoni = [x for x in inizi if abs(x - voluto) < 1.3 and x - tagli[-1] > 1.9 and q["fine"] - x > 1.7]
+                x = min(buoni, key=lambda v: abs(v - voluto)) if buoni else voluto
+                if x - tagli[-1] > 1.6: tagli.append(x)
+            giro = ["dettaglio", q["modo"], "medio"] if q["modo"] != "dettaglio" else ["auto", "medio", "dettaglio"]
+            for i, (a, b) in enumerate(zip(tagli, tagli[1:] + [q["fine"]])):
+                fuori.append({**q, "da": a, "fine": b, **({} if i == 0 else {"nuova": False, "nb": 1, "cap": 0, "modo": giro[(i - 1) % 3], "verso": q["verso"] * (-1) ** i})})
+    # mai due inquadrature uguali della stessa foto una dopo l'altra
+    for a, b, c in zip(fuori, fuori[1:], fuori[2:] + [None]):
+        if a["sc"].get("foto") and a["sc"].get("foto") == b["sc"].get("foto") and a["modo"] == b["modo"]:
+            dopo = c["modo"] if c and c["sc"].get("foto") == b["sc"]["foto"] else ""
+            b["modo"] = next(m for m in ("medio", "dettaglio", "auto") if m not in (a["modo"], dopo))
+    return fuori
+
 def scaletta(ep, cartella_voce):
     """Tempi di tutto: riprese, sottotitoli, voce, capitoli."""
     voce, t, i = Path(cartella_voce), .5, 0
@@ -130,6 +166,7 @@ def scaletta(ep, cartella_voce):
                 for q, a, b in zip(parti, tempi, tempi[1:] + [d + .18]): sotto.append((int((t + a) * FPS), int((t + b) * FPS), q))
                 t = fine; i += 1
     riprese.append({"sc": {"tipo": "sigla"}, "da": t, "fine": t + CODA, "nuova": True, "nb": 0, "cap": 0})
+    riprese = _spezza(riprese, sotto)
     for r in riprese: r["f0"], r["n"] = int(round(r["da"] * FPS)), int(round(r["fine"] * FPS)) - int(round(r["da"] * FPS))
     return {"riprese": riprese, "sotto": sotto, "audio": audio, "capitoli": capitoli, "climi": climi, "durata": t + CODA}
 
@@ -144,7 +181,9 @@ def _fonte(j):
             h, w = im.shape[:2]; a, b, c, d = f["taglio"]; im = im[int(b * h):int(d * h), int(a * w):int(c * w)].copy()
         modo = r["modo"]
         if modo == "auto": modo = "piena" if im.shape[1] / im.shape[0] > 1.3 and im.shape[1] >= 1300 else "intera"
-        return Foto(im, r["n"], modo, sc.get("fuoco", [.5, .42]), r["verso"])
+        fuoco = sc.get("fuoco", [.5, .42])
+        if modo == "medio": fuoco = [fuoco[0] + (.24 if fuoco[0] < .5 else -.24), .5 * fuoco[1] + .25]
+        return Foto(im, r["n"], modo, fuoco, r["verso"])
     if sc["tipo"] == "mappa": return Mappa(sc, r["n"] / FPS)
     if sc["tipo"] == "sigla": return Sigla(r["n"])
     return Cartello(sc, r["n"])
@@ -159,7 +198,7 @@ def _componi(q, r, k):
             g.incolla(q, g.titolo_capitolo(r["cap"], G["ep"]["capitoli"][r["cap"]]["titolo"]), 150 - 26 * (1 - f), 360, f)
     if r["sc"].get("etichetta") and r["nb"] == 0:
         a = int((APERTURA + .5) * FPS) if r["cap"] else 8
-        f = min(g.morbido((k - a) / 10), g.morbido((a + 150 - k) / 10))
+        f = min(g.morbido((k - a) / 10), g.morbido((min(a + 150, r["n"] - 4) - k) / 10))
         if f > 0: g.incolla(q, g.etichetta(r["sc"]["etichetta"]), 70 - 40 * (1 - f), 66, f)
     j = bisect_right(G["ini"], s) - 1
     if j >= 0 and s < G["s"]["sotto"][j][1]:
@@ -173,7 +212,7 @@ def _gira(j):
     p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{L}x{A}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "19",
                           "-maxrate", "3400k", "-bufsize", "6800k", "-g", "60", "-threads", "1", "-pix_fmt", "yuv420p", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709", str(file)], stdin=subprocess.PIPE)
     f, prima = _fonte(j), None
-    if j and r["nuova"]:
+    if j and (r["cap"] or r["sc"]["tipo"] == "sigla"):
         pr = G["s"]["riprese"][j - 1]
         prima = _fonte(j - 1).quadro(pr["n"] - 1)
     for k in range(r["n"]):
