@@ -1,0 +1,8 @@
+requests
+Pillow
+numpy<3
+opencv-python-headless
+cairocffi
+mido
+soundfile
+num2words

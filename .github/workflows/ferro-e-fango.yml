@@ -1,0 +1,109 @@
+name: Ferro e Fango
+on:
+  schedule:
+    - cron: "11 * * * *"
+  repository_dispatch:
+    types: [giro-giornaliero]
+  workflow_dispatch:
+    inputs:
+      episodio: {description: "Episodio (vuoto = decide lui)", type: string, default: ""}
+      pubblica: {description: "Mettilo in programma su YouTube", type: boolean, default: false}
+      solo_montaggio: {description: "Riusa la voce già registrata", type: boolean, default: false}
+permissions: {contents: write, issues: write, actions: read}
+concurrency: {group: ferro-e-fango, cancel-in-progress: false}
+env: {FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: "true"}
+jobs:
+  piano:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs: {fare: "${{ steps.p.outputs.fare }}", nome: "${{ steps.p.outputs.nome }}", scrivere: "${{ steps.p.outputs.scrivere }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - id: p
+        env: {EPISODIO: "${{ inputs.episodio }}"}
+        run: python3 -m ferroefango.piano | tee -a "$GITHUB_OUTPUT"
+      - if: steps.p.outputs.fare == '1' && github.event_name != 'workflow_dispatch'
+        run: |
+          python3 -m ferroefango.piano tentativo "${{ steps.p.outputs.nome }}"
+          git config user.name "ferro-e-fango-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stato_ferroefango.json && git commit -qm "Ferro e Fango: preparo ${{ steps.p.outputs.nome }}" && for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+  scrivi:
+    needs: piano
+    if: needs.piano.outputs.fare == '1' && needs.piano.outputs.scrivere == '1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - run: pip install -q requests Pillow num2words && npm install -g @anthropic-ai/claude-code >/dev/null
+      - env: {CLAUDE_CODE_OAUTH_TOKEN: "${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}"}
+        run: python -m ferroefango.scrivi "${{ needs.piano.outputs.nome }}"
+      - run: |
+          git config user.name "ferro-e-fango-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ferroefango/episodi && git commit -qm "Ferro e Fango: scritto ${{ needs.piano.outputs.nome }}" && for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+  voce:
+    needs: [piano, scrivi]
+    if: always() && needs.piano.outputs.fare == '1' && needs.scrivi.result != 'failure' && needs.scrivi.result != 'cancelled' && !inputs.solo_montaggio
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    strategy: {fail-fast: false, matrix: {quota: [0, 1, 2, 3, 4, 5, 6, 7]}}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/cache@v4
+        with: {path: "~/voce-env\n~/.cache/huggingface\n~/.local/share/uv", key: "voce-v1-${{ hashFiles('ferroefango/requisiti_voce.txt') }}"}
+      - name: Motore della voce
+        run: |
+          pip install -q uv
+          if [ ! -x ~/voce-env/bin/python ]; then
+            uv venv -q --python 3.11 ~/voce-env
+            uv pip install -q --python ~/voce-env/bin/python --no-deps --index-strategy unsafe-best-match --extra-index-url https://download.pytorch.org/whl/cpu -r ferroefango/requisiti_voce.txt
+          fi
+      - name: Legge le battute
+        env: {CHIUSURA: "${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}"}
+        run: |
+          set -e; umask 077; V=ferroefango/voce; T="$RUNNER_TEMP"
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -in $V/privata.enc -out $T/p.pem -pass env:CHIUSURA
+          openssl pkeyutl -decrypt -inkey $T/p.pem -pkeyopt rsa_padding_mode:oaep -in $V/chiave.enc -out $T/k
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in $V/rif.enc -out $T/rif.flac -pass file:$T/k
+          unset CHIUSURA; umask 022
+          VOCE_RIF=$T/rif.flac ~/voce-env/bin/python -m ferroefango.voce "ferroefango/episodi/${{ needs.piano.outputs.nome }}.json" battute ${{ matrix.quota }} 8 2>&1 | grep -E "giro|Error|error|File" || true
+          shred -u $T/p.pem $T/k $T/rif.flac
+          ls battute | wc -l
+      - uses: actions/upload-artifact@v4
+        with: {name: "battute-${{ matrix.quota }}", path: battute, retention-days: 3}
+  monta:
+    needs: [piano, voce]
+    if: always() && needs.piano.outputs.fare == '1' && (needs.voce.result == 'success' || inputs.solo_montaggio)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - if: ${{ !inputs.solo_montaggio }}
+        uses: actions/download-artifact@v4
+        with: {pattern: "battute-*", path: battute, merge-multiple: true}
+      - name: Attrezzi
+        run: |
+          mkdir -p ~/.fonts && cp caratteri/*.ttf ~/.fonts/ && fc-cache -f
+          sudo apt-get update -qq; sudo apt-get install -y -qq --no-install-recommends ffmpeg fluidsynth fluid-soundfont-gm libcairo2 >/dev/null
+          pip install -q -r ferroefango/requisiti.txt
+      - name: Monta e mette in programma
+        env: {GH_TOKEN: "${{ github.token }}", PUBBLICA: "${{ (github.event_name != 'workflow_dispatch' || inputs.pubblica) && '1' || '0' }}", N: "${{ needs.piano.outputs.nome }}"}
+        run: |
+          if [ "${{ inputs.solo_montaggio }}" = "true" ]; then mkdir -p battute && gh release download "ff-$N" -p voce.zip -O v.zip && unzip -qo v.zip -d battute; else (cd battute && zip -qr ../voce.zip .); fi
+          python -m ferroefango.produci "$N" battute
+          [ -f voce.zip ] && gh release upload "ff-$N" voce.zip --clobber || true
+      - name: Salva lo stato
+        run: |
+          git config user.name "ferro-e-fango-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add feed_leonida.xml stato_ferroefango.json 2>/dev/null || true
+          git diff --cached --quiet || { git commit -qm "Ferro e Fango: ${{ needs.piano.outputs.nome }} in programma"; for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 6; done; }
+  avvisa:
+    needs: [piano, scrivi, voce, monta]
+    if: always() && contains(join(needs.*.result, ','), 'failure')
+    runs-on: ubuntu-24.04
+    steps:
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: gh issue create -R "$GITHUB_REPOSITORY" --title "Ferro e Fango, qualcosa non va con ${{ needs.piano.outputs.nome }}" --body "Il sistema ci riprova da solo fino a 3 volte, poi passa alla storia dopo. Dettagli in Actions, giro ${{ github.run_id }}."

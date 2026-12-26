@@ -1,0 +1,984 @@
+{
+ "id": "baracca",
+ "titolo": "Il cavallino della Ferrari era di un pilota di guerra. E la sua morte è un mistero",
+ "descrizione": "Prima di stare sulle Ferrari, il cavallino rampante stava sull'aereo di Francesco Baracca, il più grande asso dell'aviazione italiana. Il 19 giugno 1918 Baracca decolla per il Montello e non torna più. Chi lo ha abbattuto? E come ha fatto il suo simbolo a finire a Enzo Ferrari?",
+ "tag": [
+  "francesco baracca",
+  "cavallino rampante",
+  "ferrari",
+  "prima guerra mondiale",
+  "aviazione italiana"
+ ],
+ "copertina": {
+  "foto": "cavallino",
+  "taglio": [
+   0,
+   0.19,
+   1
+  ],
+  "testo": [
+   "Chi lo ha",
+   "ucciso?"
+  ],
+  "lato": "sinistra"
+ },
+ "pronunce": {
+  "SPAD": "spad",
+  "Linke-Crawford": "Linche Crofor",
+  "Kauer": "Cauer",
+  "Barwig": "Barvig",
+  "Shores": "Sciors",
+  "Ruffo": "Ruffo"
+ },
+ "fonti": [
+  [
+   "Wikipedia, Francesco Baracca",
+   "https://it.wikipedia.org/wiki/Francesco_Baracca"
+  ],
+  [
+   "Wikipedia (en), Francesco Baracca",
+   "https://en.wikipedia.org/wiki/Francesco_Baracca"
+  ],
+  [
+   "Ferrari Magazine, il Cavallino sulle vetture della Scuderia",
+   "https://www.ferrari.com/en-EN/magazine/articles/prancing-horse-scuderia-ferrari-first-appearance"
+  ],
+  [
+   "Il Giornale, Baracca e Ferrari",
+   "https://www.ilgiornale.it/news/storia/storia-cavallino-rampante-2497630.html"
+  ]
+ ],
+ "foto": {
+  "cavallino": {
+   "titolo": "FBaracca 1.jpg",
+   "taglio": [
+    0.02,
+    0.03,
+    0.98,
+    0.97
+   ]
+  },
+  "cuoio": {
+   "titolo": "Portrait of Francesco Baracca.jpg"
+  },
+  "ritratto": {
+   "titolo": "Francesco Baracca ászpilóta.jpg"
+  },
+  "nieuport": {
+   "titolo": "Francesco Baracca.jpg"
+  },
+  "cabina": {
+   "titolo": "Francesco Baracca a repülőgépében.jpg"
+  },
+  "stella": {
+   "titolo": "Francesco Baracca gépei.jpg"
+  },
+  "brevetto": {
+   "titolo": "Baracca brevetto pilota.jpg",
+   "moderna": true
+  },
+  "lugo": {
+   "titolo": "Monumento a Francesco Baracca - Lugo.jpg"
+  },
+  "piloti": {
+   "titolo": "Piloti 91ª squadriglia.jpg"
+  },
+  "teschio": {
+   "titolo": "Fulco Ruffo di Calabria.jpg"
+  },
+  "ruffoaereo": {
+   "titolo": "Fulco Ruffo di Calabria egy küldetés előtt.jpg"
+  },
+  "relitto": {
+   "titolo": "Az egyik legelső győzelem UFAG C.I.jpg"
+  },
+  "duerelitto": {
+   "titolo": "Francesco Baracca e Folco Ruffo di Calabria fotografati da Attilio Prevost Sr..jpg"
+  },
+  "ultima": {
+   "titolo": "Francesco Baracca 34. légigyőzelme.jpg"
+  },
+  "dopo": {
+   "titolo": "Francesco Baracca egy bevetés után.jpg"
+  },
+  "assi": {
+   "titolo": "Ászpilóták.jpg"
+  },
+  "brandenburg": {
+   "titolo": "Hansa-Brandenburg C.I 29.51.png"
+  },
+  "replica": {
+   "titolo": "Spad XIII replica of Giancarlo Zanardo.jpg",
+   "moderna": true
+  },
+  "replica2": {
+   "titolo": "Replica of Francesco Baracca's Spad XIII, Piacenza-San Damiano Airport, 2024.jpg",
+   "moderna": true
+  },
+  "ala": {
+   "titolo": "Castel s Angelo - ala di Baracca P1040882.JPG",
+   "moderna": true
+  },
+  "phonix": {
+   "titolo": "Feniks C.1 VVKSHS 1919.jpg"
+  },
+  "piazza": {
+   "titolo": "Panoramica del monumento a Baracca - Lugo.jpg",
+   "moderna": true
+  },
+  "alfa23": {
+   "titolo": "1923-08-05 Monza Alpi Alfa Romeo RL SS Ferrari Ramponi.jpg"
+  },
+  "enzo23": {
+   "titolo": "1923-09-08 Monza Enzo.jpg"
+  },
+  "scuderia": {
+   "titolo": "1932 Bologna Alfa Romeo 8C 2300 Eugenio Siena.jpg"
+  },
+  "alfa32": {
+   "titolo": "1932-06-05 Monza Alfa Romeo 8C Ghersi Siena e Scuderia Ferrari.jpg"
+  },
+  "scudo": {
+   "titolo": "Alfa Romeo 8C 2,3 l Kompressor (Foto Spu 1975).jpg",
+   "moderna": true
+  },
+  "rossa": {
+   "titolo": "Ferrari Red (5610195177).jpg",
+   "moderna": true
+  },
+  "dannunzio": {
+   "titolo": "D Annunzio IMG.jpg"
+  },
+  "re": {
+   "titolo": "Re Vittorio Emanuele III al Fronte.jpg"
+  }
+ },
+ "capitoli": [
+  {
+   "titolo": "L'ultimo volo",
+   "clima": "tensione",
+   "scene": [
+    {
+     "tipo": "foto",
+     "foto": "cavallino",
+     "fuoco": [
+      0.76,
+      0.62
+     ],
+     "modi": [
+      "intera",
+      "dettaglio"
+     ],
+     "voce": [
+      "Questo cavallino lo conosci. È sulle Ferrari di tutto il mondo.",
+      "Ma prima di stare su una macchina stava qui, sulla fiancata di un aereo da guerra."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "cuoio",
+     "fuoco": [
+      0.6,
+      0.3
+     ],
+     "voce": [
+      "Il pilota di quell'aereo è morto a 30 anni. E dopo più di un secolo, nessuno sa dire con certezza chi l'ha ucciso."
+     ]
+    },
+    {
+     "tipo": "mappa",
+     "etichetta": "Veneto, 19 giugno 1918",
+     "vista": [
+      45.72,
+      12.38,
+      150
+     ],
+     "arrivo": [
+      45.74,
+      12.24,
+      78
+     ],
+     "punti": [
+      {
+       "nome": "Venezia",
+       "lat": 45.437,
+       "lon": 12.335,
+       "lato": "sotto"
+      },
+      {
+       "nome": "Treviso",
+       "lat": 45.666,
+       "lon": 12.245
+      },
+      {
+       "nome": "Quinto",
+       "lat": 45.645,
+       "lon": 12.165,
+       "lato": "sinistra",
+       "grande": true,
+       "t": 5.5
+      }
+     ],
+     "linee": [
+      {
+       "punti": [
+        [
+         45.88,
+         12.02
+        ],
+        [
+         45.865,
+         12.1
+        ],
+        [
+         45.835,
+         12.2
+        ],
+        [
+         45.79,
+         12.31
+        ],
+        [
+         45.72,
+         12.46
+        ],
+        [
+         45.655,
+         12.56
+        ],
+        [
+         45.575,
+         12.68
+        ],
+        [
+         45.53,
+         12.74
+        ]
+       ],
+       "piena": true,
+       "t": 1.2,
+       "durata": 2.4
+      }
+     ],
+     "voce": [
+      "19 giugno 1918. Sul Piave si combatte da quattro giorni la battaglia che può decidere la guerra.",
+      "Dal campo di Quinto di Treviso decolla il pilota più famoso d'Italia."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "ritratto",
+     "etichetta": "Francesco Baracca",
+     "fuoco": [
+      0.5,
+      0.3
+     ],
+     "voce": [
+      "Si chiama Francesco Baracca. Ha abbattuto 34 aerei, più di qualsiasi altro pilota italiano."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "nieuport",
+     "fuoco": [
+      0.55,
+      0.35
+     ],
+     "voce": [
+      "È la sua quarta missione della giornata. Il suo aereo ha la tela delle ali rovinata, così prende quello di riserva."
+     ]
+    },
+    {
+     "tipo": "mappa",
+     "etichetta": "Il Montello",
+     "vista": [
+      45.74,
+      12.18,
+      64
+     ],
+     "arrivo": [
+      45.8,
+      12.15,
+      40
+     ],
+     "punti": [
+      {
+       "nome": "Quinto",
+       "lat": 45.645,
+       "lon": 12.165,
+       "lato": "sinistra",
+       "t": 0.1
+      },
+      {
+       "nome": "Montello",
+       "lat": 45.815,
+       "lon": 12.13,
+       "lato": "sopra",
+       "evento": true,
+       "t": 2.4
+      }
+     ],
+     "linee": [
+      {
+       "punti": [
+        [
+         45.88,
+         12.02
+        ],
+        [
+         45.865,
+         12.1
+        ],
+        [
+         45.835,
+         12.2
+        ],
+        [
+         45.79,
+         12.31
+        ],
+        [
+         45.72,
+         12.46
+        ],
+        [
+         45.655,
+         12.56
+        ],
+        [
+         45.575,
+         12.68
+        ],
+        [
+         45.53,
+         12.74
+        ]
+       ],
+       "piena": true,
+       "t": -3,
+       "durata": 1
+      },
+      {
+       "punti": [
+        [
+         45.645,
+         12.165
+        ],
+        [
+         45.812,
+         12.132
+        ]
+       ],
+       "curva": 0.12,
+       "t": 0.6,
+       "durata": 2.4,
+       "testa": true,
+       "colore": "E3B76A"
+      }
+     ],
+     "voce": [
+      "Deve volare basso, sopra la collina del Montello, e mitragliare le trincee austriache. Con lui c'è un ragazzo alle prime armi, il tenente Osnago.",
+      "Per qualche minuto i due si perdono di vista. Poi Osnago guarda giù, e vede qualcosa che brucia in una valle."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "cabina",
+     "fuoco": [
+      0.36,
+      0.42
+     ],
+     "modi": [
+      "dettaglio",
+      "intera"
+     ],
+     "voce": [
+      "Come è morto l'asso degli assi? E come ha fatto il suo cavallino a finire sulla Ferrari?",
+      "Per capirlo bisogna partire da un ragazzo che non pilotava aerei. Montava cavalli."
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Il cavaliere",
+   "clima": "speranza",
+   "scene": [
+    {
+     "tipo": "foto",
+     "foto": "lugo",
+     "etichetta": "Lugo di Romagna, oggi",
+     "fuoco": [
+      0.6,
+      0.45
+     ],
+     "voce": [
+      "Baracca nasce a Lugo, in Romagna, nel 1888. Il padre possiede terre, la madre è una contessa.",
+      "A 19 anni entra all'Accademia militare di Modena, e sceglie la cavalleria."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "brevetto",
+     "etichetta": "Il tesserino di Baracca",
+     "fuoco": [
+      0.27,
+      0.5
+     ],
+     "voce": [
+      "Lo mandano a Roma, nel reggimento Piemonte Reale. È bravo: vince perfino un concorso ippico.",
+      "E nello stemma di quel reggimento c'è già un cavallo impennato, d'argento, su fondo rosso. Tienilo a mente."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "ruffoaereo",
+     "fuoco": [
+      0.45,
+      0.5
+     ],
+     "voce": [
+      "Poi, nel 1912, assiste a un'esercitazione aerea a Centocelle. E chiede di cambiare mestiere.",
+      "Lo mandano in Francia. In meno di tre mesi ha il brevetto di pilota."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "stella",
+     "etichetta": "Caccia Nieuport",
+     "fuoco": [
+      0.45,
+      0.45
+     ],
+     "voce": [
+      "Gli aerei di allora sono legno, tela e fili di ferro. E quasi nessun pilota ha il paracadute."
+     ]
+    },
+    {
+     "tipo": "cartello",
+     "grande": "10 mesi",
+     "piccolo": "senza una vittoria",
+     "voce": [
+      "L'Italia entra in guerra nel maggio del 1915. E per dieci mesi i suoi piloti non riescono ad abbattere nessuno: gli aerei sono lenti, le mitragliatrici si inceppano."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "relitto",
+     "etichetta": "Una delle prime vittorie di Baracca",
+     "fuoco": [
+      0.55,
+      0.5
+     ],
+     "voce": [
+      "Poi, il 7 aprile 1916, nel cielo del Friuli, Baracca arriva alle spalle di un ricognitore austriaco.",
+      "45 colpi. L'aereo nemico è costretto ad atterrare. È la prima vittoria dell'aviazione italiana."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "duerelitto",
+     "etichetta": "Baracca e i suoi, accanto a un aereo abbattuto",
+     "fuoco": [
+      0.5,
+      0.35
+     ],
+     "voce": [
+      "Baracca scende, raggiunge uno dei due aviatori nemici, e gli stringe la mano.",
+      "Ripeteva una frase: è all'apparecchio che io miro, non all'uomo."
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "La squadriglia degli assi",
+   "clima": "epica",
+   "scene": [
+    {
+     "tipo": "foto",
+     "foto": "piloti",
+     "etichetta": "La 91ª squadriglia",
+     "fuoco": [
+      0.45,
+      0.55
+     ],
+     "voce": [
+      "In meno di otto mesi arriva a cinque vittorie, e diventa un asso.",
+      "Nel maggio del 1917 nasce la 91ª squadriglia, la squadriglia degli assi. I piloti migliori d'Italia, tutti insieme."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "teschio",
+     "etichetta": "Fulco Ruffo di Calabria",
+     "fuoco": [
+      0.72,
+      0.35
+     ],
+     "modi": [
+      "piena",
+      "dettaglio",
+      "piena"
+     ],
+     "voce": [
+      "C'è Fulco Ruffo di Calabria, un principe che sull'aereo ha dipinto un teschio nero.",
+      "Un giorno, sbucando da una nuvola, Ruffo quasi abbatte Baracca per sbaglio.",
+      "A terra, Baracca gli dice: caro Fulco, la prossima volta, se vuoi abbattermi, mira due metri più a destra. E adesso andiamo a bere."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "brandenburg",
+     "etichetta": "Ricognitore Hansa-Brandenburg C.I",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "modi": [
+      "intera",
+      "dettaglio"
+     ],
+     "voce": [
+      "Il primo maggio Baracca incrocia un austriaco che non molla. Si chiama Frank Linke-Crawford.",
+      "Cominciano a 4.000 metri, e scendono girandosi intorno fin quasi a terra."
+     ]
+    },
+    {
+     "tipo": "cartello",
+     "grande": "68 buchi",
+     "piccolo": "ma vola ancora",
+     "voce": [
+      "Baracca torna convinto di averlo abbattuto. Invece Linke-Crawford rientra alla base, con 68 buchi nell'aereo."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "cavallino",
+     "fuoco": [
+      0.76,
+      0.62
+     ],
+     "modi": [
+      "dettaglio",
+      "intera"
+     ],
+     "voce": [
+      "È in quei mesi che sulla fusoliera di Baracca compare lui: il cavallino rampante.",
+      "Perché proprio un cavallo? La spiegazione più semplice è il suo vecchio reggimento."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "replica",
+     "etichetta": "Replica dello SPAD di Baracca",
+     "fuoco": [
+      0.62,
+      0.55
+     ],
+     "voce": [
+      "C'è chi racconta un'altra storia: il cavallo verrebbe da Stoccarda, copiato da un aereo tedesco abbattuto. Ma nel museo di Baracca non c'è nessun documento che lo provi."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "replica2",
+     "fuoco": [
+      0.6,
+      0.52
+     ],
+     "modi": [
+      "piena",
+      "dettaglio"
+     ],
+     "voce": [
+      "E anche il colore nasconde un dubbio. Forse, in origine, il cavallino era rosso.",
+      "Nero lo avrebbero fatto i suoi compagni. Per lutto."
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Quattro giorni",
+   "clima": "mistero",
+   "scene": [
+    {
+     "tipo": "foto",
+     "foto": "dopo",
+     "fuoco": [
+      0.5,
+      0.4
+     ],
+     "voce": [
+      "Alla fine del 1917 Baracca è a quota trenta. Lo tolgono dal fronte, gli fanno provare aerei nuovi, il re lo decora alla Scala.",
+      "Lui insiste per tornare. E ci riesce."
+     ]
+    },
+    {
+     "tipo": "mappa",
+     "etichetta": "15 giugno 1918",
+     "vista": [
+      45.8,
+      12.3,
+      190
+     ],
+     "arrivo": [
+      45.76,
+      12.3,
+      120
+     ],
+     "punti": [
+      {
+       "nome": "Venezia",
+       "lat": 45.437,
+       "lon": 12.335,
+       "lato": "sotto"
+      },
+      {
+       "nome": "Montello",
+       "lat": 45.815,
+       "lon": 12.13,
+       "lato": "sinistra",
+       "t": 1.2
+      }
+     ],
+     "linee": [
+      {
+       "punti": [
+        [
+         45.88,
+         12.02
+        ],
+        [
+         45.865,
+         12.1
+        ],
+        [
+         45.835,
+         12.2
+        ],
+        [
+         45.79,
+         12.31
+        ],
+        [
+         45.72,
+         12.46
+        ],
+        [
+         45.655,
+         12.56
+        ],
+        [
+         45.575,
+         12.68
+        ],
+        [
+         45.53,
+         12.74
+        ]
+       ],
+       "piena": true,
+       "t": 0.4,
+       "durata": 2
+      },
+      {
+       "punti": [
+        [
+         46.02,
+         12.36
+        ],
+        [
+         45.86,
+         12.2
+        ]
+       ],
+       "t": 2.2,
+       "durata": 1.2,
+       "testa": true,
+       "colore": "E3B76A"
+      },
+      {
+       "punti": [
+        [
+         45.93,
+         12.58
+        ],
+        [
+         45.74,
+         12.42
+        ]
+       ],
+       "t": 2.5,
+       "durata": 1.2,
+       "testa": true,
+       "colore": "E3B76A"
+      },
+      {
+       "punti": [
+        [
+         45.78,
+         12.86
+        ],
+        [
+         45.61,
+         12.63
+        ]
+       ],
+       "t": 2.8,
+       "durata": 1.2,
+       "testa": true,
+       "colore": "E3B76A"
+      }
+     ],
+     "voce": [
+      "Il 15 giugno 1918 gli austriaci attaccano su tutto il Piave. È la battaglia del Solstizio."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "ultima",
+     "etichetta": "La vittoria numero 34",
+     "fuoco": [
+      0.34,
+      0.38
+     ],
+     "modi": [
+      "piena",
+      "dettaglio"
+     ],
+     "voce": [
+      "Quel giorno Baracca ne abbatte altri due. Trentatré, e trentaquattro.",
+      "Questa è l'ultima. Gli restano quattro giorni di vita."
+     ]
+    },
+    {
+     "tipo": "cartello",
+     "grande": "19 giugno",
+     "piccolo": "Baracca non rientra",
+     "voce": [
+      "Il 19 giugno, Baracca non rientra."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "re",
+     "etichetta": "Il re al fronte",
+     "fuoco": [
+      0.5,
+      0.4
+     ],
+     "voce": [
+      "Il re manda un telegramma ai genitori: spera ancora in una buona notizia. C'è chi lo immagina ferito, nascosto da qualche parte nel bosco."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "assi",
+     "fuoco": [
+      0.5,
+      0.35
+     ],
+     "voce": [
+      "Passano i giorni. Gli austriaci si ritirano, e Osnago può finalmente salire sul Montello, con un altro pilota e un giornalista.",
+      "Trovano l'aereo nel bosco. Le ali sono bruciate, il motore è piantato nella terra. E lì accanto c'è Baracca."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "ala",
+     "etichetta": "Un pezzo della sua ala, a Castel Sant'Angelo",
+     "fuoco": [
+      0.45,
+      0.45
+     ],
+     "voce": [
+      "Nessuno fa un'autopsia. E così restano tre ipotesi."
+     ]
+    },
+    {
+     "tipo": "cartello",
+     "grande": "Da terra",
+     "piccolo": "prima ipotesi",
+     "voce": [
+      "La prima: un colpo sparato da una trincea. È la versione ufficiale, e ai comandi conviene. Vuol dire che il più grande asso d'Italia non è mai stato battuto in duello."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "phonix",
+     "etichetta": "Phönix C.I, ricognitore austriaco",
+     "fuoco": [
+      0.5,
+      0.45
+     ],
+     "voce": [
+      "La seconda arriva dagli austriaci. Un ricognitore a due posti, con Max Kauer e Arnold Barwig, dice di averlo colpito con due raffiche.",
+      "Hanno il rapporto della missione, una foto del punto in cui è caduto, e tre ufficiali che hanno visto tutto da terra. E registrano la vittoria prima ancora di sapere chi fosse quel pilota."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "cuoio",
+     "fuoco": [
+      0.6,
+      0.3
+     ],
+     "modi": [
+      "intera"
+     ],
+     "voce": [
+      "La terza, mai provata, è la più triste: che Baracca si sia tolto la vita, per non morire tra le fiamme."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "nieuport",
+     "fuoco": [
+      0.55,
+      0.35
+     ],
+     "modi": [
+      "dettaglio"
+     ],
+     "voce": [
+      "Lo storico inglese Christopher Shores ha studiato i registri austriaci, e crede alla seconda. Ma la certezza, dopo più di cento anni, non ce l'ha nessuno."
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Le porterà fortuna",
+   "clima": "malinconia",
+   "scene": [
+    {
+     "tipo": "foto",
+     "foto": "dannunzio",
+     "etichetta": "Gabriele D'Annunzio",
+     "fuoco": [
+      0.5,
+      0.3
+     ],
+     "voce": [
+      "Al funerale parla Gabriele D'Annunzio. Poi Baracca torna a casa, a Lugo."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "piazza",
+     "etichetta": "Il monumento a Baracca, Lugo",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "La storia poteva finire qui. Un eroe di guerra, un monumento, una piazza."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "alfa23",
+     "etichetta": "Enzo Ferrari su Alfa Romeo, 1923",
+     "fuoco": [
+      0.4,
+      0.45
+     ],
+     "voce": [
+      "Invece passano cinque anni. 17 giugno 1923: vicino a Ravenna, un pilota di 25 anni vince una corsa con un'Alfa Romeo."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "enzo23",
+     "fuoco": [
+      0.45,
+      0.4
+     ],
+     "voce": [
+      "Si chiama Enzo Ferrari. Grazie a quella vittoria conosce il padre di Baracca. E poi la madre, la contessa Paolina.",
+      "È lei a dirgli la frase che Ferrari racconterà per tutta la vita."
+     ]
+    },
+    {
+     "tipo": "cartello",
+     "citazione": true,
+     "grande": "Ferrari, metta sulle sue macchine il cavallino rampante del mio figliolo. Le porterà fortuna.",
+     "piccolo": "Paolina Baracca",
+     "voce": [
+      "Ferrari, metta sulle sue macchine il cavallino rampante del mio figliolo. Le porterà fortuna."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "scuderia",
+     "etichetta": "Scuderia Ferrari, 1932",
+     "fuoco": [
+      0.35,
+      0.4
+     ],
+     "voce": [
+      "Lui aspetta nove anni. Intanto fonda la sua scuderia, e corre con le Alfa Romeo."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "alfa32",
+     "etichetta": "Le Alfa della Scuderia, 1932",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Il 9 luglio 1932, alla 24 ore di Spa, in Belgio, due delle sue macchine partono con uno stemma nuovo."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "scudo",
+     "fuoco": [
+      0.27,
+      0.62
+     ],
+     "modi": [
+      "dettaglio",
+      "piena"
+     ],
+     "voce": [
+      "Fondo giallo, il colore di Modena. E sopra, il cavallino nero.",
+      "Arrivano prima e seconda."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "rossa",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "modi": [
+      "piena",
+      "piena"
+     ],
+     "voce": [
+      "Da allora non si è più fermato. È sui cofani, sulle tute dei piloti, sulle felpe dei ragazzi.",
+      "E quasi nessuno, guardandolo, pensa a un uomo di 30 anni caduto su una collina del Veneto."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "cavallino",
+     "fuoco": [
+      0.5,
+      0.45
+     ],
+     "modi": [
+      "dettaglio",
+      "intera"
+     ],
+     "voce": [
+      "Un uomo che mirava all'apparecchio. Mai a chi lo guidava.",
+      "Se questa storia non la conoscevi, iscriviti: qui raccontiamo storie vere, di uomini e di macchine."
+     ]
+    }
+   ]
+  }
+ ]
+}
