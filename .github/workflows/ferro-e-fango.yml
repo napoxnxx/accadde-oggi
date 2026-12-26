@@ -28,6 +28,10 @@ jobs:
           python3 -m ferroefango.piano tentativo "${{ steps.p.outputs.nome }}"
           git config user.name "ferro-e-fango-bot"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add stato_ferroefango.json && git commit -qm "Ferro e Fango: preparo ${{ steps.p.outputs.nome }}" && for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+      - name: Controlla che gli ultimi video siano usciti
+        continue-on-error: true
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: python -m ferroefango.controlla
   scrivi:
     needs: piano
     if: needs.piano.outputs.fare == '1' && needs.piano.outputs.scrivere == '1'
