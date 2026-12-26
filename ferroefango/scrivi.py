@@ -8,13 +8,13 @@ QUI = Path(__file__).resolve().parent
 REGOLE = """Scrivi l'episodio di un canale YouTube italiano di storia, "Ferro e Fango: storie vere di uomini e macchine". Pubblico: italiani dai 40 anni in su. Voce narrante unica, tono caldo e asciutto, da racconto.
 TEMA: {tema}
 COME SI RACCONTA
-- 1.050-1.350 parole in tutto. Frasi brevi (massimo 22 parole), italiano parlato, presente storico. Niente retorica, niente aggettivi vuoti, niente domande a raffica, niente giudizi politici né nostalgie: uomini, scelte, macchine.
-- Primi 20 secondi: un fatto sorprendente e concreto, poi la domanda che tiene fino alla fine. Il primo capitolo parte dal momento più teso; il secondo torna all'inizio della storia. A metà un ribaltamento. L'ultima scena richiama la prima, poi una riga per invitare a iscriversi.
+- 800-950 parole in tutto. Frasi brevi (massimo 22 parole), italiano parlato, presente storico. Niente retorica, niente aggettivi vuoti, niente domande a raffica, niente giudizi politici né nostalgie: uomini, scelte, macchine.
+- Primi 20 secondi: un fatto sorprendente e concreto, poi la domanda che tiene fino alla fine. Il primo capitolo parte dal momento più teso. Il secondo è l'antefatto: al massimo 200 parole, solo quello senza cui il seguito non si capisce; niente luogo di nascita, genitori, studi, carriera, elenchi di nomi o di reparti. Dal terzo in poi si va sempre avanti verso la risposta. Esattamente a metà del testo succede la cosa più forte, o un ribaltamento: è lì che la gente smette di guardare. Ogni capitolo si chiude su un pericolo, una scoperta o una domanda aperta. Se una battuta, tolta, non cambia la storia, toglila. L'ultima scena richiama la prima, poi una riga per invitare a iscriversi.
 - SOLO fatti presenti nelle FONTI. Ogni numero, data, nome e citazione deve starci scritto. Se le fonti si contraddicono, dillo o resta generico. Niente dettagli inventati, nemmeno sul tempo atmosferico o sui pensieri delle persone. Non copiare frasi dalle fonti: parole tue. Niente scene cruente, niente dettagli su suicidi.
 FORMATO: solo JSON valido, così:
 {{"titolo": "massimo 88 caratteri, curiosità vera, niente maiuscole gridate", "descrizione": "2-3 frasi", "tag": ["5 parole chiave"], "pronunce": {{"NomeStraniero": "come si legge in italiano"}}, "copertina": {{"foto": "F3", "testo": ["massimo 2 righe", "2-4 parole in tutto"], "lato": "sinistra"}},
 "capitoli": [{{"titolo": "2-4 parole", "clima": "tensione|mistero|epica|malinconia|speranza", "scene": [SCENE]}}]}}
-4 o 5 capitoli, 7-11 scene ciascuno. Ogni scena ha "voce": da 1 a 3 battute, ognuna di 1-3 frasi (60-230 caratteri). Tipi di scena:
+4 capitoli (al massimo 5), 6-9 scene ciascuno. Ogni scena ha "voce": da 1 a 3 battute, ognuna di 1-3 frasi (60-230 caratteri). Tipi di scena:
 - {{"tipo": "foto", "foto": "F12", "etichetta": "facoltativa: chi, cosa o dove", "fuoco": [0.5, 0.4], "voce": [...]}} (fuoco = punto importante, da 0 a 1)
 - {{"tipo": "cartello", "grande": "un numero o 1-3 parole", "piccolo": "2-5 parole", "voce": [...]}} (3-5 in tutto)
 - {{"tipo": "mappa", "etichetta": "luogo e data", "vista": [lat, lon, larghezza_km], "arrivo": [lat, lon, larghezza_km], "punti": [{{"nome": "Pola", "lat": 44.87, "lon": 13.85, "lato": "destra|sinistra|sopra|sotto", "evento": false, "t": 0.5}}], "linee": [{{"punti": [[lat, lon], [lat, lon]], "curva": 0.1, "t": 1, "durata": 2.5, "testa": true}}], "voce": [...]}} (2-4 in tutto, coordinate giuste; larghezza finale almeno un terzo di quella iniziale)
@@ -69,7 +69,7 @@ def main(nome):
         f = foto[int(k[1:])]; anno = re.search(r"\b(19[6-9]\d|20\d\d)\b", f["data"])
         ep["foto"][k] = {"titolo": f["titolo"], **({"moderna": True} if anno else {})}
     parole = sum(len(b.split()) for s in scene(ep) for b in s["voce"])
-    if parole < 850 or len(ep["capitoli"]) < 3 or len(usate) < 10: raise SystemExit(f"episodio troppo corto: {parole} parole, {len(usate)} foto")
+    if parole < 620 or len(ep["capitoli"]) < 3 or len(usate) < 10: raise SystemExit(f"episodio troppo corto: {parole} parole, {len(usate)} foto")
     ep["titolo"] = ep["titolo"][:95]; ep["tag"] = [str(t) for t in ep.get("tag", ["storia"])][:8] or ["storia"]
     [per_voce(b, ep.get("pronunce")) for s in scene(ep) for b in s["voce"]]
     (QUI / "episodi" / f"{nome}.json").write_text(json.dumps(ep, ensure_ascii=False, indent=1), encoding="utf-8")

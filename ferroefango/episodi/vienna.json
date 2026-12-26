@@ -1,5 +1,5 @@
 {
- "titolo": "Su Vienna senza bombe: D'Annunzio in volo, seduto sopra il serbatoio",
+ "titolo": "D'Annunzio volò su Vienna seduto su un serbatoio. E non lanciò bombe",
  "descrizione": "9 agosto 1918: gli aerei italiani arrivano su Vienna e dal cielo scende carta. A bordo c'è Gabriele D'Annunzio, che non sa pilotare. Una storia di uomini, motori e volantini.",
  "tag": [
   "D'Annunzio",
@@ -111,7 +111,7 @@
       0.45
      ],
      "voce": [
-      "Con quel volo c'è D'Annunzio. Ai comandi del suo aereo c'è il capitano Natale Palli. Il poeta partecipa come osservatore.",
+      "Ai comandi dell'aereo del poeta c'è il capitano Natale Palli. Il poeta partecipa come osservatore.",
       "Per capire come ci sono arrivati, bisogna tornare indietro. A un'idea che per molto tempo resta sulla carta."
      ]
     }
@@ -143,8 +143,7 @@
       0.4
      ],
      "voce": [
-      "Anche D'Annunzio, in passato, ha proposto un'impresa simile. Le sue idee però non sono state approvate.",
-      "Quando viene a sapere del progetto, vuole esserci. Non può pilotare, quindi chiede di salire come osservatore."
+      "Quando D'Annunzio viene a sapere del progetto, vuole esserci. Non può pilotare, quindi chiede di salire come osservatore."
      ]
     },
     {
@@ -194,8 +193,8 @@
       0.45
      ],
      "voce": [
-      "Ai comandi va Natale Palli, nato a Casale Monferrato nel 1895. Ha studiato ingegneria al Politecnico di Milano.",
-      "Vola in guerra dal 1915. Pochi mesi prima di Vienna ha compiuto una ricognizione su Innsbruck."
+      "Ai comandi va Natale Palli.",
+      "Vola in guerra dal 1915."
      ]
     },
     {
@@ -275,19 +274,6 @@
     },
     {
      "tipo": "foto",
-     "foto": "F23",
-     "etichetta": "Manifesto di una mostra a Vienna, 1918",
-     "fuoco": [
-      0.5,
-      0.4
-     ],
-     "voce": [
-      "Di D'Annunzio qualcuno diceva che scrivesse senza agire. Ferdinando Martini rovescia la battuta: ora agisce, ma non scrive.",
-      "Una frecciata, nata attorno a quel testo che non si riesce a rendere in tedesco."
-     ]
-    },
-    {
-     "tipo": "foto",
      "foto": "F3",
      "etichetta": "D'Annunzio e Palli pronti a partire",
      "fuoco": [
@@ -329,7 +315,7 @@
      "grande": "7 su 11",
      "piccolo": "gli aerei che proseguono",
      "voce": [
-      "Restano in sette. Palli, Censi, Finzi, Granzarolo, Locatelli, Massoni e Allegri, detto «Fra' Ginepro» per la folta barba."
+      "Restano in sette."
      ]
     },
     {
@@ -422,7 +408,7 @@
       }
      ],
      "voce": [
-      "La formazione è a cuneo. Passa la valle della Drava, i monti della Carinzia, poi Reichenfels, Kapfenberg e Neuberg.",
+      "La formazione è a cuneo. Passa la valle della Drava e i monti della Carinzia.",
       "Due caccia austriaci la avvistano e atterrano in fretta per dare l'allarme. Non vengono creduti."
      ]
     }
@@ -590,8 +576,7 @@
       0.4
      ],
      "voce": [
-      "Per Palli arriva la croce di Cavaliere dell'Ordine militare di Savoia. Con D'Annunzio passerà anche un periodo sul fronte francese.",
-      "Nel marzo 1919 tenta con Ferrarin il raid Padova, Parigi, Roma. Un guasto lo costringe a scendere sul Mont Pourri, dove muore assiderato."
+      "Nel marzo 1919 Palli tenta con Ferrarin il raid Padova, Parigi, Roma. Un guasto lo costringe a scendere sul Mont Pourri, dove muore assiderato."
      ]
     },
     {
