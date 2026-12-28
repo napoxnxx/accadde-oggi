@@ -6,6 +6,13 @@
    "uscita": "2026-12-27T18:00:00+01:00",
    "durata": "5:44",
    "voce_minima": 0.927
+  },
+  {
+   "id": "vienna",
+   "titolo": "D'Annunzio volò su Vienna seduto su un serbatoio. E non lanciò bombe",
+   "uscita": "2026-12-29T18:00:00+01:00",
+   "durata": "5:49",
+   "voce_minima": 0.932
   }
  ],
  "tentativi": {
