@@ -1,0 +1,583 @@
+{
+ "titolo": "Il barchino che affondò una corazzata da 20.000 tonnellate davanti a una cinepresa",
+ "descrizione": "Giugno 1918, Adriatico: due piccoli MAS italiani incrociano le grandi corazzate austro-ungariche. Luigi Rizzo porta il suo fino a non più di trecento metri dalla Santo Stefano e lancia i siluri.",
+ "tag": [
+  "Luigi Rizzo",
+  "Santo Stefano",
+  "impresa di Premuda",
+  "MAS",
+  "Grande Guerra"
+ ],
+ "pronunce": {
+  "Szent István": "Sent Ìstvan",
+  "Tegetthoff": "Tèghet-hof",
+  "Miklós Horthy": "Mìclosh Hòrti"
+ },
+ "copertina": {
+  "foto": "F7",
+  "testo": [
+   "Due barchini",
+   "un gigante"
+  ],
+  "lato": "sinistra"
+ },
+ "capitoli": [
+  {
+   "titolo": "Nel varco",
+   "clima": "tensione",
+   "scene": [
+    {
+     "tipo": "foto",
+     "foto": "F7",
+     "etichetta": "La Santo Stefano, giugno 1918",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Una corazzata da ventimila tonnellate si rovescia in mare. E mentre succede, una cinepresa la riprende.",
+      "È l'unica corazzata della Grande Guerra con l'affondamento filmato. A colpirla è un motoscafo armato di siluri."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F3",
+     "etichetta": "Il MAS 15, al Vittoriano",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Come fa un barchino ad arrivare così vicino a un gigante con la scorta? Per capirlo, torniamo a quei momenti."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F19",
+     "etichetta": "Illustrazione dell'attacco",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "È il 10 giugno 1918, al largo dell'isola di Premuda. Luigi Rizzo è a bordo di un piccolo motoscafo, il MAS 15.",
+      "Davanti ha la Santo Stefano, nave da battaglia austro-ungarica. Intorno a lei ci sono le siluranti di scorta."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F58",
+     "etichetta": "Modello: la Santo Stefano e il MAS 15",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Rizzo non vuole tirare da lontano. Cerca la distanza più corta possibile, per colpire sul sicuro."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F15",
+     "etichetta": "Luigi Rizzo",
+     "fuoco": [
+      0.5,
+      0.3
+     ],
+     "voce": [
+      "Aumenta la velocità a dodici nodi. Punta dritto nel varco tra due navi di scorta.",
+      "Se lo fermano lì, al bersaglio non arriva. Ma il MAS continua ad avanzare."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F57",
+     "etichetta": "Modello della Santo Stefano",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Eppure quell'incontro non è nei piani di nessuno. La corazzata sta andando altrove, per un'operazione che punta tutto sulla sorpresa."
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "La trappola",
+   "clima": "mistero",
+   "scene": [
+    {
+     "tipo": "foto",
+     "foto": "F99",
+     "etichetta": "Corazzate austro-ungariche a Pola, 1915",
+     "fuoco": [
+      0.5,
+      0.55
+     ],
+     "voce": [
+      "La base delle grandi corazzate è Pola. Escono poco, perché uno sbarramento nel canale d'Otranto chiude l'Adriatico."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F98",
+     "etichetta": "La flotta austro-ungarica in manovra, anni precedenti",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Dal marzo 1918 la marina ha un nuovo comandante, Miklós Horthy. Vuole forzare quel blocco e aprire la strada ai sommergibili."
+     ]
+    },
+    {
+     "tipo": "mappa",
+     "etichetta": "Adriatico, giugno 1918",
+     "vista": [
+      42.5,
+      16.3,
+      900
+     ],
+     "arrivo": [
+      41.8,
+      17.0,
+      650
+     ],
+     "punti": [
+      {
+       "nome": "Pola",
+       "lat": 44.87,
+       "lon": 13.85,
+       "lato": "destra",
+       "evento": false,
+       "t": 0.3
+      },
+      {
+       "nome": "Canale d'Otranto",
+       "lat": 40.2,
+       "lon": 18.9,
+       "lato": "sinistra",
+       "evento": true,
+       "t": 1.5
+      }
+     ],
+     "linee": [
+      {
+       "punti": [
+        [
+         44.8,
+         13.75
+        ],
+        [
+         44.1,
+         14.1
+        ],
+        [
+         42.9,
+         15.7
+        ],
+        [
+         41.6,
+         17.6
+        ],
+        [
+         40.3,
+         18.9
+        ]
+       ],
+       "curva": 0.05,
+       "t": 1,
+       "durata": 3,
+       "testa": true
+      }
+     ],
+     "voce": [
+      "Prima un gruppo di navi veloci deve attaccare lo sbarramento. Gli italiani, si pensa, usciranno per inseguirle.",
+      "A quel punto troveranno le navi più grandi, con sommergibili e aerei. Una trappola."
+     ]
+    },
+    {
+     "tipo": "cartello",
+     "grande": "4",
+     "piccolo": "le corazzate gemelle",
+     "voce": [
+      "Si muovono tutte e quattro le corazzate della stessa classe. L'ultima costruita è la Santo Stefano."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F95",
+     "etichetta": "Pola, 1915: in primo piano la Santo Stefano",
+     "fuoco": [
+      0.4,
+      0.55
+     ],
+     "voce": [
+      "Parte per la sua posizione, come la gemella Tegetthoff. Ma piccoli problemi la rallentano."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F12",
+     "etichetta": "La Santo Stefano",
+     "fuoco": [
+      0.5,
+      0.55
+     ],
+     "voce": [
+      "Il suo gruppo accumula ritardo. E quel ritardo lo porta in un tratto di mare dove ci sono due MAS."
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Trecento metri",
+   "clima": "tensione",
+   "scene": [
+    {
+     "tipo": "mappa",
+     "etichetta": "Da Ancona a Premuda, 9 giugno 1918",
+     "vista": [
+      44.0,
+      14.1,
+      300
+     ],
+     "arrivo": [
+      44.2,
+      14.4,
+      180
+     ],
+     "punti": [
+      {
+       "nome": "Ancona",
+       "lat": 43.62,
+       "lon": 13.51,
+       "lato": "sotto",
+       "evento": false,
+       "t": 0.3
+      },
+      {
+       "nome": "Premuda",
+       "lat": 44.34,
+       "lon": 14.6,
+       "lato": "destra",
+       "evento": true,
+       "t": 2
+      }
+     ],
+     "linee": [
+      {
+       "punti": [
+        [
+         43.62,
+         13.51
+        ],
+        [
+         44.3,
+         14.5
+        ]
+       ],
+       "curva": 0.08,
+       "t": 0.8,
+       "durata": 2.5,
+       "testa": true
+      }
+     ],
+     "voce": [
+      "Il giorno prima, il MAS 15 e il MAS 21 lasciano Ancona. Con Rizzo, capitano di corvetta, c'è il timoniere Armando Gori.",
+      "Il secondo motoscafo è affidato al guardiamarina Giuseppe Aonzo."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F71",
+     "etichetta": "MAS 96, un altro MAS della Grande Guerra",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "La loro missione non prevede corazzate. Devono controllare se vicino a Premuda ci sono sbarramenti di mine."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F78",
+     "etichetta": "MAS 96, al Vittoriale",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Il controllo deve durare fino alle due di notte. Poi è previsto l'agguato, e all'alba il ritorno verso le torpediniere di appoggio."
+     ]
+    },
+    {
+     "tipo": "cartello",
+     "grande": "03:15",
+     "piccolo": "l'incontro non previsto",
+     "voce": [
+      "Alle tre e un quarto i due MAS vanno all'appuntamento. E proprio allora le navi austriache attraversano la loro zona."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F81",
+     "etichetta": "MAS 96, non quello di Premuda",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Rizzo sceglie di attaccare. Lui va su una corazzata, Aonzo punta l'altra."
+     ]
+    },
+    {
+     "tipo": "cartello",
+     "grande": "300 metri",
+     "piccolo": "forse anche meno",
+     "voce": [
+      "Eccolo, il varco tra le scorte. Il MAS 15 passa. Da non più di trecento metri lancia entrambi i siluri."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F19",
+     "etichetta": "Illustrazione dell'attacco",
+     "fuoco": [
+      0.6,
+      0.5
+     ],
+     "voce": [
+      "Colpiscono tutti e due. Lungo il fianco della Santo Stefano si alzano colonne d'acqua e di fumo."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F92",
+     "etichetta": "Siluro di un MAS, al Vittoriale",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Adesso però il MAS 15 è scoperto. La torpediniera 76 gli si lancia dietro e apre il fuoco.",
+      "È vicinissima, tra i cento e i centocinquanta metri. E Rizzo i siluri li ha già usati tutti."
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "La cinepresa",
+   "clima": "epica",
+   "scene": [
+    {
+     "tipo": "foto",
+     "foto": "F83",
+     "etichetta": "Motore del MAS 96",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Gli restano le bombe contro i sommergibili. Ne sgancia due in mare, davanti all'inseguitore.",
+      "Una esplode. La torpediniera rinuncia. Il MAS 15 può prendere la via di casa."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F97",
+     "etichetta": "La corazzata Tegetthoff",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Aonzo intanto tira sulla Tegetthoff, da circa mezzo chilometro. La nave resta senza danni.",
+      "Secondo il racconto italiano, un siluro la colpisce ma non esplode. Anche Aonzo, inseguito, riesce a sganciarsi."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F9",
+     "etichetta": "La fine della Santo Stefano",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Sulla Santo Stefano l'acqua invade i locali delle macchine. I motori si fermano.",
+      "La nave pende su un fianco. Circa un grado in più ogni quarto d'ora."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F5",
+     "etichetta": "La Santo Stefano sbandata",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "La Tegetthoff prova più volte a trainarla. Solo alle 5 e 45 riesce a passarle il primo cavo.",
+      "L'inclinazione è già di circa diciotto gradi. All'improvviso aumenta, e il cavo va tagliato."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F1",
+     "etichetta": "10 giugno 1918",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Verso le sei la corazzata comincia a capovolgersi. È questa la scena che resta sulla pellicola.",
+      "Tra i marinai i morti sono 13 e i dispersi 72. Tra gli ufficiali, un morto e tre dispersi."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F0",
+     "etichetta": "L'affondamento, in una cartolina italiana",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Per gli austriaci la sorpresa è perduta. L'operazione si ferma e le navi rientrano alle basi.",
+      "Secondo la ricostruzione italiana, da allora la loro flotta non tenta più operazioni."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F60",
+     "etichetta": "Monumento a Luigi Rizzo, Milazzo",
+     "fuoco": [
+      0.5,
+      0.35
+     ],
+     "voce": [
+      "Rizzo e Aonzo avranno la medaglia d'oro. E dal 1939 la Marina italiana sceglie il 10 giugno per la sua festa."
+     ]
+    },
+    {
+     "tipo": "cartello",
+     "grande": "66 metri",
+     "piccolo": "il relitto, capovolto",
+     "voce": [
+      "La Santo Stefano è ancora laggiù, rovesciata. La marina jugoslava ritrova il relitto a metà degli anni Settanta."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F8",
+     "etichetta": "La Santo Stefano, 10 giugno 1918",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Sopra, resta quella ripresa: ventimila tonnellate che si rovesciano. A colpirle, un barchino arrivato fin sotto il gigante.",
+      "Se vi piacciono le storie vere di uomini e macchine, iscrivetevi a Ferro e Fango."
+     ]
+    }
+   ]
+  }
+ ],
+ "id": "santostefano",
+ "fonti": [
+  [
+   "Wikipedia, Impresa di Premuda",
+   "https://it.wikipedia.org/wiki/Impresa_di_Premuda"
+  ],
+  [
+   "Wikipedia, Luigi Rizzo",
+   "https://it.wikipedia.org/wiki/Luigi_Rizzo"
+  ],
+  [
+   "Wikipedia, SMS Szent István (en)",
+   "https://en.wikipedia.org/wiki/SMS_Szent_Istv%C3%A1n"
+  ]
+ ],
+ "foto": {
+  "F71": {
+   "titolo": "MAS 96 (Vittoriale degli italiani) - DSC02044.JPG",
+   "moderna": true
+  },
+  "F97": {
+   "titolo": "SMS Tegetthoff.jpg"
+  },
+  "F1": {
+   "titolo": "Bundesarchiv Bild 134-C1133, Szent István, Sinkendes Linienschiff.jpg"
+  },
+  "F60": {
+   "titolo": "Monumento a Luigi Rizzo, Milazzo 05.jpg",
+   "moderna": true
+  },
+  "F19": {
+   "titolo": "ITALIAN MOTOR PATROL LAUNCH TORPEDOING AN AUSTRIAN DREADNOUGHT, 9-10 June 1918.png"
+  },
+  "F8": {
+   "titolo": "Bundesarchiv Bild 134-C2280, Szent István, Sinkendes Linienschiff.jpg"
+  },
+  "F98": {
+   "titolo": "Austro-Hungarian fleet.jpg"
+  },
+  "F99": {
+   "titolo": "Austro-Hungarian Dreadnoughts At Pula.jpg"
+  },
+  "F81": {
+   "titolo": "Vittoriale degli italiani - MAS96 - foto 06.jpg",
+   "moderna": true
+  },
+  "F3": {
+   "titolo": "MAS15.jpg",
+   "moderna": true
+  },
+  "F12": {
+   "titolo": "SMS Szent István.png"
+  },
+  "F58": {
+   "titolo": "SMS Szent István and MAS-15.JPG",
+   "moderna": true
+  },
+  "F95": {
+   "titolo": "Tegetthoff class battleships in Pola 1915.jpg"
+  },
+  "F78": {
+   "titolo": "Vittoriale degli italiani - MAS96 - foto 05.jpg",
+   "moderna": true
+  },
+  "F15": {
+   "titolo": "AR-AGN-CYC01-dr-fing-430777 A.tif"
+  },
+  "F83": {
+   "titolo": "Vittoriale degli italiani - MAS96 - motore B.jpg",
+   "moderna": true
+  },
+  "F5": {
+   "titolo": "SMS Tegetthoff Otranto.png"
+  },
+  "F57": {
+   "titolo": "Modell der SMS Szent István.jpg",
+   "moderna": true
+  },
+  "F0": {
+   "titolo": "Affondamento Santo Stefano.jpg"
+  },
+  "F9": {
+   "titolo": "A Szent István csatahajó pusztulása (12558786954).jpg",
+   "moderna": true
+  },
+  "F92": {
+   "titolo": "Gardone Riviera Vittoriale degli italiani 012.JPG",
+   "moderna": true
+  },
+  "F7": {
+   "titolo": "Affondamento Santo Stefano (ritagliata).jpg",
+   "moderna": true
+  }
+ }
+}
