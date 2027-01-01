@@ -20,6 +20,13 @@
    "uscita": "2026-12-31T18:00:00+01:00",
    "durata": "4:28",
    "voce_minima": 0.94
+  },
+  {
+   "id": "tendarossa",
+   "titolo": "Dirigibile Italia: sul ghiaccio con una radio che all'inizio nessuno sente",
+   "uscita": "2027-01-02T18:00:00+01:00",
+   "durata": "4:45",
+   "voce_minima": 0.932
   }
  ],
  "tentativi": {
