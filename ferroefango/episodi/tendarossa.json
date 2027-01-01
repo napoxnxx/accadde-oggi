@@ -1,0 +1,589 @@
+{
+ "titolo": "Dirigibile Italia: sul ghiaccio con una radio che all'inizio nessuno sente",
+ "descrizione": "Maggio 1928: il dirigibile Italia si schianta sul ghiaccio mentre torna dal Polo Nord. Nove uomini restano vivi, con una piccola tenda e una radio da campo. La storia della tenda rossa e della gara per trovarli.",
+ "tag": [
+  "dirigibile Italia",
+  "Umberto Nobile",
+  "tenda rossa",
+  "Biagi",
+  "Polo Nord"
+ ],
+ "pronunce": {
+  "Amundsen": "Àmundsen",
+  "Malmgren": "Màlmgren",
+  "Lundborg": "Lùndborg",
+  "Kings Bay": "Chings Bei",
+  "Krassin": "Krassìn",
+  "Nordaustlandet": "Nòrdaust-landet"
+ },
+ "copertina": {
+  "foto": "F80",
+  "testo": [
+   "LA TENDA",
+   "ROSSA"
+  ],
+  "lato": "sinistra"
+ },
+ "capitoli": [
+  {
+   "titolo": "La caduta",
+   "clima": "tensione",
+   "scene": [
+    {
+     "tipo": "foto",
+     "foto": "F78",
+     "etichetta": "La radio del dirigibile Italia",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Un dirigibile sta per schiantarsi sul ghiaccio dell'Artico. A bordo, il radiotelegrafista Giuseppe Biagi afferra la radio d'emergenza e la stringe tra le braccia.",
+      "Cerca di salvarla dall'urto. Da quella scatola dipende la vita di chi resterà vivo. Ma qualcuno riuscirà a sentirla?"
+     ]
+    },
+    {
+     "tipo": "cartello",
+     "grande": "10:25",
+     "piccolo": "25 maggio 1928",
+     "voce": [
+      "Sono le 10:25. Il dirigibile Italia ha la coda pesante e perde quota. Il comandante, Umberto Nobile, chiede tutta la potenza."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F19",
+     "etichetta": "Nobile alla cabina dell'Italia, maggio 1928",
+     "fuoco": [
+      0.5,
+      0.45
+     ],
+     "voce": [
+      "Il muso si alza, ma la discesa continua. Nobile capisce che l'urto è inevitabile. Ordina di fermare i motori e togliere la corrente, per evitare un incendio."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F76",
+     "etichetta": "L'Italia in volo sulla Svezia, prima della tragedia",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "La cabina di comando batte sul ghiaccio, si spacca e si stacca. Alleggerito di colpo, il resto del dirigibile torna a salire."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F77",
+     "etichetta": "L'Italia in un volo precedente",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Lassù restano sei uomini. Uno di loro, il capo motorista Ettore Arduino, comincia a buttare giù tutto quello che trova.",
+      "Quei rifornimenti aiuteranno i compagni a vivere. Il dirigibile si allontana, e non verrà mai più ritrovato."
+     ]
+    },
+    {
+     "tipo": "mappa",
+     "etichetta": "Luogo dello schianto, 25 maggio 1928",
+     "vista": [
+      79.5,
+      20,
+      1800
+     ],
+     "arrivo": [
+      80.6,
+      25,
+      800
+     ],
+     "punti": [
+      {
+       "nome": "Nordaustlandet",
+       "lat": 79.8,
+       "lon": 22.5,
+       "lato": "sotto",
+       "evento": false,
+       "t": 0.3
+      },
+      {
+       "nome": "Schianto",
+       "lat": 81.23,
+       "lon": 28.23,
+       "lato": "sopra",
+       "evento": true,
+       "t": 1
+      }
+     ],
+     "voce": [
+      "Sul ghiaccio, a circa 120 chilometri dalla terra più vicina, ci sono nove sopravvissuti. Il motorista Pomella è morto per l'urto."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F5",
+     "etichetta": "Umberto Nobile, anni Venti",
+     "fuoco": [
+      0.5,
+      0.35
+     ],
+     "voce": [
+      "Nobile ha una gamba e il braccio destro rotti, e una ferita alla testa. Anche altri sono feriti. E nessuno, fuori di lì, sa dove si trovino."
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "Verso il Polo",
+   "clima": "epica",
+   "scene": [
+    {
+     "tipo": "foto",
+     "foto": "F7",
+     "etichetta": "Il Norge, il dirigibile del 1926",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Nobile progetta dirigibili. Nel 1926, con l'esploratore norvegese Roald Amundsen, ha già sorvolato il Polo Nord a bordo del Norge."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F80",
+     "etichetta": "L'Italia a Kings Bay, 1928",
+     "fuoco": [
+      0.5,
+      0.45
+     ],
+     "voce": [
+      "Due anni dopo torna con l'Italia, per una spedizione scientifica. La base è a Kings Bay, nelle isole Svalbard. Lì aspetta la nave appoggio Città di Milano."
+     ]
+    },
+    {
+     "tipo": "mappa",
+     "etichetta": "Kings Bay - Polo Nord, 23-24 maggio 1928",
+     "vista": [
+      83,
+      5,
+      3200
+     ],
+     "arrivo": [
+      84,
+      10,
+      2200
+     ],
+     "punti": [
+      {
+       "nome": "Kings Bay",
+       "lat": 78.92,
+       "lon": 11.93,
+       "lato": "sotto",
+       "evento": false,
+       "t": 0.2
+      },
+      {
+       "nome": "Polo Nord",
+       "lat": 90,
+       "lon": 0,
+       "lato": "sopra",
+       "evento": true,
+       "t": 2.5
+      }
+     ],
+     "linee": [
+      {
+       "punti": [
+        [
+         78.92,
+         11.93
+        ],
+        [
+         83,
+         -30
+        ],
+        [
+         90,
+         0
+        ]
+       ],
+       "curva": 0.1,
+       "t": 0.5,
+       "durata": 2.5,
+       "testa": true
+      }
+     ],
+     "voce": [
+      "Il 23 maggio parte per il Polo. Il vento in coda lo spinge, e poco dopo la mezzanotte del 24 l'obiettivo è raggiunto."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F21",
+     "etichetta": "Nobile a un finestrino dell'Italia, 1928",
+     "fuoco": [
+      0.5,
+      0.45
+     ],
+     "voce": [
+      "Nobile vorrebbe calare alcuni scienziati sul ghiaccio, con sacche di sopravvivenza già pronte. Il vento lo impedisce. Lasciano cadere una croce e la bandiera, poi ripartono."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F2",
+     "etichetta": "L'equipaggio dell'Italia, cartolina del 1928",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Per il ritorno, il meteorologo Finn Malmgren consiglia Kings Bay: prevede che il vento calerà. Invece il vento contrario aumenta, dentro una fitta foschia."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F72",
+     "etichetta": "L'Italia in volo sulla Svezia",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Il ghiaccio si stacca dalle eliche e buca l'involucro. Gli uomini riparano di continuo. Il consumo di carburante raddoppia."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F22",
+     "etichetta": "Nobile davanti all'Italia, marzo 1928",
+     "fuoco": [
+      0.5,
+      0.45
+     ],
+     "voce": [
+      "La mattina del 25, Nobile è sveglio da più di 48 ore. Poco dopo, il timone di quota si blocca. È l'inizio della fine."
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "La tenda",
+   "clima": "mistero",
+   "scene": [
+    {
+     "tipo": "cartello",
+     "grande": "2,4 metri",
+     "piccolo": "il lato della tenda",
+     "voce": [
+      "Sul ghiaccio montano una tenda di seta di due metri e quaranta per lato. Poi la segnano con strisce di colorante rosso, perché si veda dal cielo."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F78",
+     "etichetta": "Apparecchi radio dell'Italia",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "La radio di Biagi è intatta. In poche ore lui alza un'antenna e lancia il primo SOS. Poi insiste, ancora e ancora."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F29",
+     "etichetta": "Targa a Vadsø che ricorda l'Italia",
+     "fuoco": [
+      0.5,
+      0.45
+     ],
+     "voce": [
+      "La Città di Milano non riceve. La radio da campo lavora in condizioni precarie, le onde corte sono capricciose, e alla base le stazioni servono anche ai giornalisti."
+     ]
+    },
+    {
+     "tipo": "cartello",
+     "grande": "300 grammi",
+     "piccolo": "di cibo al giorno",
+     "voce": [
+      "I viveri vengono divisi: trecento grammi a testa al giorno. Il 29 maggio Malmgren abbatte un orso, e arriva anche carne fresca."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F71",
+     "etichetta": "L'Italia in volo, prima della tragedia",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Aspettare o muoversi? In lontananza si è vista la terra. Si decide che Malmgren, Zappi e Mariano proveranno a cercare aiuto a piedi."
+     ]
+    },
+    {
+     "tipo": "mappa",
+     "etichetta": "Dalla tenda ad Arcangelo",
+     "vista": [
+      78,
+      28,
+      1600
+     ],
+     "arrivo": [
+      73,
+      34,
+      3000
+     ],
+     "punti": [
+      {
+       "nome": "Tenda",
+       "lat": 81.23,
+       "lon": 28.23,
+       "lato": "sopra",
+       "evento": false,
+       "t": 0.2
+      },
+      {
+       "nome": "Arcangelo",
+       "lat": 64.54,
+       "lon": 40.54,
+       "lato": "destra",
+       "evento": true,
+       "t": 2.5
+      }
+     ],
+     "linee": [
+      {
+       "punti": [
+        [
+         81.23,
+         28.23
+        ],
+        [
+         64.54,
+         40.54
+        ]
+       ],
+       "curva": 0.15,
+       "t": 0.5,
+       "durata": 2.5,
+       "testa": true
+      }
+     ],
+     "voce": [
+      "Poi il colpo di scena. Lontanissimo, ad Arcangelo, in Russia, un radioamatore capta un segnale di soccorso. Viene dal ghiaccio.",
+      "La nave vicina alla base faticava a sentirli. Li ha sentiti lui."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F81",
+     "etichetta": "L'Italia nell'hangar di Ciampino",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Si muove una grande spedizione internazionale. L'Italia autorizza tre idrovolanti. Dalla Norvegia si mette in moto anche Amundsen, il compagno del 1926."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F95",
+     "etichetta": "Roald Amundsen, circa 1927-1928",
+     "fuoco": [
+      0.5,
+      0.35
+     ],
+     "voce": [
+      "Amundsen parte in volo per cercare i dispersi. Scompare, e non tornerà più. Intanto, sulla banchisa che va alla deriva, la tenda è ancora da trovare."
+     ]
+    }
+   ]
+  },
+  {
+   "titolo": "La gara",
+   "clima": "speranza",
+   "scene": [
+    {
+     "tipo": "foto",
+     "foto": "F70",
+     "etichetta": "L'Italia, prima dello schianto",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Il 20 giugno un idrovolante italiano, pilotato da Umberto Maddalena, avvista finalmente la tenda rossa. Sono passate quasi quattro settimane."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F42",
+     "etichetta": "Nobile poco dopo il salvataggio",
+     "fuoco": [
+      0.5,
+      0.45
+     ],
+     "voce": [
+      "Poi arriva un piccolo aereo svedese, ai comandi del tenente Lundborg. Il primo a salire e a mettersi in salvo è Nobile, il comandante ferito."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F38",
+     "etichetta": "Nobile a Murchison Bay dopo il salvataggio",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Lundborg torna a prendere gli altri. Ma il suo aereo precipita. Adesso anche il soccorritore è prigioniero del ghiaccio."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F85",
+     "etichetta": "Leningrado, ottobre 1928: festa per il Krassin",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "Per chi resta, la salvezza viene dal mare. È il rompighiaccio sovietico Krassin, con la squadra di soccorso guidata da Rudol'f Samojlovič."
+     ]
+    },
+    {
+     "tipo": "cartello",
+     "grande": "12 luglio",
+     "piccolo": "arriva il Krassin",
+     "voce": [
+      "Il 12 luglio, sette settimane dopo lo schianto, il Krassin raggiunge gli ultimi superstiti e li porta in salvo."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F4",
+     "etichetta": "Tromsø, monumento alle vittime",
+     "fuoco": [
+      0.5,
+      0.4
+     ],
+     "voce": [
+      "Dell'equipaggio muoiono in otto. Contando anche i soccorritori, le vittime di questa storia sono diciassette."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F20",
+     "etichetta": "Nobile dopo il salvataggio, 1928",
+     "fuoco": [
+      0.5,
+      0.45
+     ],
+     "voce": [
+      "Per Nobile non è finita. Un giurì d'onore censura severamente la sua scelta di partire per primo. Lui difenderà il proprio operato per tutta la vita."
+     ]
+    },
+    {
+     "tipo": "foto",
+     "foto": "F78",
+     "etichetta": "La radio del dirigibile Italia",
+     "fuoco": [
+      0.5,
+      0.5
+     ],
+     "voce": [
+      "E torniamo a quell'istante. La cabina sta per battere sul ghiaccio, e Biagi abbraccia la sua radio. Quella radio permetterà al mondo di sentirli.",
+      "Se vi piacciono le storie vere di uomini e macchine, iscrivetevi a Ferro e Fango."
+     ]
+    }
+   ]
+  }
+ ],
+ "id": "tendarossa",
+ "fonti": [
+  [
+   "Wikipedia, Umberto Nobile",
+   "https://it.wikipedia.org/wiki/Umberto_Nobile"
+  ],
+  [
+   "Wikipedia, Airship Italia (en)",
+   "https://en.wikipedia.org/wiki/Airship_Italia"
+  ]
+ ],
+ "foto": {
+  "F29": {
+   "titolo": "Luftskipsmasta Vadsoya 3.jpg",
+   "moderna": true
+  },
+  "F95": {
+   "titolo": "Portrett av Roald Amundsen (28093223886).jpg",
+   "moderna": true
+  },
+  "F85": {
+   "titolo": "IJsbrekers, SFA022806445.jpg"
+  },
+  "F70": {
+   "titolo": "Svenska undsättningsexpeditionen 1928- Luftskeppet Italia- DIG136344.tif"
+  },
+  "F78": {
+   "titolo": "Radioapparatuur van het verongelukte luchtschip Italia tijdens de noordpool-expeditie van N, SFA022814969.jpg"
+  },
+  "F4": {
+   "titolo": "Nobile-monumentet- Nobile monument 02.jpg",
+   "moderna": true
+  },
+  "F71": {
+   "titolo": "Svenska undsättningsexpeditionen 1928- Italia över Hårsfjärden- DIG136356.tif"
+  },
+  "F38": {
+   "titolo": "Svenska undsättningsexpeditionen 1928- Nobile i Murchison Bay- DIG136359.tif"
+  },
+  "F5": {
+   "titolo": "Umberto Nobile 1920s.jpg"
+  },
+  "F72": {
+   "titolo": "Svenska undsättningsexpeditionen 1928- Luftskeppet Italia- DIG136342.tif"
+  },
+  "F81": {
+   "titolo": "Het Italiaanse halfstarre luchtschip N-4 Italia van Umberto Nobile in de hangar in Ciampino bij, SFA003001091.jpg"
+  },
+  "F20": {
+   "titolo": "Generaal Arturo Nobile, met gebroken arm en gebroken been, gered na de ramp met zijn luchtschip, SFA001014046.jpg"
+  },
+  "F77": {
+   "titolo": "Svenska undsättningsexpeditionen 1928- Luftskeppet Italia- DIG136363.tif"
+  },
+  "F2": {
+   "titolo": "Crew of the Italia (airship).png"
+  },
+  "F19": {
+   "titolo": "Generaal Arturo Nobile, gezagvoerder van het luchtschip Italia, geeft vanuit een raam van de, SFA001014044.jpg"
+  },
+  "F42": {
+   "titolo": "Svenska undsättningsexpeditionen 1928- Nobile räddad- DIG136328.tif"
+  },
+  "F80": {
+   "titolo": "Het Italiaanse luchtschip Italia in Kingsbay op Spitsbergen voor zijn fatale vlucht over de, SFA003000962.jpg"
+  },
+  "F22": {
+   "titolo": "Kapitein Umberto Nobile voor het door hem ontworpen Italiaanse luchtschip Italia, waarmee hij, SFA003000974.jpg"
+  },
+  "F21": {
+   "titolo": "Generaal Umberto Nobile neemt vanuit een raam van zijn luchtschip Italia afscheid voor een vlucht, SFA003000975.jpg"
+  },
+  "F76": {
+   "titolo": "Svenska undsättningsexpeditionen 1928- Luftskeppet Italia- DIG136364.tif"
+  },
+  "F7": {
+   "titolo": "\"Norge\" i lufta, 1926 (12114201855).jpg"
+  }
+ }
+}
